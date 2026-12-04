@@ -2,14 +2,23 @@
 from datetime import datetime, timezone
 
 PASSAGE = (
-    "This is a placeholder calibration passage. The real module will show a short "
-    "text of known word count, time how long the user takes to read it, and then "
-    "ask a few comprehension questions."
+    "The lamp at Hollow Point had not failed in forty years, and Edith meant to keep it "
+    "that way. Each evening she climbed the ninety-one steps with a can of oil and a "
+    "cloth, wiped the salt from the great lens, and wrote the hour of lighting in a "
+    "ledger older than she was. Ships rarely passed now. The harbour had silted, the "
+    "fishing boats had gone north, and most nights the beam swept across nothing but "
+    "water. Still she lit it. Her father had told her that a light is kept for the one "
+    "boat you never see, and she had come to believe him. On the night of the storm she "
+    "counted the steps twice, because the wind made her lose her place."
 )
 
 QUESTIONS = [
-    {"q": "Dummy question 1?", "options": ["A", "B", "C"], "answer": "A"},
-    {"q": "Dummy question 2?", "options": ["A", "B", "C"], "answer": "B"},
+    {"q": "How many steps did Edith climb each evening?",
+     "options": ["Forty", "Ninety-one", "A hundred and twelve"], "answer": "Ninety-one"},
+    {"q": "Why did she keep lighting the lamp?",
+     "options": ["For the boat she might never see", "The harbour was busy",
+                 "To earn her father's wage"],
+     "answer": "For the boat she might never see"},
 ]
 
 

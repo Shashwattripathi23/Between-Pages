@@ -5,6 +5,7 @@ Run with:  streamlit run app.py
 import streamlit as st
 
 import state
+import ui
 from views import landing, reading_test, book_selection, loading, reader
 
 st.set_page_config(page_title="Between the Pages", page_icon="📖", layout="centered")
@@ -19,5 +20,6 @@ PAGES = {
 }
 
 state.init(list(PAGES))
-state.progress_bar()
+ui.load_css()
+ui.running_head(state.current())
 PAGES[state.current()]()

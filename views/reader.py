@@ -1,30 +1,74 @@
 """Module 5 - Sandbox: the reading view."""
+from html import escape
+
 import streamlit as st
 
 import state
+import ui
+
+
+def _toggle_pause():
+    st.session_state.paused = not st.session_state.paused
+
+
+def _skip(n_blocks):
+    st.session_state.now_playing = (st.session_state.now_playing + 1) % n_blocks
+
+
+def _close():
+    state.go_to("landing")
+
+
+def _player(blocks):
+    i = st.session_state.now_playing
+    block = blocks[i]
+    with st.container(key="player"):
+        now, play, skip, regen, vol = st.columns([3.4, 0.9, 0.8, 1.3, 1.5], vertical_alignment="center")
+        ui.html(f"""
+            <div class="bp-now {'paused' if st.session_state.paused else ''}">
+              <div class="bp-eq"><i></i><i></i><i></i><i></i><i></i></div>
+              <div><div class="lbl">Movement {ui.roman(i + 1)} of {ui.roman(len(blocks))}</div>
+              <div class="what">{block['mood']}, {block['pacing']}</div></div>
+            </div>""", now)
+        play.button("Play" if st.session_state.paused else "Pause", key="pl_pause",
+                    type="tertiary", on_click=_toggle_pause)
+        skip.button("Skip", key="pl_skip", type="tertiary", on_click=_skip, args=(len(blocks),))
+        regen.button("Regenerate", key="pl_regen", type="tertiary")  # TODO: send regenerate event
+        vol.slider("Volume", 0, 100, 70, key="volume", label_visibility="collapsed")
+
+
+def _page(doc, blocks):
+    segments = {s["segmentId"]: s for s in doc["segments"]}
+    body, first = "", True
+    for i, block in enumerate(blocks):
+        paras = ""
+        for sid in block["segmentIds"]:
+            paras += f'<p class="{"first" if first else ""}">{escape(segments[sid]["text"])}</p>'
+            first = False
+        marker = "" if i == 0 else f'<div class="bp-mvt"><b>{ui.roman(i + 1)}</b>{block["mood"]}</div>'
+        current = "current" if i == st.session_state.now_playing else ""
+        body += f'{marker}<section class="bp-movement {current}">{paras}</section>'
+
+    ui.html(f"""
+        <article class="bp-paper">
+          <div class="bp-book-head">
+            <div class="ttl">{escape(doc['title'])}</div>
+            <div class="by">{escape(doc['author'])}</div>
+            <div class="orn">&#10022; &#10022; &#10022;</div>
+          </div>
+          {body}
+          <div class="bp-end">Fin.</div>
+        </article>""")
 
 
 def render():
-    doc = st.session_state.document
-    tracks = st.session_state.manifest["tracks"]
+    st.session_state.setdefault("now_playing", 0)
+    st.session_state.setdefault("paused", False)
+    blocks = st.session_state.analysis["blocks"]
+    if st.session_state.now_playing >= len(blocks):
+        st.session_state.now_playing = 0
 
-    st.header(doc["title"])
-    st.caption(doc["author"])
-
-    # Playback controls (dummy)
-    with st.container(border=True):
-        st.write(f"🎵 Now playing: **{tracks[0]['prompt']}**")
-        c1, c2, c3, c4 = st.columns(4)
-        c1.button("⏯ Pause")
-        c2.button("⏭ Skip")
-        c3.button("🔄 Regenerate")
-        c4.slider("Volume", 0, 100, 70, label_visibility="collapsed")
-
-    # Reader view
-    for seg in doc["segments"]:
-        st.write(seg["text"])
-
-    st.divider()
-    left, _, right = st.columns([1, 3, 1])
-    left.button("← Back", on_click=state.go_back, width="stretch")
-    right.button("Finish", on_click=state.go_to, args=("landing",), width="stretch")
+    _player(blocks)
+    _page(st.session_state.document, blocks)
+    ui.nav(next_label="Close the book", on_next=_close)
+    st.container(key="reader-pad")  # room for the docked player
