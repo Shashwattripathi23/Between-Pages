@@ -50,7 +50,7 @@ def render():
     if st.session_state.manifest is None:
         slot = st.empty()
         slot.markdown(_tuning(0), unsafe_allow_html=True)
-        st.session_state.analysis = text_analyzer.analyze(doc, st.session_state.reading_test["wpm"])
+        st.session_state.analysis = text_analyzer.analyze(doc, st.session_state.selected_section, st.session_state.reading_test["wpm"])
         time.sleep(0.7)  # dummy delay
         slot.markdown(_tuning(1), unsafe_allow_html=True)
         time.sleep(0.7)

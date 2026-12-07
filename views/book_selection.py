@@ -8,6 +8,7 @@ def _select(book_id):
     st.session_state.document = bs.load_document(book_id)
     st.session_state.analysis = None   # new text -> old soundtrack is stale
     st.session_state.manifest = None
+    st.session_state.selected_section = 0
 
 
 def render():
@@ -38,7 +39,6 @@ def render():
 
     if current:
         with st.container(key="section"):
-            # TODO: pass the chosen section to the backend
-            st.selectbox("Read from", ["The whole book", "Chapter I", "Chapter II", "Chapter III"])
+            st.session_state.selected_section = st.selectbox("Read from", range(0, current["chapters"]), format_func=bs.get_book_selection)
 
     ui.nav(next_label="Compose the score", next_disabled=current is None)

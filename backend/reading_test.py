@@ -1,5 +1,6 @@
 """Module 1 - Reading Test (stub)."""
 from datetime import datetime, timezone
+import uuid
 
 PASSAGE = (
     "The lamp at Hollow Point had not failed in forty years, and Edith meant to keep it "
@@ -23,10 +24,22 @@ QUESTIONS = [
 
 
 def compute_result(start_ts: float, end_ts: float, answers: list) -> dict:
-    # TODO: real WPM + comprehension scoring
+    # Calculte WPM
+    num_words = len(PASSAGE)
+    minutes = (end_ts - start_ts) / 60.0
+    wpm = round(num_words / minutes)
+    # Comprehension scoring
+    scoring = 0
+    for i, answer in enumerate(answers):
+        if QUESTIONS[i]["answer"] == answer:
+            scoring += 1
+    scoring /= len(QUESTIONS)
     return {
-        "userId": "u_dummy",
-        "wpm": 238,
-        "comprehensionScore": 0.67,
+        "userId": str(uuid.uuid4()),
+        "wpm": wpm,
+        "comprehensionScore": scoring,
         "testedAt": datetime.now(timezone.utc).isoformat(),
     }
+
+if __name__ == "__main__":
+    compute_result(30.5, 200.4, ["A hundred and twelve", "For the boat she might never see"])

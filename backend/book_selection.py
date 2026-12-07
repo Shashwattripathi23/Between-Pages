@@ -1,5 +1,5 @@
 """Module 2 - Book Selection (stub). Books come only from the built-in library."""
-from get_book_text import get_library_book
+from .get_book_text import get_library_book, download_gutenberg
 
 LIBRARY = [
     {"id": 76, "title": "Adventures of Huckleberry Finn", "author": "Mark Twain",
@@ -13,16 +13,23 @@ LIBRARY = [
     {"id": 11, "title": "Alice's Adventures in Wonderland", "author": "Lewis Carroll",
      "year": 1865, "note": "Fantasy · Children · Imaginary places"},
     {"id": 345, "title": "Dracula", "author": "Bram Stoker",
-     "year": 1897, "note": "Vampires · Horror · Count Dracula"},
-    {"id": 98, "title": "A Tale of Two Cities", "author": "Charles Dickens",
-     "year": 1859, "note": "France · War · Lookalikes"}
+     "year": 1897, "note": "Vampires · Horror · Count Dracula"}
 ]
 
 EMPTY_BOOK = {"id": 0, "title": "Unknown title", "author": "Unknown author", "year": 0, "note": "No note"}
 
+ROMAN_NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
 def parse_passages(text: str):
     passages = text.split("\n\n")
     return [passage.split("\n") for passage in passages]
+
+def get_book_selection(chapter: str):
+    if chapter == 0:
+        return "The whole book"
+    if int(chapter) >= len(ROMAN_NUMERALS):
+        return "Unknown chapter"
+    return f"Chapter {ROMAN_NUMERALS[int(chapter)-1]}"
 
 def load_document(book_id: str) -> dict:
     book = next((b for b in LIBRARY if b["id"] == book_id), EMPTY_BOOK)
@@ -31,25 +38,35 @@ def load_document(book_id: str) -> dict:
             "docId": book_id,
             "title": "Unknown title",
             "author": "Unknown author",
+            "chapters": 0,
             "source": "library",
             "totalWords": 0,
             "segments": [],
         }
     # download book text if necessary
     book_text = get_library_book(book_id)
+    chapter_segments = []
     segments = []
-    passages = parse_passages(book_text)
-    for i in range(10):
-        segments.append({"segmentId": f"s{i + 1}", "index": i,
-                         "text": passages[i], "wordCount": len(book_text.split("\n"))})
+    total_words = 0
+    for chapter_id, chapter in enumerate(book_text):
+        passages = parse_passages(chapter)
+        segments = []
+        for segment_id, segment in enumerate(passages):
+            segments.append({"segmentId": f"s{segment_id +1}", "chapter": chapter_id + 1,
+                         "text": segment, "wordCount": len(chapter.split("\n"))})
+        total_words += sum([s["wordCount"] for s in segments])
+        chapter_segments.append(segments)
+    
     return {
         "docId": book_id,
         "title": book["title"],
         "author": book["author"],
+        "chapters": len(chapter_segments),
         "source": "library",
-        "totalWords": sum(s["wordCount"] for s in segments),
-        "segments": segments,
+        "totalWords": total_words,
+        "segments": chapter_segments,
     }
 
 if __name__ == "__main__":
-    print(load_document(64317))
+    for book in LIBRARY:
+        download_gutenberg(book["id"])

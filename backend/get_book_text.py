@@ -1,38 +1,28 @@
 import requests
 from pathlib import Path
-from os.path import isfile
-from os import makedirs
+from os.path import isfile, isdir
+from os import makedirs, listdir
 import re
 
 GUTENBERG_BASE_URL = "https://www.gutenberg.org/cache/epub"
 DOWNLOAD_DIR = Path(__file__).resolve().parent.parent / "assets" / "books"
-FIRST_CHAPTER_REGEX = r"^[^\S\r\n]{5,}((CHAPTER|Chapter)[^\S\r\n])?(?:I|1)[^\S\r\n]*$"
-CHAPTERS_REGEX = r"^[^\S\r\n]{5,}((CHAPTER|Chapter)[^\S\r\n])?(?:(M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3}))|\d*)[.]?[^\S\r\n]*$"
 
 def get_library_book(book_id: int):
-    filepath = DOWNLOAD_DIR / f"{book_id}.txt"
-    if isfile(filepath):
-        with open(DOWNLOAD_DIR / f"{book_id}.txt", "r") as file:
-            text = file.read()
-        preprocessed_text = preprocess_book(text)
-        return preprocessed_text
-    return download_gutenberg(book_id)
+    book_dirpath = DOWNLOAD_DIR / f"{book_id}"
+    book = []
+    if isdir(book_dirpath):
+        for file in listdir(book_dirpath):
+            if "rest" in file:
+                continue
+            with open(book_dirpath / file, "r") as f:
+                text = f.read()
+            book.append(preprocess_text(text))
+        return book
+    print(f"Please download the book with book_id={book_id} first.")
+    return book
 
-def preprocess_book(text: str):
-    # check for the first chapter heading
-    if not re.search(FIRST_CHAPTER_REGEX, text, flags=re.MULTILINE):
-        print("No first chapter heading detected.")
-        return text
-    # remove all text before first chapter heading
-    matches = re.finditer(FIRST_CHAPTER_REGEX, text, flags=re.MULTILINE)
-    for match in matches:
-        text = text[match.end():]
-    # remove all other chapter headings
-    if not re.search(CHAPTERS_REGEX, text, flags=re.MULTILINE):
-        print("No chapter headings detected.")
-        return text
-    for match in matches:
-        text = text[:match.start()] + "\n" + text[match.end():]
+def preprocess_text(text: str):
+    text = text.replace("*", "").replace("_", "")
     return text
 
 def clean_gutenberg(text: str):
@@ -45,10 +35,16 @@ def clean_gutenberg(text: str):
     while not clean_lines[-1].strip():
         clean_lines = clean_lines[:-1]
     cleaned_text = "\n".join(clean_lines).replace("\r", "")
-    return preprocess_book(cleaned_text)
+    return cleaned_text
 
 def download_gutenberg(gutenberg_id: int):
-    filepath = DOWNLOAD_DIR / f"{gutenberg_id}.txt"
+    filepath = DOWNLOAD_DIR / f"{gutenberg_id}" / f"{gutenberg_id}.txt"
+    if isfile(DOWNLOAD_DIR / f"{gutenberg_id}" / f"{gutenberg_id}-1.txt") or isfile(filepath):
+        print(f"File (book ID={gutenberg_id}) is already present and parsed.")
+        return ""
+    if isfile(filepath):
+        print(f"Please parse the book with ID={gutenberg_id}.")
+        return ""
     url = f"{GUTENBERG_BASE_URL}/{gutenberg_id}/pg{gutenberg_id}.txt"
     response = requests.get(url)
     if response.status_code == 200:
@@ -61,4 +57,4 @@ def download_gutenberg(gutenberg_id: int):
     return ""
 
 if __name__ == "__main__":
-    get_library_book(64317)
+    download_gutenberg(64317)
