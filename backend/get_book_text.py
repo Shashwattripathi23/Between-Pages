@@ -22,7 +22,7 @@ def get_library_book(book_id: int):
     return book
 
 def preprocess_text(text: str):
-    text = text.replace("*", "").replace("_", "")
+    text = text.replace("*", "").replace("_", " ")
     return text
 
 def clean_gutenberg(text: str):

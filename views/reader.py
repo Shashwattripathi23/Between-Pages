@@ -38,12 +38,12 @@ def _player(blocks):
 
 
 def _page(doc, blocks):
-    segments = {s["segmentId"]: s for s in doc["segments"]}
+    segments = {s["segmentId"]: s for s in doc["segments"][st.session_state.selected_section]}
     body, first = "", True
     for i, block in enumerate(blocks):
         paras = ""
         for sid in block["segmentIds"]:
-            paras += f'<p class="{"first" if first else ""}">{escape(segments[sid]["text"])}</p>'
+            paras += f'<p class="{"first" if first else ""}">{escape(" ".join(segments[sid]["text"]))}</p>'
             first = False
         marker = "" if i == 0 else f'<div class="bp-mvt"><b>{ui.roman(i + 1)}</b>{block["mood"]}</div>'
         current = "current" if i == st.session_state.now_playing else ""
