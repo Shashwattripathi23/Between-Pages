@@ -5,6 +5,7 @@ import streamlit as st
 
 import state
 import ui
+from views import audio_player
 
 
 def _toggle_pause():
@@ -72,3 +73,7 @@ def render():
     _page(st.session_state.document, blocks)
     ui.nav(next_label="Close the book", on_next=_close)
     st.container(key="reader-pad")  # room for the docked player
+    # Background music: driven by the Pause / Skip / Volume controls above (no visible player of its own)
+    audio_player.render_player(
+        st.session_state.manifest, index=st.session_state.now_playing,
+        paused=st.session_state.paused, volume=st.session_state.volume / 100, headless=True)
