@@ -45,7 +45,7 @@ def get_segment_information(segments: list[str]):
 def analyze(document: dict, selected_section: int, wpm: int) -> dict:
     # per-segment mood/intensity/pacing/setting, merge into music blocks
     segment_step = 4
-    chapters = range(0, document["chapters"]) if selected_section == 0 else [selected_section]
+    chapters = range(0, document["chapters"]) if selected_section == 0 else [selected_section-1]
     blocks, t = [], 0
     for chapter in chapters:
         segs = document["segments"][chapter]

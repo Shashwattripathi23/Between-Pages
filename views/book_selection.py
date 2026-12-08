@@ -39,6 +39,6 @@ def render():
 
     if current:
         with st.container(key="section"):
-            st.session_state.selected_section = st.selectbox("Read from", range(0, current["chapters"]), format_func=bs.get_book_selection)
+            st.session_state.selected_section = st.selectbox("Read from", range(0, current["chapters"]+1), format_func=bs.get_book_selection)
 
     ui.nav(next_label="Compose the score", next_disabled=current is None)

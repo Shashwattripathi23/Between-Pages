@@ -27,7 +27,7 @@ def parse_passages(text: str):
 def get_book_selection(chapter: str):
     if chapter == 0:
         return "The whole book"
-    if int(chapter) >= len(ROMAN_NUMERALS):
+    if int(chapter) > len(ROMAN_NUMERALS):
         return "Unknown chapter"
     return f"Chapter {ROMAN_NUMERALS[int(chapter)-1]}"
 
