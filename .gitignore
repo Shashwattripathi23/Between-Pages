@@ -27,3 +27,9 @@ audio/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Sound design: keep the fallback loops (generated per-book music stays ignored)
+!static/audio/
+static/audio/*
+!static/audio/fallback/
+!static/audio/fallback/*.wav
