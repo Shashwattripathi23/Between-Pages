@@ -39,7 +39,7 @@ def _player(blocks):
 
 
 def _page(doc, blocks):
-    segments = {s["segmentId"]: s for s in doc["segments"][st.session_state.selected_section]}
+    segments = {s["segmentId"]: s for s in doc["segments"][st.session_state.selected_section-1]} if st.session_state.selected_section != 0 else {s["segmentId"]: s for s in [chapter for chapter in doc["segments"]]}
     body, first = "", True
     for i, block in enumerate(blocks):
         paras = ""
