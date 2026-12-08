@@ -1,0 +1,1002 @@
+{
+ "bookId": 1342,
+ "title": "Pride and Prejudice",
+ "chapter": 9,
+ "source": "1342-9.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:12:53+00:00"
+ },
+ "totalWords": 1730,
+ "moodCounts": {
+  "calm": 22,
+  "joyful": 5,
+  "melancholic": 4,
+  "tense": 4,
+  "mysterious": 2,
+  "eerie": 2
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 110,
+   "text": "Elizabeth passed the chief of the night in her sister’s room, and in the morning had the pleasure of being able to send a tolerable answer to the inquiries which she very early received from Mr. Bingley by a housemaid, and some time afterwards from the two elegant ladies who waited on his sisters. In spite of this amendment, however, she requested to have a note sent to Longbourn, desiring her mother to visit Jane, and form her own judgment of her situation. The note was immediately despatched, and its contents as quickly complied with. Mrs. Bennet, accompanied by her two youngest girls, reached Netherfield soon after the family breakfast.",
+   "mood": "calm",
+   "intensity": 0.28,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "room"
+   ],
+   "emotions": {
+    "anger": 0.4781,
+    "disgust": 0.1967,
+    "neutral": 0.1746,
+    "joy": 0.122,
+    "sadness": 0.0195,
+    "fear": 0.0046,
+    "surprise": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 18.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 116,
+   "text": "Had she found Jane in any apparent danger, Mrs. Bennet would have been very miserable; but being satisfied on seeing her that her illness was not alarming, she had no wish of her recovering immediately, as her restoration to health would probably remove her from Netherfield. She would not listen, therefore, to her daughter’s proposal of being carried home; neither did the apothecary, who arrived about the same time, think it at all advisable. After sitting a little while with Jane, on Miss Bingley’s appearance and invitation, the mother and three daughters all attended her into the breakfast parlour. Bingley met them with hopes that Mrs. Bennet had not found Miss Bennet worse than she expected.",
+   "mood": "melancholic",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.8921,
+    "neutral": 0.0335,
+    "disgust": 0.0304,
+    "fear": 0.023,
+    "joy": 0.0167,
+    "anger": 0.0022,
+    "surprise": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 19.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“Indeed I have, sir,” was her answer. “She is a great deal too ill to be moved. Mr. Jones says we must not think of moving her. We must trespass a little longer on your kindness.”",
+   "mood": "calm",
+   "intensity": 0.31,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4882,
+    "disgust": 0.1764,
+    "fear": 0.1708,
+    "anger": 0.1007,
+    "sadness": 0.0556,
+    "surprise": 0.005,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 7.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“Removed!” cried Bingley. “It must not be thought of. My sister, I am sure, will not hear of her removal.”",
+   "mood": "melancholic",
+   "intensity": 0.4,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5558,
+    "disgust": 0.1544,
+    "anger": 0.1236,
+    "neutral": 0.0944,
+    "fear": 0.0438,
+    "surprise": 0.0264,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 6.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“You may depend upon it, madam,” said Miss Bingley, with cold civility, “that Miss Bennet shall receive every possible attention while she remains with us.”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4854,
+    "anger": 0.4076,
+    "disgust": 0.081,
+    "sadness": 0.012,
+    "fear": 0.0082,
+    "joy": 0.0031,
+    "surprise": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Mrs. Bennet was profuse in her acknowledgments.",
+   "mood": "tense",
+   "intensity": 0.94,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9607,
+    "anger": 0.018,
+    "sadness": 0.0124,
+    "neutral": 0.0063,
+    "joy": 0.0009,
+    "fear": 0.0009,
+    "surprise": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 3.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 121,
+   "text": "“I am sure,” she added, “if it was not for such good friends, I do not know what would become of her, for she is very ill indeed, and suffers a vast deal, though with the greatest patience in the world, which is always the way with her, for she has, without exception, the sweetest temper I ever met with. I often tell my other girls they are nothing to her . You have a sweet room here, Mr. Bingley, and a charming prospect over that gravel walk. I do not know a place in the country that is equal to Netherfield. You will not think of quitting it in a hurry, I hope, though you have but a short lease.”",
+   "mood": "calm",
+   "intensity": 0.82,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "neutral": 0.8697,
+    "disgust": 0.0512,
+    "joy": 0.0238,
+    "sadness": 0.0227,
+    "anger": 0.0202,
+    "surprise": 0.0081,
+    "fear": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 20.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "“Whatever I do is done in a hurry,” replied he; “and therefore if I should resolve to quit Netherfield, I should probably be off in five minutes. At present, however, I consider myself as quite fixed here.”",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6442,
+    "sadness": 0.2085,
+    "anger": 0.0454,
+    "fear": 0.0431,
+    "disgust": 0.0376,
+    "joy": 0.0168,
+    "surprise": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 18.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“That is exactly what I should have supposed of you,” said Elizabeth.",
+   "mood": "calm",
+   "intensity": 0.82,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8686,
+    "surprise": 0.0508,
+    "anger": 0.0313,
+    "disgust": 0.0269,
+    "joy": 0.0145,
+    "fear": 0.0059,
+    "sadness": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“You begin to comprehend me, do you?” cried he, turning towards her.",
+   "mood": "tense",
+   "intensity": 0.67,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7487,
+    "neutral": 0.0742,
+    "disgust": 0.0634,
+    "surprise": 0.0594,
+    "anger": 0.0427,
+    "sadness": 0.0087,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Oh yesI understand you perfectly.”",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5381,
+    "joy": 0.1341,
+    "anger": 0.1204,
+    "fear": 0.1029,
+    "disgust": 0.0733,
+    "surprise": 0.0163,
+    "sadness": 0.0148
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I wish I might take this for a compliment; but to be so easily seen through, I am afraid, is pitiful.”",
+   "mood": "melancholic",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6106,
+    "fear": 0.3526,
+    "neutral": 0.0184,
+    "disgust": 0.0078,
+    "joy": 0.0047,
+    "anger": 0.0031,
+    "surprise": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“That is as it happens. It does not necessarily follow that a deep, intricate character is more or less estimable than such a one as yours.”",
+   "mood": "calm",
+   "intensity": 0.94,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9588,
+    "surprise": 0.0186,
+    "disgust": 0.0069,
+    "anger": 0.0061,
+    "fear": 0.0049,
+    "sadness": 0.0027,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“Lizzy,” cried her mother, “remember where you are, and do not run on in the wild manner that you are suffered to do at home.”",
+   "mood": "calm",
+   "intensity": 0.38,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6099,
+    "fear": 0.2292,
+    "sadness": 0.0947,
+    "anger": 0.0278,
+    "disgust": 0.026,
+    "joy": 0.0068,
+    "surprise": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I did not know before,” continued Bingley, immediately, “that you were a studier of character. It must be an amusing study.”",
+   "mood": "joyful",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9212,
+    "neutral": 0.0355,
+    "disgust": 0.0178,
+    "surprise": 0.0172,
+    "anger": 0.0039,
+    "sadness": 0.0029,
+    "fear": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Yes; but intricate characters are the  most  amusing. They have at least that advantage.”",
+   "mood": "joyful",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9047,
+    "neutral": 0.0675,
+    "disgust": 0.0093,
+    "surprise": 0.0076,
+    "sadness": 0.007,
+    "anger": 0.0029,
+    "fear": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“The country,” said Darcy, “can in general supply but few subjects for such a study. In a country neighbourhood you move in a very confined and unvarying society.”",
+   "mood": "calm",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9185,
+    "surprise": 0.0209,
+    "disgust": 0.0203,
+    "sadness": 0.0202,
+    "fear": 0.0135,
+    "anger": 0.0044,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“But people themselves alter so much, that there is something new to be observed in them for ever.”",
+   "mood": "calm",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8302,
+    "surprise": 0.0808,
+    "disgust": 0.0569,
+    "anger": 0.0163,
+    "fear": 0.0087,
+    "sadness": 0.0045,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“Yes, indeed,” cried Mrs. Bennet, offended by his manner of mentioning a country neighbourhood. “I assure you there is quite as much of  that going on in the country as in town.”",
+   "mood": "tense",
+   "intensity": 0.4,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6566,
+    "anger": 0.2516,
+    "neutral": 0.0721,
+    "sadness": 0.0081,
+    "fear": 0.0075,
+    "surprise": 0.003,
+    "joy": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 10.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "Everybody was surprised; and Darcy, after looking at her for a moment, turned silently away. Mrs. Bennet, who fancied she had gained a complete victory over him, continued her triumph,",
+   "mood": "mysterious",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9809,
+    "neutral": 0.007,
+    "anger": 0.0045,
+    "joy": 0.0027,
+    "disgust": 0.002,
+    "sadness": 0.0018,
+    "fear": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“I cannot see that London has any great advantage over the country, for my part, except the shops and public places. The country is a vast deal pleasanter, is not it, Mr. Bingley?”",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.46,
+    "disgust": 0.2397,
+    "surprise": 0.2033,
+    "anger": 0.0348,
+    "fear": 0.0266,
+    "sadness": 0.0214,
+    "joy": 0.0141
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "“When I am in the country,” he replied, “I never wish to leave it; and when I am in town, it is pretty much the same. They have each their advantages, and I can be equally happy in either.”",
+   "mood": "joyful",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8972,
+    "sadness": 0.0593,
+    "neutral": 0.0277,
+    "disgust": 0.0081,
+    "surprise": 0.0033,
+    "anger": 0.003,
+    "fear": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“Ay, that is because you have the right disposition. But that gentleman,” looking at Darcy, “seemed to think the country was nothing at all.”",
+   "mood": "calm",
+   "intensity": 0.68,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8188,
+    "disgust": 0.1394,
+    "anger": 0.013,
+    "surprise": 0.0123,
+    "fear": 0.0067,
+    "sadness": 0.005,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "“Indeed, mamma, you are mistaken,” said Elizabeth, blushing for her mother. “You quite mistook Mr. Darcy. He only meant that there was not such a variety of people to be met with in the country as in town, which you must acknowledge to be true.”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.459,
+    "disgust": 0.2815,
+    "surprise": 0.1439,
+    "sadness": 0.0565,
+    "anger": 0.0284,
+    "fear": 0.0284,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 11.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“Certainly, my dear, nobody said there were; but as to not meeting with many people in this neighbourhood, I believe there are few neighbourhoods larger. I know we dine with four-and-twenty families.”",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7883,
+    "surprise": 0.1151,
+    "sadness": 0.0388,
+    "disgust": 0.0331,
+    "fear": 0.0131,
+    "joy": 0.0062,
+    "anger": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 56,
+   "text": "Nothing but concern for Elizabeth could enable Bingley to keep his countenance. His sister was less delicate, and directed her eye towards Mr. Darcy with a very expressive smile. Elizabeth, for the sake of saying something that might turn her mother’s thoughts, now asked her if Charlotte Lucas had been at Longbourn since  her  coming away.",
+   "mood": "eerie",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6916,
+    "neutral": 0.1921,
+    "sadness": 0.0307,
+    "anger": 0.0306,
+    "disgust": 0.0303,
+    "joy": 0.02,
+    "surprise": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "“Yes, she called yesterday with her father. What an agreeable man Sir William is, Mr. Bingleyis not he? so much the man of fashion! so genteel and so easy! He has always something to say to everybody.  That is my idea of good breeding; and those persons who fancy themselves very important and never open their mouths quite mistake the matter.”",
+   "mood": "joyful",
+   "intensity": 0.5,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.7154,
+    "neutral": 0.2176,
+    "disgust": 0.0238,
+    "surprise": 0.0189,
+    "sadness": 0.0114,
+    "anger": 0.009,
+    "fear": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 8.7,
+    "exclaimQuestionRate": 0.43,
+    "dialogueRate": 0.29
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Did Charlotte dine with you?”",
+   "mood": "calm",
+   "intensity": 0.31,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6041,
+    "surprise": 0.2953,
+    "anger": 0.0349,
+    "fear": 0.0313,
+    "disgust": 0.0248,
+    "sadness": 0.0057,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 77,
+   "text": "“No, she would go home. I fancy she was wanted about the mince-pies. For my part, Mr. Bingley,  I  always keep servants that can do their own work;  my  daughters are brought up differently. But everybody is to judge for themselves, and the Lucases are a very good sort of girls, I assure you. It is a pity they are not handsome! Not that  I  think Charlotte so  very  plain; but then she is our particular friend.”",
+   "mood": "melancholic",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4551,
+    "neutral": 0.2835,
+    "disgust": 0.0892,
+    "joy": 0.0769,
+    "surprise": 0.0659,
+    "anger": 0.0206,
+    "fear": 0.0088
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.14,
+    "dialogueRate": 0.29
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“She seems a very pleasant young woman,” said Bingley.",
+   "mood": "joyful",
+   "intensity": 0.79,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8607,
+    "neutral": 0.067,
+    "disgust": 0.0563,
+    "sadness": 0.0061,
+    "anger": 0.0054,
+    "surprise": 0.0028,
+    "fear": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 116,
+   "text": "“Oh dear, yes; but you must own she is very plain. Lady Lucas herself has often said so, and envied me Jane’s beauty. I do not like to boast of my own child; but to be sure, Janeone does not often see anybody better looking. It is what everybody says. I do not trust my own partiality. When she was only fifteen there was a gentleman at my brother Gardiner’s in town so much in love with her, that my sister-in-law was sure he would make her an offer before we came away. But, however, he did not. Perhaps he thought her too young. However, he wrote some verses on her, and very pretty they were.”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4824,
+    "disgust": 0.2978,
+    "fear": 0.113,
+    "anger": 0.0356,
+    "sadness": 0.0344,
+    "joy": 0.0274,
+    "surprise": 0.0093
+   },
+   "stats": {
+    "avgSentenceLength": 12.9,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.22
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“And so ended his affection,” said Elizabeth, impatiently. “There has been many a one, I fancy, overcome in the same way. I wonder who first discovered the efficacy of poetry in driving away love!”",
+   "mood": "mysterious",
+   "intensity": 0.49,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6904,
+    "anger": 0.2004,
+    "neutral": 0.0766,
+    "fear": 0.0156,
+    "disgust": 0.0096,
+    "sadness": 0.004,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 11.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“I have been used to consider poetry as the  food  of love,” said Darcy.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8777,
+    "joy": 0.0389,
+    "disgust": 0.0335,
+    "sadness": 0.0215,
+    "surprise": 0.0107,
+    "fear": 0.0097,
+    "anger": 0.008
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "“Of a fine, stout, healthy love it may. Everything nourishes what is strong already. But if it be only a slight, thin sort of inclination, I am convinced that one good sonnet will starve it entirely away.”",
+   "mood": "calm",
+   "intensity": 0.73,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8003,
+    "disgust": 0.0721,
+    "sadness": 0.0515,
+    "joy": 0.0265,
+    "anger": 0.0239,
+    "fear": 0.0224,
+    "surprise": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 12.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 154,
+   "text": "Darcy only smiled; and the general pause which ensued made Elizabeth tremble lest her mother should be exposing herself again. She longed to speak, but could think of nothing to say; and after a short silence Mrs. Bennet began repeating her thanks to Mr. Bingley for his kindness to Jane, with an apology for troubling him also with Lizzy. Mr. Bingley was unaffectedly civil in his answer, and forced his younger sister to be civil also, and say what the occasion required. She performed her part, indeed, without much graciousness, but Mrs. Bennet was satisfied, and soon afterwards ordered her carriage. Upon this signal, the youngest of her daughters put herself forward. The two girls had been whispering to each other during the whole visit; and the result of it was, that the youngest should tax Mr. Bingley with having promised on his first coming into the country to give a ball at Netherfield.",
+   "mood": "eerie",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9307,
+    "neutral": 0.0266,
+    "joy": 0.0142,
+    "sadness": 0.0133,
+    "disgust": 0.0087,
+    "anger": 0.0044,
+    "surprise": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 117,
+   "text": "Lydia was a stout, well-grown girl of fifteen, with a fine complexion and good-humoured countenance; a favourite with her mother, whose affection had brought her into public at an early age. She had high animal spirits, and a sort of natural self-consequence, which the attentions of the officers, to whom her uncle’s good dinners and her own easy manners recommended her, had increased into assurance. She was very equal, therefore, to address Mr. Bingley on the subject of the ball, and abruptly reminded him of his promise; adding, that it would be the most shameful thing in the world if he did not keep it. His answer to this sudden attack was delightful to her mother’s ear.",
+   "mood": "tense",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9081,
+    "neutral": 0.0364,
+    "joy": 0.0241,
+    "sadness": 0.0095,
+    "fear": 0.0087,
+    "anger": 0.0087,
+    "surprise": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 23.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "“I am perfectly ready, I assure you, to keep my engagement; and, when your sister is recovered, you shall, if you please, name the very day of the ball. But you would not wish to be dancing while she is ill?”",
+   "mood": "calm",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6661,
+    "sadness": 0.1238,
+    "fear": 0.0952,
+    "joy": 0.0714,
+    "disgust": 0.0267,
+    "surprise": 0.0086,
+    "anger": 0.0081
+   },
+   "stats": {
+    "avgSentenceLength": 20.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "Lydia declared herself satisfied. “Oh yesit would be much better to wait till Jane was well; and by that time, most likely, Captain Carter would be at Meryton again. And when you have given  your  ball,” she added, “I shall insist on their giving one also. I shall tell Colonel Forster it will be quite a shame if he does not.”",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8192,
+    "disgust": 0.0759,
+    "joy": 0.0502,
+    "sadness": 0.0263,
+    "fear": 0.0111,
+    "anger": 0.0105,
+    "surprise": 0.0069
+   },
+   "stats": {
+    "avgSentenceLength": 15.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 59,
+   "text": "Mrs. Bennet and her daughters then departed, and Elizabeth returned instantly to Jane, leaving her own and her relations’ behaviour to the remarks of the two ladies and Mr. Darcy; the latter of whom, however, could not be prevailed on to join in their censure of  her , in spite of all Miss Bingley’s witticisms on  fine eyes .",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4801,
+    "disgust": 0.3122,
+    "neutral": 0.1047,
+    "sadness": 0.0717,
+    "joy": 0.0169,
+    "surprise": 0.0089,
+    "fear": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

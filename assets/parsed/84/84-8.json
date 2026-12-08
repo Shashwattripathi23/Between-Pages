@@ -1,0 +1,862 @@
+{
+ "bookId": 84,
+ "title": "Frankenstein; or, The Modern Prometheus",
+ "chapter": 8,
+ "source": "84-8.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:13:47+00:00"
+ },
+ "totalWords": 3091,
+ "moodCounts": {
+  "eerie": 11,
+  "melancholic": 10,
+  "calm": 5,
+  "tense": 5,
+  "joyful": 2
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 179,
+   "text": "We passed a few sad hours until eleven o’clock, when the trial was to commence. My father and the rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the whole of this wretched mockery of justice I suffered living torture. It was to be decided whether the result of my curiosity and lawless devices would cause the death of two of my fellow beings: one a smiling babe full of innocence and joy, the other far more dreadfully murdered, with every aggravation of infamy that could make the murder memorable in horror. Justine also was a girl of merit and possessed qualities which promised to render her life happy; now all was to be obliterated in an ignominious grave, and I the cause! A thousand times rather would I have confessed myself guilty of the crime ascribed to Justine, but I was absent when it was committed, and such a declaration would have been considered as the ravings of a madman and would not have exculpated her who suffered through me.",
+   "mood": "eerie",
+   "intensity": 0.95,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9629,
+    "disgust": 0.0172,
+    "sadness": 0.0102,
+    "anger": 0.0053,
+    "neutral": 0.0018,
+    "surprise": 0.0018,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 29.8,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 153,
+   "text": "The appearance of Justine was calm. She was dressed in mourning, and her countenance, always engaging, was rendered, by the solemnity of her feelings, exquisitely beautiful. Yet she appeared confident in innocence and did not tremble, although gazed on and execrated by thousands, for all the kindness which her beauty might otherwise have excited was obliterated in the minds of the spectators by the imagination of the enormity she was supposed to have committed. She was tranquil, yet her tranquillity was evidently constrained; and as her confusion had before been adduced as a proof of her guilt, she worked up her mind to an appearance of courage. When she entered the court she threw her eyes round it and quickly discovered where we were seated. A tear seemed to dim her eye when she saw us, but she quickly recovered herself, and a look of sorrowful affection seemed to attest her utter guiltlessness.",
+   "mood": "melancholic",
+   "intensity": 0.67,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7614,
+    "joy": 0.0933,
+    "neutral": 0.07,
+    "fear": 0.0518,
+    "disgust": 0.0182,
+    "anger": 0.003,
+    "surprise": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 25.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 205,
+   "text": "The trial began, and after the advocate against her had stated the charge, several witnesses were called. Several strange facts combined against her, which might have staggered anyone who had not such proof of her innocence as I had. She had been out the whole of the night on which the murder had been committed and towards morning had been perceived by a market-woman not far from the spot where the body of the murdered child had been afterwards found. The woman asked her what she did there, but she looked very strangely and only returned a confused and unintelligible answer. She returned to the house about eight o’clock, and when one inquired where she had passed the night, she replied that she had been looking for the child and demanded earnestly if anything had been heard concerning him. When shown the body, she fell into violent hysterics and kept her bed for several days. The picture was then produced which the servant had found in her pocket; and when Elizabeth, in a faltering voice, proved that it was the same which, an hour before the child had been missed, she had placed round his neck, a murmur of horror and indignation filled the court.",
+   "mood": "eerie",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [
+    "night",
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.9393,
+    "anger": 0.0218,
+    "surprise": 0.0169,
+    "disgust": 0.0155,
+    "neutral": 0.0037,
+    "sadness": 0.0019,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 29.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 48,
+   "text": "Justine was called on for her defence. As the trial had proceeded, her countenance had altered. Surprise, horror, and misery were strongly expressed. Sometimes she struggled with her tears, but when she was desired to plead, she collected her powers and spoke in an audible although variable voice.",
+   "mood": "eerie",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7328,
+    "surprise": 0.193,
+    "sadness": 0.0287,
+    "disgust": 0.0206,
+    "neutral": 0.016,
+    "joy": 0.0047,
+    "anger": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 63,
+   "text": "“God knows,” she said, “how entirely I am innocent. But I do not pretend that my protestations should acquit me; I rest my innocence on a plain and simple explanation of the facts which have been adduced against me, and I hope the character I have always borne will incline my judges to a favourable interpretation where any circumstance appears doubtful or suspicious.”",
+   "mood": "eerie",
+   "intensity": 0.34,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5399,
+    "neutral": 0.2004,
+    "joy": 0.1221,
+    "anger": 0.0767,
+    "disgust": 0.0275,
+    "sadness": 0.027,
+    "surprise": 0.0064
+   },
+   "stats": {
+    "avgSentenceLength": 31.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 214,
+   "text": "She then related that, by the permission of Elizabeth, she had passed the evening of the night on which the murder had been committed at the house of an aunt at Chêne, a village situated at about a league from Geneva. On her return, at about nine o’clock, she met a man who asked her if she had seen anything of the child who was lost. She was alarmed by this account and passed several hours in looking for him, when the gates of Geneva were shut, and she was forced to remain several hours of the night in a barn belonging to a cottage, being unwilling to call up the inhabitants, to whom she was well known. Most of the night she spent here watching; towards morning she believed that she slept for a few minutes; some steps disturbed her, and she awoke. It was dawn, and she quitted her asylum, that she might again endeavour to find my brother. If she had gone near the spot where his body lay, it was without her knowledge. That she had been bewildered when questioned by the market-woman was not surprising, since she had passed a sleepless night and the fate of poor William was yet uncertain. Concerning the picture she could give no account.",
+   "mood": "eerie",
+   "intensity": 0.95,
+   "pacing": "slow",
+   "setting": [
+    "night",
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.9685,
+    "surprise": 0.017,
+    "anger": 0.0054,
+    "disgust": 0.003,
+    "neutral": 0.0027,
+    "sadness": 0.0027,
+    "joy": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 26.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 113,
+   "text": "“I know,” continued the unhappy victim, “how heavily and fatally this one circumstance weighs against me, but I have no power of explaining it; and when I have expressed my utter ignorance, I am only left to conjecture concerning the probabilities by which it might have been placed in my pocket. But here also I am checked. I believe that I have no enemy on earth, and none surely would have been so wicked as to destroy me wantonly. Did the murderer place it there? I know of no opportunity afforded him for so doing; or, if I had, why should he have stolen the jewel, to part with it again so soon?",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.2578,
+    "sadness": 0.2435,
+    "anger": 0.1837,
+    "fear": 0.1495,
+    "disgust": 0.1465,
+    "surprise": 0.0156,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 22.6,
+    "exclaimQuestionRate": 0.4,
+    "dialogueRate": 0.6
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 52,
+   "text": "“I commit my cause to the justice of my judges, yet I see no room for hope. I beg permission to have a few witnesses examined concerning my character, and if their testimony shall not overweigh my supposed guilt, I must be condemned, although I would pledge my salvation on my innocence.”",
+   "mood": "melancholic",
+   "intensity": 0.63,
+   "pacing": "slow",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "sadness": 0.7635,
+    "disgust": 0.1352,
+    "anger": 0.0606,
+    "neutral": 0.02,
+    "fear": 0.0161,
+    "joy": 0.0036,
+    "surprise": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 66,
+   "text": "Several witnesses were called who had known her for many years, and they spoke well of her; but fear and hatred of the crime of which they supposed her guilty rendered them timorous and unwilling to come forward. Elizabeth saw even this last resource, her excellent dispositions and irreproachable conduct, about to fail the accused, when, although violently agitated, she desired permission to address the court.",
+   "mood": "tense",
+   "intensity": 0.32,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.608,
+    "fear": 0.2925,
+    "disgust": 0.0446,
+    "neutral": 0.0437,
+    "sadness": 0.0059,
+    "surprise": 0.003,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 33.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 269,
+   "text": "“I am,” said she, “the cousin of the unhappy child who was murdered, or rather his sister, for I was educated by and have lived with his parents ever since and even long before his birth. It may therefore be judged indecent in me to come forward on this occasion, but when I see a fellow creature about to perish through the cowardice of her pretended friends, I wish to be allowed to speak, that I may say what I know of her character. I am well acquainted with the accused. I have lived in the same house with her, at one time for five and at another for nearly two years. During all that period she appeared to me the most amiable and benevolent of human creatures. She nursed Madame Frankenstein, my aunt, in her last illness, with the greatest affection and care and afterwards attended her own mother during a tedious illness, in a manner that excited the admiration of all who knew her, after which she again lived in my uncle’s house, where she was beloved by all the family. She was warmly attached to the child who is now dead and acted towards him like a most affectionate mother. For my own part, I do not hesitate to say that, notwithstanding all the evidence produced against her, I believe and rely on her perfect innocence. She had no temptation for such an action; as to the bauble on which the chief proof rests, if she had earnestly desired it, I should have willingly given it to her, so much do I esteem and value her.”",
+   "mood": "tense",
+   "intensity": 0.47,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.6721,
+    "fear": 0.205,
+    "neutral": 0.0512,
+    "anger": 0.0462,
+    "sadness": 0.016,
+    "joy": 0.0083,
+    "surprise": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 29.9,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.44
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 164,
+   "text": "A murmur of approbation followed Elizabeth’s simple and powerful appeal, but it was excited by her generous interference, and not in favour of poor Justine, on whom the public indignation was turned with renewed violence, charging her with the blackest ingratitude. She herself wept as Elizabeth spoke, but she did not answer. My own agitation and anguish was extreme during the whole trial. I believed in her innocence; I knew it. Could the dæmon who had (I did not for a minute doubt) murdered my brother also in his hellish sport have betrayed the innocent to death and ignominy? I could not sustain the horror of my situation, and when I perceived that the popular voice and the countenances of the judges had already condemned my unhappy victim, I rushed out of the court in agony. The tortures of the accused did not equal mine; she was sustained by innocence, but the fangs of remorse tore my bosom and would not forgo their hold.",
+   "mood": "eerie",
+   "intensity": 0.48,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6574,
+    "anger": 0.1728,
+    "sadness": 0.1173,
+    "disgust": 0.0383,
+    "neutral": 0.0088,
+    "surprise": 0.0027,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 23.4,
+    "exclaimQuestionRate": 0.14,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 54,
+   "text": "I passed a night of unmingled wretchedness. In the morning I went to the court; my lips and throat were parched. I dared not ask the fatal question, but I was known, and the officer guessed the cause of my visit. The ballots had been thrown; they were all black, and Justine was condemned.",
+   "mood": "eerie",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.4212,
+    "disgust": 0.4013,
+    "sadness": 0.1228,
+    "anger": 0.0433,
+    "neutral": 0.0069,
+    "surprise": 0.0031,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 13.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 92,
+   "text": "I cannot pretend to describe what I then felt. I had before experienced sensations of horror, and I have endeavoured to bestow upon them adequate expressions, but words cannot convey an idea of the heart-sickening despair that I then endured. The person to whom I addressed myself added that Justine had already confessed her guilt. “That evidence,” he observed, “was hardly required in so glaring a case, but I am glad of it, and, indeed, none of our judges like to condemn a criminal upon circumstantial evidence, be it ever so decisive.”",
+   "mood": "melancholic",
+   "intensity": 0.16,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5217,
+    "fear": 0.3611,
+    "joy": 0.083,
+    "neutral": 0.0188,
+    "disgust": 0.0077,
+    "surprise": 0.0056,
+    "anger": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 49,
+   "text": "This was strange and unexpected intelligence; what could it mean? Had my eyes deceived me? And was I really as mad as the whole world would believe me to be if I disclosed the object of my suspicions? I hastened to return home, and Elizabeth eagerly demanded the result.",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.3958,
+    "surprise": 0.3467,
+    "anger": 0.2139,
+    "neutral": 0.0208,
+    "joy": 0.0117,
+    "disgust": 0.0085,
+    "sadness": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 12.2,
+    "exclaimQuestionRate": 0.75,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“My cousin,” replied I, “it is decided as you may have expected; all judges had rather that ten innocent should suffer than that one guilty should escape. But she has confessed.”",
+   "mood": "melancholic",
+   "intensity": 0.34,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5882,
+    "neutral": 0.2479,
+    "disgust": 0.0734,
+    "anger": 0.0492,
+    "joy": 0.0176,
+    "fear": 0.0172,
+    "surprise": 0.0066
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 66,
+   "text": "This was a dire blow to poor Elizabeth, who had relied with firmness upon Justine’s innocence. “Alas!” said she. “How shall I ever again believe in human goodness? Justine, whom I loved and esteemed as my sister, how could she put on those smiles of innocence only to betray? Her mild eyes seemed incapable of any severity or guile, and yet she has committed a murder.”",
+   "mood": "eerie",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4034,
+    "anger": 0.2738,
+    "sadness": 0.1736,
+    "disgust": 0.1209,
+    "neutral": 0.0169,
+    "surprise": 0.0099,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 13.2,
+    "exclaimQuestionRate": 0.6,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 71,
+   "text": "Soon after we heard that the poor victim had expressed a desire to see my cousin. My father wished her not to go but said that he left it to her own judgment and feelings to decide. “Yes,” said Elizabeth, “I will go, although she is guilty; and you, Victor, shall accompany me; I cannot go alone.” The idea of this visit was torture to me, yet I could not refuse.",
+   "mood": "calm",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.48,
+    "sadness": 0.224,
+    "anger": 0.1776,
+    "fear": 0.0832,
+    "neutral": 0.0293,
+    "joy": 0.0051,
+    "surprise": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 23.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 56,
+   "text": "We entered the gloomy prison chamber and beheld Justine sitting on some straw at the farther end; her hands were manacled, and her head rested on her knees. She rose on seeing us enter, and when we were left alone with her, she threw herself at the feet of Elizabeth, weeping bitterly. My cousin wept also.",
+   "mood": "melancholic",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.8983,
+    "disgust": 0.0561,
+    "anger": 0.024,
+    "neutral": 0.0145,
+    "fear": 0.0034,
+    "joy": 0.0019,
+    "surprise": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 18.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“Oh, Justine!” said she. “Why did you rob me of my last consolation? I relied on your innocence, and although I was then very wretched, I was not so miserable as I am now.”",
+   "mood": "melancholic",
+   "intensity": 0.58,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6943,
+    "disgust": 0.1115,
+    "fear": 0.1037,
+    "anger": 0.042,
+    "neutral": 0.0239,
+    "surprise": 0.0213,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 11.3,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“And do you also believe that I am so very, very wicked? Do you also join with my enemies to crush me, to condemn me as a murderer?” Her voice was suffocated with sobs.",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4083,
+    "fear": 0.3496,
+    "sadness": 0.11,
+    "anger": 0.097,
+    "neutral": 0.0244,
+    "surprise": 0.0091,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 64,
+   "text": "“Rise, my poor girl,” said Elizabeth; “why do you kneel, if you are innocent? I am not one of your enemies, I believed you guiltless, notwithstanding every evidence, until I heard that you had yourself declared your guilt. That report, you say, is false; and be assured, dear Justine, that nothing can shake my confidence in you for a moment, but your own confession.”",
+   "mood": "tense",
+   "intensity": 0.21,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5092,
+    "anger": 0.296,
+    "disgust": 0.0819,
+    "neutral": 0.0765,
+    "sadness": 0.0287,
+    "joy": 0.0042,
+    "surprise": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 21.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 119,
+   "text": "“I did confess, but I confessed a lie. I confessed, that I might obtain absolution; but now that falsehood lies heavier at my heart than all my other sins. The God of heaven forgive me! Ever since I was condemned, my confessor has besieged me; he threatened and menaced, until I almost began to think that I was the monster that he said I was. He threatened excommunication and hell fire in my last moments if I continued obdurate. Dear lady, I had none to support me; all looked on me as a wretch doomed to ignominy and perdition. What could I do? In an evil hour I subscribed to a lie; and now only am I truly miserable.”",
+   "mood": "eerie",
+   "intensity": 0.38,
+   "pacing": "medium",
+   "setting": [
+    "fire"
+   ],
+   "emotions": {
+    "fear": 0.5893,
+    "sadness": 0.2107,
+    "anger": 0.1185,
+    "disgust": 0.0639,
+    "neutral": 0.0125,
+    "surprise": 0.0032,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 14.9,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 79,
+   "text": "She paused, weeping, and then continued, “I thought with horror, my sweet lady, that you should believe your Justine, whom your blessed aunt had so highly honoured, and whom you loved, was a creature capable of a crime which none but the devil himself could have perpetrated. Dear William! dearest blessed child! I soon shall see you again in heaven, where we shall all be happy; and that consoles me, going as I am to suffer ignominy and death.”",
+   "mood": "eerie",
+   "intensity": 0.94,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9578,
+    "sadness": 0.0185,
+    "neutral": 0.0074,
+    "surprise": 0.0068,
+    "disgust": 0.0045,
+    "anger": 0.0027,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 19.8,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 71,
+   "text": "“Oh, Justine! Forgive me for having for one moment distrusted you. Why did you confess? But do not mourn, dear girl. Do not fear. I will proclaim, I will prove your innocence. I will melt the stony hearts of your enemies by my tears and prayers. You shall not die! You, my playfellow, my companion, my sister, perish on the scaffold! No! No! I never could survive so horrible a misfortune.”",
+   "mood": "tense",
+   "intensity": 0.39,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5864,
+    "sadness": 0.1966,
+    "disgust": 0.1037,
+    "anger": 0.0915,
+    "neutral": 0.0146,
+    "surprise": 0.0046,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 5.9,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.17
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 72,
+   "text": "Justine shook her head mournfully. “I do not fear to die,” she said; “that pang is past. God raises my weakness and gives me courage to endure the worst. I leave a sad and bitter world; and if you remember me and think of me as of one unjustly condemned, I am resigned to the fate awaiting me. Learn from me, dear lady, to submit in patience to the will of heaven!”",
+   "mood": "melancholic",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9345,
+    "fear": 0.0351,
+    "anger": 0.0093,
+    "disgust": 0.0091,
+    "neutral": 0.0087,
+    "joy": 0.0026,
+    "surprise": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 14.4,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 105,
+   "text": "During this conversation I had retired to a corner of the prison room, where I could conceal the horrid anguish that possessed me. Despair! Who dared talk of that? The poor victim, who on the morrow was to pass the awful boundary between life and death, felt not, as I did, such deep and bitter agony. I gnashed my teeth and ground them together, uttering a groan that came from my inmost soul. Justine started. When she saw who it was, she approached me and said, “Dear sir, you are very kind to visit me; you, I hope, do not believe that I am guilty?”",
+   "mood": "eerie",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.4296,
+    "sadness": 0.2321,
+    "disgust": 0.201,
+    "anger": 0.0868,
+    "neutral": 0.0397,
+    "surprise": 0.0091,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.43,
+    "dialogueRate": 0.29
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "I could not answer. “No, Justine,” said Elizabeth; “he is more convinced of your innocence than I was, for even when he heard that you had confessed, he did not credit it.”",
+   "mood": "calm",
+   "intensity": 0.3,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5392,
+    "disgust": 0.2365,
+    "anger": 0.0844,
+    "sadness": 0.0549,
+    "fear": 0.0499,
+    "surprise": 0.03,
+    "joy": 0.0051
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "“I truly thank him. In these last moments I feel the sincerest gratitude towards those who think of me with kindness. How sweet is the affection of others to such a wretch as I am! It removes more than half my misfortune, and I feel as if I could die in peace now that my innocence is acknowledged by you, dear lady, and your cousin.”",
+   "mood": "joyful",
+   "intensity": 0.89,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9241,
+    "neutral": 0.0359,
+    "sadness": 0.0228,
+    "disgust": 0.0085,
+    "anger": 0.0049,
+    "surprise": 0.0033,
+    "fear": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 16.2,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 128,
+   "text": "Thus the poor sufferer tried to comfort others and herself. She indeed gained the resignation she desired. But I, the true murderer, felt the never-dying worm alive in my bosom, which allowed of no hope or consolation. Elizabeth also wept and was unhappy, but hers also was the misery of innocence, which, like a cloud that passes over the fair moon, for a while hides but cannot tarnish its brightness. Anguish and despair had penetrated into the core of my heart; I bore a hell within me which nothing could extinguish. We stayed several hours with Justine, and it was with great difficulty that Elizabeth could tear herself away. “I wish,” cried she, “that I were to die with you; I cannot live in this world of misery.”",
+   "mood": "melancholic",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9762,
+    "neutral": 0.007,
+    "fear": 0.007,
+    "disgust": 0.0052,
+    "joy": 0.0018,
+    "anger": 0.0016,
+    "surprise": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 18.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.57
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 63,
+   "text": "Justine assumed an air of cheerfulness, while she with difficulty repressed her bitter tears. She embraced Elizabeth and said in a voice of half-suppressed emotion, “Farewell, sweet lady, dearest Elizabeth, my beloved and only friend; may heaven, in its bounty, bless and preserve you; may this be the last misfortune that you will ever suffer! Live, and be happy, and make others so.”",
+   "mood": "joyful",
+   "intensity": 0.85,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.892,
+    "neutral": 0.0421,
+    "sadness": 0.0346,
+    "anger": 0.0205,
+    "disgust": 0.0078,
+    "surprise": 0.0022,
+    "fear": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 83,
+   "text": "And on the morrow Justine died. Elizabeth’s heart-rending eloquence failed to move the judges from their settled conviction in the criminality of the saintly sufferer. My passionate and indignant appeals were lost upon them. And when I received their cold answers and heard the harsh, unfeeling reasoning of these men, my purposed avowal died away on my lips. Thus I might proclaim myself a madman, but not revoke the sentence passed upon my wretched victim. She perished on the scaffold as a murderess!",
+   "mood": "tense",
+   "intensity": 0.91,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9404,
+    "sadness": 0.0309,
+    "disgust": 0.0212,
+    "fear": 0.0033,
+    "neutral": 0.0026,
+    "surprise": 0.0009,
+    "joy": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 13.8,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 162,
+   "text": "From the tortures of my own heart, I turned to contemplate the deep and voiceless grief of my Elizabeth. This also was my doing! And my father’s woe, and the desolation of that late so smiling home all was the work of my thrice-accursed hands! Ye weep, unhappy ones, but these are not your last tears! Again shall you raise the funeral wail, and the sound of your lamentations shall again and again be heard! Frankenstein, your son, your kinsman, your early, much-loved friend; he who would spend each vital drop of blood for your sakes, who has no thought nor sense of joy except as it is mirrored also in your dear countenances, who would fill the air with blessings and spend his life in serving you—he bids you weep, to shed countless tears; happy beyond his hopes, if thus inexorable fate be satisfied, and if the destruction pause before the peace of the grave have succeeded to your sad torments!",
+   "mood": "melancholic",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9694,
+    "anger": 0.0107,
+    "neutral": 0.0056,
+    "disgust": 0.0044,
+    "fear": 0.0038,
+    "joy": 0.0032,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.83,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "Thus spoke my prophetic soul, as, torn by remorse, horror, and despair, I beheld those I loved spend vain sorrow upon the graves of William and Justine, the first hapless victims to my unhallowed arts.",
+   "mood": "melancholic",
+   "intensity": 0.37,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6755,
+    "fear": 0.3071,
+    "neutral": 0.0076,
+    "joy": 0.0033,
+    "disgust": 0.0025,
+    "surprise": 0.0022,
+    "anger": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

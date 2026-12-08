@@ -53,7 +53,7 @@ def load_document(book_id: str) -> dict:
         segments = []
         for segment_id, segment in enumerate(passages):
             segments.append({"segmentId": f"s{segment_id +1}", "chapter": chapter_id + 1,
-                         "text": segment, "wordCount": len(chapter.split("\n"))})
+                         "text": segment, "wordCount": len(" ".join(segment).split())})
         total_words += sum([s["wordCount"] for s in segments])
         chapter_segments.append(segments)
     

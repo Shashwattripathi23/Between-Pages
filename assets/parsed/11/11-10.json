@@ -1,0 +1,2067 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 10,
+ "source": "11-10.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:15:05+00:00"
+ },
+ "totalWords": 2037,
+ "moodCounts": {
+  "calm": 44,
+  "tense": 13,
+  "mysterious": 7,
+  "eerie": 7,
+  "melancholic": 5,
+  "joyful": 5
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 78,
+   "text": "The Mock Turtle sighed deeply, and drew the back of one flapper across his eyes. He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice. “Same as if he had a bone in his throat,” said the Gryphon: and it set to work shaking him and punching him in the back. At last the Mock Turtle recovered his voice, and, with tears running down his cheeks, he went on again:—",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3684,
+    "fear": 0.198,
+    "sadness": 0.1851,
+    "neutral": 0.1741,
+    "anger": 0.0609,
+    "surprise": 0.0101,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "“You may not have lived much under the sea—” (“I haven’t,” said Alice)—“and perhaps you were never even introduced to a lobster—” (Alice began to say “I once tasted—” but checked herself hastily, and said “No, never”) “—so you can have no idea what a delightful thing a Lobster Quadrille is!”",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "slow",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "neutral": 0.4491,
+    "surprise": 0.2006,
+    "disgust": 0.1354,
+    "joy": 0.1103,
+    "fear": 0.0486,
+    "anger": 0.0346,
+    "sadness": 0.0214
+   },
+   "stats": {
+    "avgSentenceLength": 51.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 12.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“No, indeed,” said Alice. “What sort of a dance is it?”",
+   "mood": "calm",
+   "intensity": 0.32,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5239,
+    "disgust": 0.199,
+    "surprise": 0.1598,
+    "anger": 0.0688,
+    "fear": 0.0383,
+    "sadness": 0.0064,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Why,” said the Gryphon, “you first form into a line along the sea-shore—”",
+   "mood": "mysterious",
+   "intensity": 0.45,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "surprise": 0.672,
+    "neutral": 0.2252,
+    "fear": 0.0492,
+    "anger": 0.0325,
+    "disgust": 0.0165,
+    "sadness": 0.0023,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Two lines!” cried the Mock Turtle. “Seals, turtles, salmon, and so on; then, when you’ve cleared all the jelly-fish out of the way—”",
+   "mood": "calm",
+   "intensity": 0.52,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6511,
+    "disgust": 0.1302,
+    "anger": 0.1277,
+    "surprise": 0.044,
+    "fear": 0.0237,
+    "joy": 0.0172,
+    "sadness": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“ That  generally takes some time,” interrupted the Gryphon.",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9463,
+    "disgust": 0.0141,
+    "surprise": 0.0126,
+    "sadness": 0.0102,
+    "fear": 0.0081,
+    "anger": 0.0051,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“—you advance twice—”",
+   "mood": "calm",
+   "intensity": 0.66,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7538,
+    "anger": 0.0923,
+    "fear": 0.0421,
+    "surprise": 0.041,
+    "disgust": 0.0384,
+    "sadness": 0.0174,
+    "joy": 0.015
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Each with a lobster as a partner!” cried the Gryphon.",
+   "mood": "tense",
+   "intensity": 0.29,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5551,
+    "disgust": 0.2622,
+    "neutral": 0.0818,
+    "surprise": 0.0461,
+    "fear": 0.0395,
+    "sadness": 0.0095,
+    "joy": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Of course,” the Mock Turtle said: “advance twice, set to partners—”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9476,
+    "fear": 0.0162,
+    "disgust": 0.0116,
+    "anger": 0.0099,
+    "surprise": 0.0065,
+    "sadness": 0.0054,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“—change lobsters, and retire in same order,” continued the Gryphon.",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8776,
+    "surprise": 0.0308,
+    "disgust": 0.028,
+    "anger": 0.0255,
+    "sadness": 0.0173,
+    "fear": 0.0118,
+    "joy": 0.009
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Then, you know,” the Mock Turtle went on, “you throw the—”",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3874,
+    "anger": 0.3188,
+    "disgust": 0.2236,
+    "fear": 0.0455,
+    "joy": 0.0094,
+    "surprise": 0.0092,
+    "sadness": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“The lobsters!” shouted the Gryphon, with a bound into the air.",
+   "mood": "tense",
+   "intensity": 0.3,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5596,
+    "disgust": 0.263,
+    "fear": 0.1174,
+    "neutral": 0.0278,
+    "surprise": 0.018,
+    "sadness": 0.0108,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“—as far out to sea as you can—”",
+   "mood": "calm",
+   "intensity": 0.72,
+   "pacing": "fast",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "neutral": 0.8088,
+    "fear": 0.092,
+    "anger": 0.0437,
+    "disgust": 0.0221,
+    "sadness": 0.0167,
+    "joy": 0.0093,
+    "surprise": 0.0073
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Swim after them!” screamed the Gryphon.",
+   "mood": "tense",
+   "intensity": 0.46,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6098,
+    "fear": 0.1529,
+    "neutral": 0.1519,
+    "disgust": 0.0347,
+    "surprise": 0.0316,
+    "sadness": 0.0114,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Turn a somersault in the sea!” cried the Mock Turtle, capering wildly about.",
+   "mood": "tense",
+   "intensity": 0.37,
+   "pacing": "fast",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "fear": 0.593,
+    "anger": 0.2244,
+    "neutral": 0.0729,
+    "surprise": 0.0462,
+    "sadness": 0.0235,
+    "joy": 0.0217,
+    "disgust": 0.0184
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“Change lobsters again!” yelled the Gryphon at the top of its voice.",
+   "mood": "tense",
+   "intensity": 0.52,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6448,
+    "neutral": 0.1218,
+    "disgust": 0.0923,
+    "fear": 0.087,
+    "surprise": 0.0374,
+    "sadness": 0.0108,
+    "joy": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "“Back to land again, and that’s all the first figure,” said the Mock Turtle, suddenly dropping his voice; and the two creatures, who had been jumping about like mad things all this time, sat down again very sadly and quietly, and looked at Alice.",
+   "mood": "melancholic",
+   "intensity": 0.83,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.8966,
+    "surprise": 0.0636,
+    "neutral": 0.0259,
+    "fear": 0.0066,
+    "joy": 0.0029,
+    "disgust": 0.0029,
+    "anger": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 44.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“It must be a very pretty dance,” said Alice timidly.",
+   "mood": "tense",
+   "intensity": 0.96,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.971,
+    "neutral": 0.0154,
+    "surprise": 0.0041,
+    "disgust": 0.0035,
+    "joy": 0.0023,
+    "sadness": 0.002,
+    "anger": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Would you like to see a little of it?” said the Mock Turtle.",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.898,
+    "disgust": 0.0371,
+    "surprise": 0.0191,
+    "anger": 0.0171,
+    "joy": 0.0146,
+    "sadness": 0.0081,
+    "fear": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Very much indeed,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.73,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8419,
+    "joy": 0.1094,
+    "surprise": 0.0203,
+    "disgust": 0.0141,
+    "anger": 0.0086,
+    "sadness": 0.0033,
+    "fear": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Come, let’s try the first figure!” said the Mock Turtle to the Gryphon. “We can do without lobsters, you know. Which shall sing?”",
+   "mood": "calm",
+   "intensity": 0.29,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.496,
+    "fear": 0.201,
+    "anger": 0.1484,
+    "disgust": 0.0987,
+    "joy": 0.028,
+    "sadness": 0.0158,
+    "surprise": 0.0121
+   },
+   "stats": {
+    "avgSentenceLength": 7.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Oh,  you  sing,” said the Gryphon. “I’ve forgotten the words.”",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4355,
+    "surprise": 0.3101,
+    "sadness": 0.1625,
+    "disgust": 0.0389,
+    "fear": 0.0262,
+    "anger": 0.0136,
+    "joy": 0.0131
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "So they began solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close, and waving their forepaws to mark the time, while the Mock Turtle sang this, very slowly and sadly:—",
+   "mood": "melancholic",
+   "intensity": 0.87,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9116,
+    "neutral": 0.0367,
+    "fear": 0.0328,
+    "surprise": 0.008,
+    "disgust": 0.0054,
+    "joy": 0.0042,
+    "anger": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 40.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 72,
+   "text": "“Will you walk a little faster?” said a whiting to a snail. “There’s a porpoise close behind us, and he’s treading on my tail. See how eagerly the lobsters and the turtles all advance! They are waiting on the shingle—will you come and join the dance? Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?",
+   "mood": "calm",
+   "intensity": 0.32,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5509,
+    "fear": 0.2343,
+    "anger": 0.1039,
+    "surprise": 0.0622,
+    "disgust": 0.0268,
+    "sadness": 0.0149,
+    "joy": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.83,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 77,
+   "text": "“You can really have no notion how delightful it will be When they take us up and throw us, with the lobsters, out to sea!” But the snail replied “Too far, too far!” and gave a look askance— Said he thanked the whiting kindly, but he would not join the dance. Would not, could not, would not, could not, would not join the dance. Would not, could not, would not, could not, could not join the dance.",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "joy": 0.2914,
+    "neutral": 0.2109,
+    "sadness": 0.1808,
+    "disgust": 0.1239,
+    "surprise": 0.0895,
+    "anger": 0.0741,
+    "fear": 0.0294
+   },
+   "stats": {
+    "avgSentenceLength": 25.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 69,
+   "text": "“What matters it how far we go?” his scaly friend replied. “There is another shore, you know, upon the other side. The further off from England the nearer is to France— Then turn not pale, beloved snail, but come and join the dance. Will you, won’t you, will you, won’t you, will you join the dance? Will you, won’t you, will you, won’t you, won’t you join the dance?”",
+   "mood": "eerie",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4907,
+    "anger": 0.3051,
+    "neutral": 0.097,
+    "disgust": 0.0562,
+    "sadness": 0.0405,
+    "surprise": 0.0065,
+    "joy": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 13.8,
+    "exclaimQuestionRate": 0.6,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“Thank you, it’s a very interesting dance to watch,” said Alice, feeling very glad that it was over at last: “and I do so like that curious song about the whiting!”",
+   "mood": "joyful",
+   "intensity": 0.98,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9865,
+    "surprise": 0.0061,
+    "neutral": 0.0039,
+    "sadness": 0.0017,
+    "anger": 0.0008,
+    "disgust": 0.0007,
+    "fear": 0.0003
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Oh, as to the whiting,” said the Mock Turtle, “they—you’ve seen them, of course?”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4852,
+    "surprise": 0.3051,
+    "disgust": 0.1364,
+    "anger": 0.0384,
+    "fear": 0.0195,
+    "joy": 0.0096,
+    "sadness": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Yes,” said Alice, “I’ve often seen them at dinn—” she checked herself hastily.",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8843,
+    "surprise": 0.0387,
+    "fear": 0.0297,
+    "disgust": 0.0233,
+    "anger": 0.0134,
+    "sadness": 0.0058,
+    "joy": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“I don’t know where Dinn may be,” said the Mock Turtle, “but if you’ve seen them so often, of course you know what they’re like.”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9564,
+    "surprise": 0.0223,
+    "disgust": 0.0093,
+    "anger": 0.0046,
+    "sadness": 0.0026,
+    "fear": 0.0025,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“I believe so,” Alice replied thoughtfully. “They have their tails in their mouths—and they’re all over crumbs.”",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5821,
+    "disgust": 0.367,
+    "anger": 0.0183,
+    "surprise": 0.0132,
+    "joy": 0.0067,
+    "fear": 0.0065,
+    "sadness": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 8.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "“You’re wrong about the crumbs,” said the Mock Turtle: “crumbs would all wash off in the sea. But they  have  their tails in their mouths; and the reason is—” here the Mock Turtle yawned and shut his eyes.—“Tell her about the reason and all that,” he said to the Gryphon.",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "disgust": 0.3613,
+    "neutral": 0.3494,
+    "sadness": 0.1076,
+    "anger": 0.09,
+    "fear": 0.0572,
+    "surprise": 0.0181,
+    "joy": 0.0163
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 3.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 49,
+   "text": "“The reason is,” said the Gryphon, “that they  would  go with the lobsters to the dance. So they got thrown out to sea. So they had to fall a long way. So they got their tails fast in their mouths. So they couldn’t get them out again. That’s all.”",
+   "mood": "calm",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "neutral": 0.7947,
+    "disgust": 0.1031,
+    "anger": 0.0321,
+    "sadness": 0.0283,
+    "fear": 0.0192,
+    "surprise": 0.0191,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 8.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Thank you,” said Alice, “it’s very interesting. I never knew so much about a whiting before.”",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3876,
+    "neutral": 0.3691,
+    "joy": 0.2093,
+    "disgust": 0.0161,
+    "fear": 0.0084,
+    "anger": 0.0065,
+    "sadness": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I can tell you more than that, if you like,” said the Gryphon. “Do you know why it’s called a whiting?”",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8535,
+    "surprise": 0.0595,
+    "disgust": 0.0438,
+    "anger": 0.0248,
+    "joy": 0.0088,
+    "fear": 0.0055,
+    "sadness": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“I never thought about it,” said Alice. “Why?”",
+   "mood": "mysterious",
+   "intensity": 0.81,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8662,
+    "anger": 0.0546,
+    "disgust": 0.0324,
+    "neutral": 0.023,
+    "fear": 0.0152,
+    "sadness": 0.0056,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“ It does the boots and shoes ,” the Gryphon replied very solemnly.",
+   "mood": "melancholic",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4892,
+    "neutral": 0.2875,
+    "disgust": 0.0837,
+    "fear": 0.0834,
+    "joy": 0.0437,
+    "anger": 0.0101,
+    "surprise": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "Alice was thoroughly puzzled. “Does the boots and shoes!” she repeated in a wondering tone.",
+   "mood": "mysterious",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.927,
+    "neutral": 0.04,
+    "anger": 0.0137,
+    "disgust": 0.0093,
+    "fear": 0.0058,
+    "sadness": 0.0029,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“Why, what are  your  shoes done with?” said the Gryphon. “I mean, what makes them so shiny?”",
+   "mood": "mysterious",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9437,
+    "anger": 0.0193,
+    "neutral": 0.0186,
+    "disgust": 0.0086,
+    "fear": 0.0038,
+    "sadness": 0.0034,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 8.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "Alice looked down at them, and considered a little before she gave her answer. “They’re done with blacking, I believe.”",
+   "mood": "calm",
+   "intensity": 0.6,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7538,
+    "disgust": 0.1564,
+    "surprise": 0.0528,
+    "anger": 0.014,
+    "fear": 0.014,
+    "sadness": 0.0066,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Boots and shoes under the sea,” the Gryphon went on in a deep voice, “are done with a whiting. Now you know.”",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "fast",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "neutral": 0.4888,
+    "disgust": 0.4038,
+    "anger": 0.0396,
+    "surprise": 0.028,
+    "fear": 0.0198,
+    "sadness": 0.0182,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“And what are they made of?” Alice asked in a tone of great curiosity.",
+   "mood": "calm",
+   "intensity": 0.48,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7155,
+    "surprise": 0.2375,
+    "anger": 0.0187,
+    "disgust": 0.0156,
+    "fear": 0.0075,
+    "sadness": 0.0027,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“Soles and eels, of course,” the Gryphon replied rather impatiently: “any shrimp could have told you that.”",
+   "mood": "tense",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.861,
+    "neutral": 0.0855,
+    "fear": 0.0216,
+    "surprise": 0.0151,
+    "disgust": 0.0128,
+    "sadness": 0.0027,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“If I’d been the whiting,” said Alice, whose thoughts were still running on the song, “I’d have said to the porpoise, ‘Keep back, please: we don’t want  you  with us!’”",
+   "mood": "eerie",
+   "intensity": 0.22,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4631,
+    "anger": 0.2441,
+    "neutral": 0.1625,
+    "sadness": 0.0617,
+    "disgust": 0.0498,
+    "surprise": 0.0101,
+    "joy": 0.0088
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“They were obliged to have him with them,” the Mock Turtle said: “no wise fish would go anywhere without a porpoise.”",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6514,
+    "disgust": 0.247,
+    "anger": 0.0579,
+    "fear": 0.0246,
+    "sadness": 0.0106,
+    "surprise": 0.0046,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Wouldn’t it really?” said Alice in a tone of great surprise.",
+   "mood": "mysterious",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9687,
+    "neutral": 0.0149,
+    "joy": 0.0059,
+    "anger": 0.0055,
+    "disgust": 0.0018,
+    "sadness": 0.0017,
+    "fear": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "“Of course not,” said the Mock Turtle: “why, if a fish came to  me , and told me he was going a journey, I should say ‘With what porpoise?’”",
+   "mood": "calm",
+   "intensity": 0.23,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4728,
+    "surprise": 0.2418,
+    "anger": 0.0991,
+    "disgust": 0.0883,
+    "fear": 0.085,
+    "sadness": 0.0094,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 29.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Don’t you mean ‘purpose’?” said Alice.",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4687,
+    "disgust": 0.3071,
+    "neutral": 0.1178,
+    "surprise": 0.0531,
+    "fear": 0.037,
+    "sadness": 0.0126,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“I mean what I say,” the Mock Turtle replied in an offended tone. And the Gryphon added “Come, let’s hear some of  your  adventures.”",
+   "mood": "tense",
+   "intensity": 0.63,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7554,
+    "disgust": 0.1287,
+    "neutral": 0.0883,
+    "sadness": 0.0108,
+    "fear": 0.0103,
+    "surprise": 0.0033,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "“I could tell you my adventures—beginning from this morning,” said Alice a little timidly: “but it’s no use going back to yesterday, because I was a different person then.”",
+   "mood": "eerie",
+   "intensity": 0.98,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9877,
+    "neutral": 0.0038,
+    "joy": 0.0022,
+    "sadness": 0.0018,
+    "surprise": 0.0017,
+    "disgust": 0.0015,
+    "anger": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 29.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Explain all that,” said the Mock Turtle.",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9474,
+    "disgust": 0.0231,
+    "anger": 0.0114,
+    "surprise": 0.0074,
+    "fear": 0.0059,
+    "sadness": 0.0031,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“No, no! The adventures first,” said the Gryphon in an impatient tone: “explanations take such a dreadful time.”",
+   "mood": "tense",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9618,
+    "disgust": 0.0118,
+    "sadness": 0.0099,
+    "anger": 0.0078,
+    "neutral": 0.0052,
+    "surprise": 0.0025,
+    "joy": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 100,
+   "text": "So Alice began telling them her adventures from the time when she first saw the White Rabbit. She was a little nervous about it just at first, the two creatures got so close to her, one on each side, and opened their eyes and mouths so  very  wide, but she gained courage as she went on. Her listeners were perfectly quiet till she got to the part about her repeating “ You are old, Father William ,” to the Caterpillar, and the words all coming different, and then the Mock Turtle drew a long breath, and said “That’s very curious.”",
+   "mood": "eerie",
+   "intensity": 0.22,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4937,
+    "neutral": 0.2713,
+    "surprise": 0.175,
+    "disgust": 0.0315,
+    "joy": 0.0127,
+    "anger": 0.0097,
+    "sadness": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 33.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“It’s all about as curious as it can be,” said the Gryphon.",
+   "mood": "calm",
+   "intensity": 0.36,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6625,
+    "surprise": 0.3016,
+    "disgust": 0.0181,
+    "joy": 0.0063,
+    "anger": 0.0055,
+    "fear": 0.0032,
+    "sadness": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "“It all came different!” the Mock Turtle repeated thoughtfully. “I should like to hear her try and repeat something now. Tell her to begin.” He looked at the Gryphon as if he thought it had some kind of authority over Alice.",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3155,
+    "neutral": 0.2968,
+    "anger": 0.2213,
+    "fear": 0.1261,
+    "surprise": 0.0182,
+    "sadness": 0.016,
+    "joy": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 13.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Stand up and repeat ‘’ Tis the voice of the sluggard ,’” said the Gryphon.",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4672,
+    "fear": 0.305,
+    "neutral": 0.1552,
+    "disgust": 0.0547,
+    "sadness": 0.0112,
+    "joy": 0.0038,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "text",
+   "wordCount": 56,
+   "text": "“How the creatures order one about, and make one repeat lessons!” thought Alice; “I might as well be at school at once.” However, she got up, and began to repeat it, but her head was so full of the Lobster Quadrille, that she hardly knew what she was saying, and the words came very queer indeed:—",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.436,
+    "surprise": 0.2427,
+    "neutral": 0.1674,
+    "fear": 0.079,
+    "anger": 0.0517,
+    "sadness": 0.015,
+    "joy": 0.0081
+   },
+   "stats": {
+    "avgSentenceLength": 56.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "“’Tis the voice of the Lobster; I heard him declare, “You have baked me too brown, I must sugar my hair.” As a duck with its eyelids, so he with his nose Trims his belt and his buttons, and turns out his toes.”",
+   "mood": "calm",
+   "intensity": 0.38,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6356,
+    "neutral": 0.2585,
+    "anger": 0.0425,
+    "sadness": 0.0298,
+    "surprise": 0.0174,
+    "fear": 0.0144,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 43.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "[later editions continued as follows When the sands are all dry, he is gay as a lark, And will talk in contemptuous tones of the Shark, But, when the tide rises and sharks are around, His voice has a timid and tremulous sound.]",
+   "mood": "eerie",
+   "intensity": 0.95,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9628,
+    "neutral": 0.0159,
+    "disgust": 0.0093,
+    "anger": 0.005,
+    "sadness": 0.0041,
+    "joy": 0.0016,
+    "surprise": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 43.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“That’s different from what  I  used to say when I was a child,” said the Gryphon.",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8976,
+    "surprise": 0.0324,
+    "fear": 0.0239,
+    "disgust": 0.0223,
+    "sadness": 0.0115,
+    "joy": 0.0066,
+    "anger": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Well, I never heard it before,” said the Mock Turtle; “but it sounds uncommon nonsense.”",
+   "mood": "calm",
+   "intensity": 0.3,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5813,
+    "surprise": 0.282,
+    "disgust": 0.0851,
+    "fear": 0.03,
+    "anger": 0.013,
+    "joy": 0.0045,
+    "sadness": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "Alice said nothing; she had sat down with her face in her hands, wondering if anything would  ever  happen in a natural way again.",
+   "mood": "mysterious",
+   "intensity": 0.12,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5103,
+    "fear": 0.3938,
+    "neutral": 0.04,
+    "anger": 0.0214,
+    "sadness": 0.0214,
+    "disgust": 0.008,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“I should like to have it explained,” said the Mock Turtle.",
+   "mood": "calm",
+   "intensity": 0.23,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.519,
+    "disgust": 0.2934,
+    "joy": 0.1354,
+    "anger": 0.0249,
+    "sadness": 0.0176,
+    "surprise": 0.0055,
+    "fear": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“She can’t explain it,” said the Gryphon hastily. “Go on with the next verse.”",
+   "mood": "calm",
+   "intensity": 0.46,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6232,
+    "anger": 0.1635,
+    "disgust": 0.141,
+    "fear": 0.0288,
+    "sadness": 0.0282,
+    "surprise": 0.0132,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“But about his toes?” the Mock Turtle persisted. “How  could  he turn them out with his nose, you know?”",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.466,
+    "surprise": 0.296,
+    "disgust": 0.1056,
+    "anger": 0.0711,
+    "fear": 0.0431,
+    "sadness": 0.0157,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“It’s the first position in dancing.” Alice said; but was dreadfully puzzled by the whole thing, and longed to change the subject.",
+   "mood": "eerie",
+   "intensity": 0.85,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9059,
+    "surprise": 0.0591,
+    "neutral": 0.0195,
+    "disgust": 0.0058,
+    "anger": 0.0044,
+    "sadness": 0.0039,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Go on with the next verse,” the Gryphon repeated impatiently: “it begins ‘ I passed by his garden .’”",
+   "mood": "tense",
+   "intensity": 0.82,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "anger": 0.8782,
+    "neutral": 0.0546,
+    "fear": 0.0479,
+    "surprise": 0.0096,
+    "disgust": 0.0058,
+    "sadness": 0.0026,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "Alice did not dare to disobey, though she felt sure it would all come wrong, and she went on in a trembling voice:—",
+   "mood": "eerie",
+   "intensity": 0.99,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9906,
+    "neutral": 0.0024,
+    "sadness": 0.002,
+    "anger": 0.0019,
+    "disgust": 0.0013,
+    "joy": 0.0012,
+    "surprise": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“I passed by his garden, and marked, with one eye, How the Owl and the Panther were sharing a pie—”",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "neutral": 0.6568,
+    "disgust": 0.222,
+    "joy": 0.0324,
+    "surprise": 0.0278,
+    "anger": 0.0253,
+    "fear": 0.024,
+    "sadness": 0.0117
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "[later editions continued as follows The Panther took pie-crust, and gravy, and meat, While the Owl had the dish as its share of the treat. When the pie was all finished, the Owl, as a boon, Was kindly permitted to pocket the spoon: While the Panther received knife and fork with a growl, And concluded the banquet—]",
+   "mood": "tense",
+   "intensity": 0.44,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6923,
+    "anger": 0.2539,
+    "neutral": 0.0337,
+    "joy": 0.0081,
+    "sadness": 0.0059,
+    "fear": 0.0038,
+    "surprise": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 28.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“What  is  the use of repeating all that stuff,” the Mock Turtle interrupted, “if you don’t explain it as you go on? It’s by far the most confusing thing  I  ever heard!”",
+   "mood": "mysterious",
+   "intensity": 0.66,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7636,
+    "neutral": 0.1044,
+    "disgust": 0.0437,
+    "anger": 0.0417,
+    "fear": 0.0387,
+    "sadness": 0.0041,
+    "joy": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Yes, I think you’d better leave off,” said the Gryphon: and Alice was only too glad to do so.",
+   "mood": "joyful",
+   "intensity": 0.92,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9506,
+    "neutral": 0.0299,
+    "surprise": 0.0097,
+    "sadness": 0.0046,
+    "disgust": 0.0025,
+    "anger": 0.0024,
+    "fear": 0.0004
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“Shall we try another figure of the Lobster Quadrille?” the Gryphon went on. “Or would you like the Mock Turtle to sing you a song?”",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9071,
+    "disgust": 0.0377,
+    "anger": 0.0178,
+    "surprise": 0.0152,
+    "fear": 0.0123,
+    "joy": 0.0066,
+    "sadness": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 12.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“Oh, a song, please, if the Mock Turtle would be so kind,” Alice replied, so eagerly that the Gryphon said, in a rather offended tone, “Hm! No accounting for tastes! Sing her ‘ Turtle Soup ,’ will you, old fellow?”",
+   "mood": "tense",
+   "intensity": 0.58,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7228,
+    "disgust": 0.1467,
+    "neutral": 0.0863,
+    "fear": 0.0146,
+    "surprise": 0.0132,
+    "joy": 0.009,
+    "sadness": 0.0075
+   },
+   "stats": {
+    "avgSentenceLength": 13.3,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:—",
+   "mood": "melancholic",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.8513,
+    "neutral": 0.099,
+    "disgust": 0.0256,
+    "surprise": 0.007,
+    "joy": 0.0065,
+    "anger": 0.0063,
+    "fear": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "“Beautiful Soup, so rich and green, Waiting in a hot tureen! Who for such dainties would not stoop? Soup of the evening, beautiful Soup! Soup of the evening, beautiful Soup! Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, Beautiful, beautiful Soup!",
+   "mood": "joyful",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9518,
+    "neutral": 0.0189,
+    "surprise": 0.0152,
+    "sadness": 0.0085,
+    "disgust": 0.0027,
+    "anger": 0.002,
+    "fear": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 5.9,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.14
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "“Beautiful Soup! Who cares for fish, Game, or any other dish? Who would not give all else for two p ennyworth only of beautiful Soup? Pennyworth only of beautiful Soup? Beau—ootiful Soo—oop! Beau—ootiful Soo—oop! Soo—oop of the e—e—evening, Beautiful, beauti—FUL SOUP!”",
+   "mood": "joyful",
+   "intensity": 0.84,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8938,
+    "neutral": 0.0496,
+    "surprise": 0.0429,
+    "anger": 0.006,
+    "sadness": 0.0037,
+    "disgust": 0.0031,
+    "fear": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 5.9,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.29
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "“Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!” was heard in the distance.",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3594,
+    "fear": 0.3137,
+    "anger": 0.1074,
+    "joy": 0.0799,
+    "surprise": 0.0727,
+    "sadness": 0.0414,
+    "disgust": 0.0256
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s79",
+   "index": 78,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Come on!” cried the Gryphon, and, taking Alice by the hand, it hurried off, without waiting for the end of the song.",
+   "mood": "tense",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5598,
+    "fear": 0.3071,
+    "neutral": 0.0617,
+    "surprise": 0.0269,
+    "sadness": 0.0158,
+    "disgust": 0.0147,
+    "joy": 0.0141
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s80",
+   "index": 79,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“What trial is it?” Alice panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words:—",
+   "mood": "melancholic",
+   "intensity": 0.96,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9738,
+    "neutral": 0.0121,
+    "surprise": 0.0057,
+    "disgust": 0.0035,
+    "joy": 0.0023,
+    "fear": 0.0016,
+    "anger": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 36.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s81",
+   "index": 80,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Soo—oop of the e—e—evening, Beautiful, beautiful Soup!”",
+   "mood": "joyful",
+   "intensity": 0.75,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8467,
+    "neutral": 0.0921,
+    "surprise": 0.0248,
+    "sadness": 0.0166,
+    "disgust": 0.0125,
+    "anger": 0.0063,
+    "fear": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  }
+ ]
+}

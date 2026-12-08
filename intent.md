@@ -17,13 +17,13 @@ Modules:
 MODULE DESCRIPTIONS
 
 1. Reading Test
-Measures the user's reading speed before the session begins. The user reads a short calibrated passage of known word count while the module records start and end timestamps, then asks two or three comprehension questions to confirm the passage was actually read. The output is the user's words-per-minute (WPM) score, which every later module uses to estimate how long the user spends on each part of the text so music changes land at the right moment.
+Measures the user's reading speed before the session begins. The user presses Start, reads a short calibrated passage of known word count, and presses Stop; only that interval is timed. The passage is then hidden and the module asks two or three comprehension questions to confirm the passage was actually read. The output is the user's words-per-minute (WPM) score, which every later module uses to estimate how long the user spends on each part of the text so music changes land at the right moment.
 
 2. Book Selection
-Lets the user choose what to read: a book from the built-in library, a specific chapter or section of a book, or an article added by pasting text, uploading a file, or entering a URL. The module fetches or extracts the raw text, strips formatting noise such as headers, footers and page numbers, and splits the content into ordered segments (paragraphs grouped into scenes or passages). It passes the cleaned, segmented text along with metadata such as title, author and total word count.
+Lets the user choose what to read: a book from the built-in library (public-domain Project Gutenberg titles), either the whole book or a single chapter. Books are downloaded and cleaned once (Gutenberg headers and footers stripped, split into chapter files in assets/books/); at runtime the module loads the chapter files and splits the content into ordered segments (paragraphs grouped into scenes or passages). It passes the cleaned, segmented text along with metadata such as title, author and total word count.
 
 3. Text Analyzer
-Reads each segment and works out its emotional and atmospheric character. For every segment it determines the dominant mood (e.g. tense, melancholic, joyful, calm), the intensity on a numeric scale, the pacing, and setting cues (e.g. rain, battle, city at night). It merges neighbouring segments with similar profiles into larger "music blocks" so the soundtrack does not change too often, and uses the WPM score from the Reading Test to give each block an estimated start time and duration.
+Reads each segment and works out its emotional and atmospheric character. For every segment it determines the dominant mood (e.g. tense, melancholic, joyful, calm), the intensity on a numeric scale, the pacing, and setting cues (e.g. rain, battle, city at night). The per-segment scoring (an emotion classifier plus pacing and setting heuristics) runs offline once per book and is saved in assets/parsed/; at runtime the module only loads those scores. It merges neighbouring segments into larger "music blocks", starting a new block only when the mood changes and the current block has lasted long enough, so the soundtrack does not change too often, and uses the WPM score from the Reading Test to give each block an estimated start time and duration.
 
 4. Music Generator
 Turns each music block's mood profile into audio. It maps the analyzer's attributes to musical parameters (tempo in BPM, key/mode, instrumentation, energy, genre) and builds a text prompt for each block, which it sends to a music generation model to produce a track lasting the block's estimated duration. It also creates short transitions so that one block's track fades smoothly into the next. This module runs while the Loading page is shown, generating the first blocks first so reading can start before the whole soundtrack is ready.
@@ -52,7 +52,7 @@ JSON. Segments are ordered; wordCount per segment is needed for timing.
   "docId": "doc_001",
   "title": "The Hound of the Baskervilles",
   "author": "Arthur Conan Doyle",
-  "source": "library | upload | url | paste",
+  "source": "library",
   "totalWords": 5820,
   "segments": [
     { "segmentId": "s1", "index": 0, "text": "Mr. Sherlock Holmes, who was usually...", "wordCount": 312 },

@@ -1,3 +1,20 @@
 [server]
 # Lets Streamlit serve files from ./static at /app/static/...  (needed for the audio files)
 enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#C9A36A"
+backgroundColor = "#14110E"
+secondaryBackgroundColor = "#1C1814"
+textColor = "#ECE3D0"
+borderColor = "#2A241E"
+font = "serif"
+baseRadius = "small"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false

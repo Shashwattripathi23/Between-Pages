@@ -1,5 +1,4 @@
+# Runs the app. Book analysis is pre-computed in assets/parsed/, so no ML libraries are needed.
 streamlit>=1.40
-torch==2.15.0
-transformers==5.27.0
-accelerate==1.16.0
 numpy
+requests

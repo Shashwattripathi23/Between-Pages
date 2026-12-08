@@ -1,0 +1,2653 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 7,
+ "source": "11-7.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:14:41+00:00"
+ },
+ "totalWords": 2291,
+ "moodCounts": {
+  "calm": 60,
+  "tense": 20,
+  "mysterious": 11,
+  "eerie": 6,
+  "joyful": 4,
+  "melancholic": 4
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 70,
+   "text": "There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it: a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. “Very uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep, I suppose it doesn’t mind.”",
+   "mood": "tense",
+   "intensity": 0.85,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.9012,
+    "neutral": 0.0549,
+    "fear": 0.0269,
+    "sadness": 0.0066,
+    "anger": 0.0049,
+    "surprise": 0.0039,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "The table was a large one, but the three were all crowded together at one corner of it: “No room! No room!” they cried out when they saw Alice coming. “There’s  plenty  of room!” said Alice indignantly, and she sat down in a large arm-chair at one end of the table.",
+   "mood": "tense",
+   "intensity": 0.72,
+   "pacing": "fast",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "anger": 0.8309,
+    "disgust": 0.1068,
+    "fear": 0.0325,
+    "sadness": 0.0108,
+    "surprise": 0.0103,
+    "neutral": 0.0068,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Have some wine,” the March Hare said in an encouraging tone.",
+   "mood": "joyful",
+   "intensity": 0.31,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.6157,
+    "neutral": 0.3061,
+    "disgust": 0.0555,
+    "sadness": 0.0101,
+    "anger": 0.0078,
+    "fear": 0.0027,
+    "surprise": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "Alice looked all round the table, but there was nothing on it but tea. “I don’t see any wine,” she remarked.",
+   "mood": "calm",
+   "intensity": 0.23,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5047,
+    "surprise": 0.2755,
+    "neutral": 0.1523,
+    "fear": 0.0256,
+    "sadness": 0.0205,
+    "anger": 0.0173,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“There isn’t any,” said the March Hare.",
+   "mood": "calm",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9137,
+    "sadness": 0.0258,
+    "disgust": 0.0248,
+    "surprise": 0.0194,
+    "anger": 0.0098,
+    "fear": 0.005,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Then it wasn’t very civil of you to offer it,” said Alice angrily.",
+   "mood": "tense",
+   "intensity": 0.94,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9543,
+    "disgust": 0.0174,
+    "neutral": 0.0167,
+    "fear": 0.0051,
+    "surprise": 0.0031,
+    "sadness": 0.0027,
+    "joy": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“It wasn’t very civil of you to sit down without being invited,” said the March Hare.",
+   "mood": "calm",
+   "intensity": 0.47,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7009,
+    "disgust": 0.2357,
+    "anger": 0.0356,
+    "sadness": 0.0119,
+    "fear": 0.0073,
+    "surprise": 0.0064,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“I didn’t know it was  your  table,” said Alice; “it’s laid for a great many more than three.”",
+   "mood": "mysterious",
+   "intensity": 0.88,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9305,
+    "neutral": 0.0478,
+    "anger": 0.007,
+    "fear": 0.004,
+    "sadness": 0.0039,
+    "joy": 0.0035,
+    "disgust": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“Your hair wants cutting,” said the Hatter. He had been looking at Alice for some time with great curiosity, and this was his first speech.",
+   "mood": "calm",
+   "intensity": 0.91,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9333,
+    "surprise": 0.0232,
+    "disgust": 0.0209,
+    "anger": 0.009,
+    "joy": 0.009,
+    "fear": 0.0024,
+    "sadness": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 12.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“You should learn not to make personal remarks,” Alice said with some severity; “it’s very rude.”",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5606,
+    "anger": 0.3716,
+    "neutral": 0.0446,
+    "fear": 0.0102,
+    "sadness": 0.0088,
+    "surprise": 0.0031,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "The Hatter opened his eyes very wide on hearing this; but all he  said was, “Why is a raven like a writing-desk?”",
+   "mood": "mysterious",
+   "intensity": 0.47,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.622,
+    "neutral": 0.1554,
+    "disgust": 0.1189,
+    "anger": 0.0542,
+    "fear": 0.0351,
+    "sadness": 0.0131,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Come, we shall have some fun now!” thought Alice. “I’m glad they’ve begun asking riddles.—I believe I can guess that,” she added aloud.",
+   "mood": "joyful",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9673,
+    "neutral": 0.0174,
+    "surprise": 0.008,
+    "anger": 0.0026,
+    "sadness": 0.0025,
+    "disgust": 0.0018,
+    "fear": 0.0005
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“Do you mean that you think you can find out the answer to it?” said the March Hare.",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.33,
+    "surprise": 0.3172,
+    "anger": 0.1684,
+    "disgust": 0.1507,
+    "fear": 0.015,
+    "joy": 0.0093,
+    "sadness": 0.0093
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Exactly so,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.94,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9591,
+    "disgust": 0.0147,
+    "anger": 0.0124,
+    "surprise": 0.0051,
+    "joy": 0.0033,
+    "fear": 0.0029,
+    "sadness": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“Then you should say what you mean,” the March Hare went on.",
+   "mood": "calm",
+   "intensity": 0.68,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7845,
+    "anger": 0.1064,
+    "disgust": 0.0839,
+    "fear": 0.0115,
+    "surprise": 0.0058,
+    "joy": 0.0041,
+    "sadness": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“I do,” Alice hastily replied; “at least—at least I mean what I say—that’s the same thing, you know.”",
+   "mood": "calm",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9263,
+    "anger": 0.0272,
+    "disgust": 0.0261,
+    "joy": 0.007,
+    "surprise": 0.0055,
+    "fear": 0.0053,
+    "sadness": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“Not the same thing a bit!” said the Hatter. “You might just as well say that ‘I see what I eat’ is the same thing as ‘I eat what I see’!”",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.44,
+    "anger": 0.2491,
+    "disgust": 0.2401,
+    "surprise": 0.0354,
+    "fear": 0.0215,
+    "joy": 0.0088,
+    "sadness": 0.0051
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“You might just as well say,” added the March Hare, “that ‘I like what I get’ is the same thing as ‘I get what I like’!”",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8144,
+    "anger": 0.0696,
+    "joy": 0.0539,
+    "disgust": 0.0429,
+    "surprise": 0.014,
+    "sadness": 0.0027,
+    "fear": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“You might just as well say,” added the Dormouse, who seemed to be talking in his sleep, “that ‘I breathe when I sleep’ is the same thing as ‘I sleep when I breathe’!”",
+   "mood": "calm",
+   "intensity": 0.5,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6927,
+    "disgust": 0.1889,
+    "anger": 0.0579,
+    "surprise": 0.0342,
+    "fear": 0.0182,
+    "sadness": 0.0048,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 33.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "“It  is  the same thing with you,” said the Hatter, and here the conversation dropped, and the party sat silent for a minute, while Alice thought over all she could remember about ravens and writing-desks, which wasn’t much.",
+   "mood": "calm",
+   "intensity": 0.45,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5854,
+    "sadness": 0.1358,
+    "surprise": 0.1085,
+    "disgust": 0.0683,
+    "anger": 0.04,
+    "fear": 0.0384,
+    "joy": 0.0237
+   },
+   "stats": {
+    "avgSentenceLength": 38.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 48,
+   "text": "The Hatter was the first to break the silence. “What day of the month is it?” he said, turning to Alice: he had taken his watch out of his pocket, and was looking at it uneasily, shaking it every now and then, and holding it to his ear.",
+   "mood": "eerie",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9612,
+    "disgust": 0.0121,
+    "neutral": 0.0119,
+    "surprise": 0.0078,
+    "anger": 0.0041,
+    "sadness": 0.002,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "Alice considered a little, and then said “The fourth.”",
+   "mood": "calm",
+   "intensity": 0.81,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8678,
+    "disgust": 0.0536,
+    "surprise": 0.0491,
+    "anger": 0.0122,
+    "joy": 0.0078,
+    "fear": 0.0053,
+    "sadness": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Two days wrong!” sighed the Hatter. “I told you butter wouldn’t suit the works!” he added looking angrily at the March Hare.",
+   "mood": "tense",
+   "intensity": 0.96,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9726,
+    "disgust": 0.0116,
+    "neutral": 0.0065,
+    "fear": 0.0039,
+    "sadness": 0.0025,
+    "surprise": 0.0021,
+    "joy": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“It was the  best  butter,” the March Hare meekly replied.",
+   "mood": "joyful",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.4146,
+    "neutral": 0.3486,
+    "disgust": 0.1202,
+    "sadness": 0.0674,
+    "fear": 0.0241,
+    "anger": 0.0222,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Yes, but some crumbs must have got in as well,” the Hatter grumbled: “you shouldn’t have put it in with the bread-knife.”",
+   "mood": "tense",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7949,
+    "neutral": 0.1029,
+    "anger": 0.0598,
+    "sadness": 0.0232,
+    "fear": 0.0138,
+    "surprise": 0.0041,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "The March Hare took the watch and looked at it gloomily: then he dipped it into his cup of tea, and looked at it again: but he could think of nothing better to say than his first remark, “It was the  best  butter, you know.”",
+   "mood": "melancholic",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9451,
+    "fear": 0.0219,
+    "neutral": 0.0116,
+    "joy": 0.0104,
+    "disgust": 0.0065,
+    "surprise": 0.0034,
+    "anger": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 45.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "Alice had been looking over his shoulder with some curiosity. “What a funny watch!” she remarked. “It tells the day of the month, and doesn’t tell what o’clock it is!”",
+   "mood": "mysterious",
+   "intensity": 0.72,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8003,
+    "joy": 0.0804,
+    "neutral": 0.0468,
+    "anger": 0.0323,
+    "disgust": 0.0294,
+    "sadness": 0.0063,
+    "fear": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Why should it?” muttered the Hatter. “Does  your  watch tell you what year it is?”",
+   "mood": "tense",
+   "intensity": 0.63,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7407,
+    "fear": 0.1103,
+    "surprise": 0.0645,
+    "disgust": 0.0339,
+    "neutral": 0.0289,
+    "sadness": 0.02,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“Of course not,” Alice replied very readily: “but that’s because it stays the same year for such a long time together.”",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9095,
+    "joy": 0.0393,
+    "disgust": 0.0213,
+    "anger": 0.0128,
+    "surprise": 0.0086,
+    "fear": 0.0057,
+    "sadness": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Which is just the case with  mine ,” said the Hatter.",
+   "mood": "calm",
+   "intensity": 0.88,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9192,
+    "disgust": 0.0344,
+    "anger": 0.0207,
+    "sadness": 0.0103,
+    "fear": 0.0073,
+    "surprise": 0.0057,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "Alice felt dreadfully puzzled, The Hatter’s remark seemed to have no sort of meaning in it, and yet it was certainly English. “I don’t quite understand you,” she said, as politely as she could.",
+   "mood": "eerie",
+   "intensity": 0.7,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8406,
+    "surprise": 0.1376,
+    "neutral": 0.009,
+    "anger": 0.0058,
+    "disgust": 0.0031,
+    "sadness": 0.0027,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“The Dormouse is asleep again,” said the Hatter, and he poured a little hot tea upon its nose.",
+   "mood": "tense",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7356,
+    "neutral": 0.1926,
+    "sadness": 0.0284,
+    "anger": 0.0178,
+    "fear": 0.0163,
+    "surprise": 0.0069,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "The Dormouse shook its head impatiently, and said, without opening its eyes, “Of course, of course; just what I was going to remark myself.”",
+   "mood": "tense",
+   "intensity": 0.36,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6471,
+    "fear": 0.2838,
+    "neutral": 0.0375,
+    "disgust": 0.0173,
+    "surprise": 0.0082,
+    "sadness": 0.0035,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Have you guessed the riddle yet?” the Hatter said, turning to Alice again.",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8991,
+    "surprise": 0.0499,
+    "anger": 0.0161,
+    "disgust": 0.0135,
+    "fear": 0.0126,
+    "sadness": 0.005,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“No, I give it up,” Alice replied: “what’s the answer?”",
+   "mood": "tense",
+   "intensity": 0.66,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7857,
+    "disgust": 0.1288,
+    "neutral": 0.0363,
+    "fear": 0.0245,
+    "sadness": 0.0179,
+    "surprise": 0.0046,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“I haven’t the slightest idea,” said the Hatter.",
+   "mood": "calm",
+   "intensity": 0.3,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5684,
+    "disgust": 0.2652,
+    "anger": 0.0751,
+    "surprise": 0.0613,
+    "fear": 0.0154,
+    "sadness": 0.012,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Nor I,” said the March Hare.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8882,
+    "disgust": 0.0496,
+    "sadness": 0.0222,
+    "fear": 0.0215,
+    "anger": 0.0106,
+    "surprise": 0.006,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "Alice sighed wearily. “I think you might do something better with the time,” she said, “than waste it in asking riddles that have no answers.”",
+   "mood": "calm",
+   "intensity": 0.65,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.763,
+    "disgust": 0.1082,
+    "sadness": 0.0798,
+    "anger": 0.0271,
+    "joy": 0.012,
+    "surprise": 0.0071,
+    "fear": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 12.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“If you knew Time as well as I do,” said the Hatter, “you wouldn’t talk about wasting  it . It’s  him .”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4646,
+    "neutral": 0.3022,
+    "disgust": 0.0928,
+    "sadness": 0.0605,
+    "fear": 0.0492,
+    "surprise": 0.0256,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“I don’t know what you mean,” said Alice.",
+   "mood": "mysterious",
+   "intensity": 0.65,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7486,
+    "disgust": 0.0966,
+    "anger": 0.058,
+    "neutral": 0.056,
+    "fear": 0.0235,
+    "sadness": 0.0135,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“Of course you don’t!” the Hatter said, tossing his head contemptuously. “I dare say you never even spoke to Time!”",
+   "mood": "tense",
+   "intensity": 0.76,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8631,
+    "disgust": 0.104,
+    "fear": 0.015,
+    "neutral": 0.0082,
+    "surprise": 0.0049,
+    "sadness": 0.0035,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“Perhaps not,” Alice cautiously replied: “but I know I have to beat time when I learn music.”",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7536,
+    "fear": 0.1729,
+    "disgust": 0.0411,
+    "surprise": 0.01,
+    "joy": 0.0087,
+    "anger": 0.0077,
+    "sadness": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 68,
+   "text": "“Ah! that accounts for it,” said the Hatter. “He won’t stand beating. Now, if you only kept on good terms with him, he’d do almost anything you liked with the clock. For instance, suppose it were nine o’clock in the morning, just time to begin lessons: you’d only have to whisper a hint to Time, and round goes the clock in a twinkling! Half-past one, time for dinner!”",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.606,
+    "anger": 0.1675,
+    "disgust": 0.0846,
+    "joy": 0.07,
+    "surprise": 0.0419,
+    "sadness": 0.0156,
+    "fear": 0.0144
+   },
+   "stats": {
+    "avgSentenceLength": 11.3,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "(“I only wish it was,” the March Hare said to itself in a whisper.)",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3534,
+    "fear": 0.2611,
+    "disgust": 0.2348,
+    "sadness": 0.0741,
+    "surprise": 0.059,
+    "anger": 0.0141,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“That would be grand, certainly,” said Alice thoughtfully: “but then—I shouldn’t be hungry for it, you know.”",
+   "mood": "calm",
+   "intensity": 0.65,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7384,
+    "disgust": 0.0923,
+    "joy": 0.0794,
+    "fear": 0.035,
+    "anger": 0.032,
+    "sadness": 0.0162,
+    "surprise": 0.0066
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“Not at first, perhaps,” said the Hatter: “but you could keep it to half-past one as long as you liked.”",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9014,
+    "disgust": 0.0481,
+    "anger": 0.0199,
+    "fear": 0.0115,
+    "joy": 0.0074,
+    "surprise": 0.0061,
+    "sadness": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Is that the way  you  manage?” Alice asked.",
+   "mood": "calm",
+   "intensity": 0.27,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6056,
+    "surprise": 0.3395,
+    "anger": 0.0143,
+    "fear": 0.0141,
+    "sadness": 0.0132,
+    "joy": 0.0077,
+    "disgust": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "The Hatter shook his head mournfully. “Not I!” he replied. “We quarrelled last March—just before  he  went mad, you know—” (pointing with his tea spoon at the March Hare,) “—it was at the great concert given by the Queen of Hearts, and I had to sing",
+   "mood": "melancholic",
+   "intensity": 0.94,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9577,
+    "fear": 0.0219,
+    "neutral": 0.0079,
+    "joy": 0.0046,
+    "disgust": 0.004,
+    "surprise": 0.002,
+    "anger": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 15.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.67
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "‘Twinkle, twinkle, little bat! How I wonder what you’re at!’",
+   "mood": "mysterious",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9581,
+    "neutral": 0.0127,
+    "anger": 0.0112,
+    "disgust": 0.0064,
+    "joy": 0.0052,
+    "fear": 0.0033,
+    "sadness": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "You know the song, perhaps?”",
+   "mood": "calm",
+   "intensity": 0.59,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6842,
+    "surprise": 0.0987,
+    "disgust": 0.0743,
+    "joy": 0.0676,
+    "anger": 0.043,
+    "fear": 0.0221,
+    "sadness": 0.0101
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“I’ve heard something like it,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.64,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7863,
+    "surprise": 0.1431,
+    "disgust": 0.0381,
+    "fear": 0.0145,
+    "anger": 0.008,
+    "joy": 0.0053,
+    "sadness": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“It goes on, you know,” the Hatter continued, “in this way:—",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5202,
+    "disgust": 0.3351,
+    "anger": 0.0738,
+    "fear": 0.0315,
+    "surprise": 0.0208,
+    "sadness": 0.0108,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 3.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "‘Up above the world you fly, Like a tea-tray in the sky. Twinkle, twinkle—’”",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8267,
+    "surprise": 0.0377,
+    "anger": 0.0377,
+    "joy": 0.0324,
+    "fear": 0.0309,
+    "disgust": 0.0185,
+    "sadness": 0.0161
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "Here the Dormouse shook itself, and began singing in its sleep “ Twinkle, twinkle, twinkle, twinkle —” and went on so long that they had to pinch it to make it stop.",
+   "mood": "eerie",
+   "intensity": 0.54,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6749,
+    "surprise": 0.1362,
+    "neutral": 0.0939,
+    "disgust": 0.0588,
+    "anger": 0.0153,
+    "sadness": 0.013,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“Well, I’d hardly finished the first verse,” said the Hatter, “when the Queen jumped up and bawled out, ‘He’s murdering the time! Off with his head!’”",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4501,
+    "anger": 0.3957,
+    "fear": 0.0632,
+    "surprise": 0.0412,
+    "neutral": 0.0276,
+    "sadness": 0.0147,
+    "joy": 0.0074
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“How dreadfully savage!” exclaimed Alice.",
+   "mood": "tense",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9456,
+    "anger": 0.0294,
+    "disgust": 0.0143,
+    "neutral": 0.0041,
+    "surprise": 0.0037,
+    "sadness": 0.0022,
+    "joy": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“And ever since that,” the Hatter went on in a mournful tone, “he won’t do a thing I ask! It’s always six o’clock now.”",
+   "mood": "melancholic",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9501,
+    "neutral": 0.0303,
+    "fear": 0.0078,
+    "disgust": 0.0061,
+    "surprise": 0.0022,
+    "joy": 0.0018,
+    "anger": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "A bright idea came into Alice’s head. “Is that the reason so many tea-things are put out here?” she asked.",
+   "mood": "mysterious",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5304,
+    "neutral": 0.3707,
+    "joy": 0.048,
+    "anger": 0.0271,
+    "disgust": 0.0116,
+    "fear": 0.009,
+    "sadness": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Yes, that’s it,” said the Hatter with a sigh: “it’s always tea-time, and we’ve no time to wash the things between whiles.”",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7637,
+    "disgust": 0.0954,
+    "sadness": 0.0899,
+    "joy": 0.0206,
+    "anger": 0.0144,
+    "fear": 0.0089,
+    "surprise": 0.0071
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Then you keep moving round, I suppose?” said Alice.",
+   "mood": "calm",
+   "intensity": 0.48,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6404,
+    "disgust": 0.1596,
+    "anger": 0.1113,
+    "fear": 0.0414,
+    "surprise": 0.0315,
+    "sadness": 0.0098,
+    "joy": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Exactly so,” said the Hatter: “as the things get used up.”",
+   "mood": "calm",
+   "intensity": 0.72,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8235,
+    "disgust": 0.0993,
+    "anger": 0.0403,
+    "sadness": 0.0136,
+    "fear": 0.0114,
+    "surprise": 0.008,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“But what happens when you come to the beginning again?” Alice ventured to ask.",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6255,
+    "fear": 0.2235,
+    "surprise": 0.058,
+    "disgust": 0.0536,
+    "anger": 0.0253,
+    "sadness": 0.0107,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“Suppose we change the subject,” the March Hare interrupted, yawning. “I’m getting tired of this. I vote the young lady tells us a story.”",
+   "mood": "calm",
+   "intensity": 0.8,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.86,
+    "disgust": 0.06,
+    "sadness": 0.0474,
+    "surprise": 0.0127,
+    "anger": 0.0103,
+    "joy": 0.0056,
+    "fear": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“I’m afraid I don’t know one,” said Alice, rather alarmed at the proposal.",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9752,
+    "neutral": 0.0087,
+    "surprise": 0.0072,
+    "anger": 0.0031,
+    "sadness": 0.0027,
+    "disgust": 0.0019,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Then the Dormouse shall!” they both cried. “Wake up, Dormouse!” And they pinched it on both sides at once.",
+   "mood": "tense",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5402,
+    "fear": 0.2866,
+    "disgust": 0.07,
+    "neutral": 0.0474,
+    "sadness": 0.0287,
+    "surprise": 0.0206,
+    "joy": 0.0065
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "The Dormouse slowly opened his eyes. “I wasn’t asleep,” he said in a hoarse, feeble voice: “I heard every word you fellows were saying.”",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.3775,
+    "disgust": 0.3527,
+    "neutral": 0.1563,
+    "surprise": 0.0668,
+    "sadness": 0.028,
+    "anger": 0.0165,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Tell us a story!” said the March Hare.",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4205,
+    "neutral": 0.3976,
+    "fear": 0.0565,
+    "joy": 0.04,
+    "surprise": 0.0379,
+    "disgust": 0.0372,
+    "sadness": 0.0103
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Yes, please do!” pleaded Alice.",
+   "mood": "tense",
+   "intensity": 0.77,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8474,
+    "anger": 0.0821,
+    "neutral": 0.0281,
+    "sadness": 0.0213,
+    "disgust": 0.0114,
+    "surprise": 0.0065,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“And be quick about it,” added the Hatter, “or you’ll be asleep again before it’s done.”",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.937,
+    "anger": 0.0205,
+    "fear": 0.0139,
+    "disgust": 0.0105,
+    "surprise": 0.0078,
+    "sadness": 0.0074,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“Once upon a time there were three little sisters,” the Dormouse began in a great hurry; “and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well—”",
+   "mood": "calm",
+   "intensity": 0.48,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6192,
+    "fear": 0.135,
+    "surprise": 0.1178,
+    "disgust": 0.0647,
+    "anger": 0.0417,
+    "sadness": 0.0118,
+    "joy": 0.0098
+   },
+   "stats": {
+    "avgSentenceLength": 33.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“What did they live on?” said Alice, who always took a great interest in questions of eating and drinking.",
+   "mood": "calm",
+   "intensity": 0.82,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8815,
+    "surprise": 0.0655,
+    "disgust": 0.033,
+    "anger": 0.0104,
+    "fear": 0.0044,
+    "sadness": 0.003,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“They lived on treacle,” said the Dormouse, after thinking a minute or two.",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9094,
+    "disgust": 0.0529,
+    "surprise": 0.0128,
+    "anger": 0.0096,
+    "fear": 0.0093,
+    "sadness": 0.0031,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“They couldn’t have done that, you know,” Alice gently remarked; “they’d have been ill.”",
+   "mood": "calm",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7717,
+    "sadness": 0.0772,
+    "fear": 0.0511,
+    "surprise": 0.0505,
+    "disgust": 0.0369,
+    "anger": 0.0091,
+    "joy": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“So they were,” said the Dormouse; “ very  ill.”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3507,
+    "sadness": 0.2715,
+    "neutral": 0.2102,
+    "fear": 0.1306,
+    "surprise": 0.0219,
+    "anger": 0.0095,
+    "joy": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "Alice tried to fancy to herself what such an extraordinary way of living would be like, but it puzzled her too much, so she went on: “But why did they live at the bottom of a well?”",
+   "mood": "mysterious",
+   "intensity": 0.81,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8798,
+    "neutral": 0.071,
+    "fear": 0.0157,
+    "anger": 0.0151,
+    "disgust": 0.0105,
+    "sadness": 0.0062,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 37.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“Take some more tea,” the March Hare said to Alice, very earnestly.",
+   "mood": "calm",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6647,
+    "disgust": 0.1285,
+    "fear": 0.0985,
+    "sadness": 0.0537,
+    "anger": 0.0322,
+    "joy": 0.018,
+    "surprise": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“I’ve had nothing yet,” Alice replied in an offended tone, “so I can’t take more.”",
+   "mood": "tense",
+   "intensity": 0.55,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7217,
+    "disgust": 0.1679,
+    "neutral": 0.0807,
+    "sadness": 0.0195,
+    "fear": 0.0059,
+    "surprise": 0.003,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“You mean you can’t take  less ,” said the Hatter: “it’s very easy to take  more  than nothing.”",
+   "mood": "calm",
+   "intensity": 0.8,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8497,
+    "disgust": 0.0518,
+    "anger": 0.0405,
+    "joy": 0.0342,
+    "fear": 0.0141,
+    "surprise": 0.0051,
+    "sadness": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s79",
+   "index": 78,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Nobody asked  your  opinion,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7179,
+    "disgust": 0.094,
+    "anger": 0.0827,
+    "surprise": 0.0526,
+    "sadness": 0.0345,
+    "fear": 0.0146,
+    "joy": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s80",
+   "index": 79,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Who’s making personal remarks now?” the Hatter asked triumphantly.",
+   "mood": "calm",
+   "intensity": 0.57,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.701,
+    "surprise": 0.1351,
+    "anger": 0.0828,
+    "disgust": 0.038,
+    "joy": 0.0324,
+    "fear": 0.0076,
+    "sadness": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s81",
+   "index": 80,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "Alice did not quite know what to say to this: so she helped herself to some tea and bread-and-butter, and then turned to the Dormouse, and repeated her question. “Why did they live at the bottom of a well?”",
+   "mood": "mysterious",
+   "intensity": 0.57,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7316,
+    "neutral": 0.1636,
+    "disgust": 0.0527,
+    "anger": 0.026,
+    "fear": 0.0186,
+    "sadness": 0.0055,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s82",
+   "index": 81,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "The Dormouse again took a minute or two to think about it, and then said, “It was a treacle-well.”",
+   "mood": "calm",
+   "intensity": 0.6,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7466,
+    "surprise": 0.1488,
+    "disgust": 0.0619,
+    "fear": 0.0198,
+    "anger": 0.0144,
+    "joy": 0.0052,
+    "sadness": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s83",
+   "index": 82,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“There’s no such thing!” Alice was beginning very angrily, but the Hatter and the March Hare went “Sh! sh!” and the Dormouse sulkily remarked, “If you can’t be civil, you’d better finish the story for yourself.”",
+   "mood": "tense",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9188,
+    "disgust": 0.0331,
+    "sadness": 0.0216,
+    "neutral": 0.0152,
+    "fear": 0.0074,
+    "surprise": 0.0024,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 1.5,
+    "dialogueRate": 3.0
+   }
+  },
+  {
+   "segmentId": "s84",
+   "index": 83,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“No, please go on!” Alice said very humbly; “I won’t interrupt again. I dare say there may be  one .”",
+   "mood": "joyful",
+   "intensity": 0.57,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.6903,
+    "fear": 0.1197,
+    "neutral": 0.0889,
+    "sadness": 0.0445,
+    "anger": 0.0413,
+    "disgust": 0.0085,
+    "surprise": 0.0068
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s85",
+   "index": 84,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“One, indeed!” said the Dormouse indignantly. However, he consented to go on. “And so these three little sisters—they were learning to draw, you know—”",
+   "mood": "tense",
+   "intensity": 0.45,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6905,
+    "disgust": 0.2453,
+    "neutral": 0.0216,
+    "fear": 0.0183,
+    "sadness": 0.0164,
+    "surprise": 0.0044,
+    "joy": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s86",
+   "index": 85,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“What did they draw?” said Alice, quite forgetting her promise.",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5101,
+    "surprise": 0.3348,
+    "disgust": 0.0568,
+    "anger": 0.0511,
+    "sadness": 0.0237,
+    "fear": 0.0214,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s87",
+   "index": 86,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Treacle,” said the Dormouse, without considering at all this time.",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5434,
+    "neutral": 0.3596,
+    "anger": 0.0386,
+    "sadness": 0.0195,
+    "fear": 0.0184,
+    "surprise": 0.018,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s88",
+   "index": 87,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“I want a clean cup,” interrupted the Hatter: “let’s all move one place on.”",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7692,
+    "disgust": 0.1014,
+    "anger": 0.0752,
+    "fear": 0.026,
+    "sadness": 0.0184,
+    "surprise": 0.0066,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s89",
+   "index": 88,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "He moved on as he spoke, and the Dormouse followed him: the March Hare moved into the Dormouse’s place, and Alice rather unwillingly took the place of the March Hare. The Hatter was the only one who got any advantage from the change: and Alice was a good deal worse off than before, as the March Hare had just upset the milk-jug into his plate.",
+   "mood": "tense",
+   "intensity": 0.8,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.8703,
+    "anger": 0.0745,
+    "neutral": 0.0388,
+    "sadness": 0.0106,
+    "fear": 0.0027,
+    "surprise": 0.0018,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 32.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s90",
+   "index": 89,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "Alice did not wish to offend the Dormouse again, so she began very cautiously: “But I don’t understand. Where did they draw the treacle from?”",
+   "mood": "eerie",
+   "intensity": 0.71,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.806,
+    "neutral": 0.1005,
+    "anger": 0.0478,
+    "disgust": 0.0302,
+    "surprise": 0.0072,
+    "sadness": 0.0064,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 12.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s91",
+   "index": 90,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“You can draw water out of a water-well,” said the Hatter; “so I should think you could draw treacle out of a treacle-well—eh, stupid?”",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5283,
+    "anger": 0.3566,
+    "surprise": 0.0336,
+    "fear": 0.0335,
+    "neutral": 0.0298,
+    "sadness": 0.0148,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s92",
+   "index": 91,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“But they were  in  the well,” Alice said to the Dormouse, not choosing to notice this last remark.",
+   "mood": "calm",
+   "intensity": 0.57,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.694,
+    "disgust": 0.1274,
+    "surprise": 0.0805,
+    "sadness": 0.0532,
+    "fear": 0.0225,
+    "anger": 0.0173,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s93",
+   "index": 92,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Of course they were,” said the Dormouse; “—well in.”",
+   "mood": "calm",
+   "intensity": 0.76,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8429,
+    "disgust": 0.0863,
+    "anger": 0.0261,
+    "fear": 0.0234,
+    "sadness": 0.008,
+    "joy": 0.007,
+    "surprise": 0.0063
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s94",
+   "index": 93,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "This answer so confused poor Alice, that she let the Dormouse go on for some time without interrupting it.",
+   "mood": "calm",
+   "intensity": 0.42,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5503,
+    "disgust": 0.1342,
+    "sadness": 0.1207,
+    "surprise": 0.0978,
+    "anger": 0.0544,
+    "fear": 0.0394,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s95",
+   "index": 94,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“They were learning to draw,” the Dormouse went on, yawning and rubbing its eyes, for it was getting very sleepy; “and they drew all manner of things—everything that begins with an M—”",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7948,
+    "disgust": 0.1296,
+    "sadness": 0.033,
+    "anger": 0.0126,
+    "surprise": 0.012,
+    "fear": 0.0116,
+    "joy": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s96",
+   "index": 95,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Why with an M?” said Alice.",
+   "mood": "mysterious",
+   "intensity": 0.64,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7505,
+    "anger": 0.1145,
+    "neutral": 0.0557,
+    "disgust": 0.0483,
+    "fear": 0.0199,
+    "sadness": 0.0086,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s97",
+   "index": 96,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Why not?” said the March Hare.",
+   "mood": "calm",
+   "intensity": 0.37,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5474,
+    "anger": 0.1797,
+    "surprise": 0.1594,
+    "disgust": 0.0643,
+    "fear": 0.0383,
+    "sadness": 0.0073,
+    "joy": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s98",
+   "index": 97,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "Alice was silent.",
+   "mood": "melancholic",
+   "intensity": 0.06,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.385,
+    "sadness": 0.3277,
+    "disgust": 0.1728,
+    "anger": 0.0594,
+    "fear": 0.0333,
+    "surprise": 0.0197,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s99",
+   "index": 98,
+   "kind": "text",
+   "wordCount": 70,
+   "text": "The Dormouse had closed its eyes by this time, and was going off into a doze; but, on being pinched by the Hatter, it woke up again with a little shriek, and went on: “—that begins with an M, such as mouse-traps, and the moon, and memory, and muchness—you know you say things are “much of a muchness”—did you ever see such a thing as a drawing of a muchness?”",
+   "mood": "eerie",
+   "intensity": 0.23,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.515,
+    "disgust": 0.2824,
+    "neutral": 0.0841,
+    "anger": 0.0436,
+    "surprise": 0.0354,
+    "sadness": 0.0341,
+    "joy": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 70.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s100",
+   "index": 99,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Really, now you ask me,” said Alice, very much confused, “I don’t think—”",
+   "mood": "mysterious",
+   "intensity": 0.36,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5572,
+    "neutral": 0.1942,
+    "fear": 0.139,
+    "disgust": 0.0623,
+    "anger": 0.0371,
+    "sadness": 0.0066,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s101",
+   "index": 100,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Then you shouldn’t talk,” said the Hatter.",
+   "mood": "tense",
+   "intensity": 0.32,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5029,
+    "fear": 0.1875,
+    "disgust": 0.1548,
+    "neutral": 0.1135,
+    "sadness": 0.0351,
+    "surprise": 0.0039,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s102",
+   "index": 101,
+   "kind": "text",
+   "wordCount": 67,
+   "text": "This piece of rudeness was more than Alice could bear: she got up in great disgust, and walked off; the Dormouse fell asleep instantly, and neither of the others took the least notice of her going, though she looked back once or twice, half hoping that they would call after her: the last time she saw them, they were trying to put the Dormouse into the teapot.",
+   "mood": "tense",
+   "intensity": 0.94,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9617,
+    "anger": 0.0252,
+    "neutral": 0.0084,
+    "sadness": 0.0016,
+    "fear": 0.0015,
+    "surprise": 0.0011,
+    "joy": 0.0004
+   },
+   "stats": {
+    "avgSentenceLength": 67.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s103",
+   "index": 102,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“At any rate I’ll never go  there  again!” said Alice as she picked her way through the wood. “It’s the stupidest tea-party I ever was at in all my life!”",
+   "mood": "tense",
+   "intensity": 0.54,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7292,
+    "disgust": 0.1902,
+    "fear": 0.0349,
+    "surprise": 0.0197,
+    "sadness": 0.0131,
+    "neutral": 0.0083,
+    "joy": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s104",
+   "index": 103,
+   "kind": "text",
+   "wordCount": 42,
+   "text": "Just as she said this, she noticed that one of the trees had a door leading right into it. “That’s very curious!” she thought. “But everything’s curious today. I think I may as well go in at once.” And in she went.",
+   "mood": "mysterious",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7243,
+    "neutral": 0.2194,
+    "disgust": 0.0278,
+    "anger": 0.012,
+    "fear": 0.0074,
+    "joy": 0.005,
+    "sadness": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s105",
+   "index": 104,
+   "kind": "text",
+   "wordCount": 95,
+   "text": "Once more she found herself in the long hall, and close to the little glass table. “Now, I’ll manage better this time,” she said to herself, and began by taking the little golden key, and unlocking the door that led into the garden. Then she went to work nibbling at the mushroom (she had kept a piece of it in her pocket) till she was about a foot high: then she walked down the little passage: and  then —she found herself at last in the beautiful garden, among the bright flower-beds and the cool fountains.",
+   "mood": "calm",
+   "intensity": 0.33,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "neutral": 0.5197,
+    "surprise": 0.1911,
+    "joy": 0.1042,
+    "fear": 0.0874,
+    "disgust": 0.0626,
+    "anger": 0.0245,
+    "sadness": 0.0105
+   },
+   "stats": {
+    "avgSentenceLength": 31.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  }
+ ]
+}

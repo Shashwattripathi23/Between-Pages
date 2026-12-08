@@ -1,68 +1,123 @@
-"""Module 3 - Text Analyzer (stub)."""
-from transformers import AutoModelForCausalLM, AutoTokenizer
+"""Module 3 - Text Analyzer (runtime part).
+
+The slow part (scoring every passage's emotion) runs offline in backend/analyze_library.py
+and is saved to assets/parsed/<bookId>/<bookId>-<chapter>.json. At runtime this module only:
+  1. loads those per-passage scores for the chosen chapter(s),
+  2. merges neighbouring passages into music blocks (a new block only when the mood really
+     changes and the current block has lasted long enough),
+  3. times each block from the reader's WPM.
+
+If a chapter has no saved analysis yet, it is analysed on the spot and saved (slow; needs
+requirements-analysis.txt).
+"""
 import json
-import re
+from collections import Counter, defaultdict
 
-MODEL_NAME = "Qwen/Qwen3-0.6B"
-MOODS = ["mysterious", "tense", "melancholic", "calm", "forboding", "inspiring", "romantic", "optimisitic"]
-PACING = ["slow", "medium", "fast"]
-tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
-model = AutoModelForCausalLM.from_pretrained(
-    MODEL_NAME,
-    torch_dtype="auto",
-    device_map="cpu"
-)
+MIN_BLOCK_SECONDS = 90      # a block never changes mood before this much reading time
+MAX_BLOCK_SECONDS = 300     # ...and is split after this long even if the mood stays the same
+MIN_MOOD_SHARE = 0.3        # "calm" means "no strong emotion": a real mood covering at least
+                            # this share of a block's words wins over a calm majority
 
-def get_segment_information(segments: list[str]):
-    prompt = (f"Give me the mood, intensity, pacing, and setting of the following book segments: {', '.join(segments)}\n\n"
-              f"For the mood choose from the following words: {', '.join(MOODS)}.\n\n"
-               "Rate the intensity on a scale of 0.0 to 1.0 with one decimal.\n\n"
-              f"For the pacing, choose from the following pacing levels: {', '.join(PACING)}.\n\n"
-               "Give a single word for the setting.\n\n"
-               "Reply ONLY with a JSON object"
-        )
-    text = tokenizer.apply_chat_template(
-        [{"role": "user", "content": prompt}],
-        tokenize=False,
-        add_generation_prompt=True,
-        enable_thinking=False
-    )
-    model_inputs = tokenizer([text], return_tensors="pt").to(model.device)
-    generated_ids = model.generate(**model_inputs, max_new_tokens=500)
-    output_ids = generated_ids[0][len(model_inputs.input_ids[0]):].tolist()
-    content = tokenizer.decode(output_ids, skip_special_tokens=True).strip("\n")
-    match = re.search(r"\{.*?\}", content, re.S)
-    if not match:
-        return None
+
+def _load_chapter(book_id, chapter: int) -> dict:
+    from .analyze_library import OUT_DIR, ANALYZER_VERSION
+    path = OUT_DIR / str(book_id) / f"{book_id}-{chapter}.json"
+    if path.exists():
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if data["analyzer"]["version"] == ANALYZER_VERSION:
+            return data
+    return _analyse_now(book_id, chapter, path)
+
+
+def _analyse_now(book_id, chapter: int, path) -> dict:
+    """Fallback for a chapter that was never pre-analysed."""
     try:
-        d = json.loads(match.group(0))
-        if d["mood"] not in MOODS or d["pacing"] not in PACING or float(d["intensity"]) < 0.0 or float(d["intensity"]) > 1.0 or not d["setting"]:
-            return None
-        return {"mood": d["mood"], "pacing": d["pacing"], "intensity": round(float(d["intensity"]), 1), "setting": d["setting"]}
-    except (json.DecodeError, KeyError, ValueError, TypeError):
-        return None
+        import transformers  # noqa: F401  (only needed here)
+    except ImportError as exc:
+        raise RuntimeError(
+            f"Book {book_id}, chapter {chapter} has no saved analysis in assets/parsed/. Run "
+            "'pip install -r requirements-analysis.txt' and 'python -m backend.analyze_library'."
+        ) from exc
+    from .analyze_library import analyse_chapter, load_classifier
+    from .book_selection import LIBRARY
+    from .get_book_text import chapter_files
+    book = next(b for b in LIBRARY if b["id"] == book_id)
+    data = analyse_chapter(load_classifier(), book, chapter_files(book_id)[chapter - 1], chapter)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    return data
+
+
+def _seconds(words: int, wpm: int) -> float:
+    return words / max(wpm, 1) * 60
+
+
+def _block_mood(mood_words: dict) -> str:
+    total = sum(mood_words.values())
+    emotional = {m: w for m, w in mood_words.items() if m != "calm"}
+    if emotional:
+        mood = max(emotional, key=emotional.get)
+        if emotional[mood] >= MIN_MOOD_SHARE * total:
+            return mood
+    return "calm"
+
+
+def _summarise(passages: list[dict], chapter: int, wpm: int) -> dict:
+    """One music block from its passages. Every value is weighted by word count."""
+    scored = [p for p in passages if p["kind"] == "text"]
+    words = sum(p["wordCount"] for p in passages)
+    mood_w, pace_w, settings = defaultdict(int), defaultdict(int), Counter()
+    for p in scored:
+        mood_w[p["mood"]] += p["wordCount"]
+        pace_w[p["pacing"]] += p["wordCount"]
+        settings.update(p["setting"])
+    scored_words = sum(p["wordCount"] for p in scored) or 1
+    return {
+        "chapter": chapter,
+        "segmentIds": [p["segmentId"] for p in passages],
+        "mood": _block_mood(mood_w),
+        "intensity": round(sum(p["intensity"] * p["wordCount"] for p in scored) / scored_words, 2),
+        "pacing": max(pace_w, key=pace_w.get) if pace_w else "medium",
+        "setting": [w for w, _ in settings.most_common(3)],
+        "words": words,
+        "estDuration": round(_seconds(words, wpm)),
+    }
+
+
+def _chapter_blocks(data: dict, wpm: int) -> list[dict]:
+    groups, current, weights = [], [], Counter()   # weights: words per mood in `current`
+    for p in data["segments"]:
+        if p["kind"] == "empty":
+            continue
+        length = _seconds(sum(q["wordCount"] for q in current), wpm)
+        block_mood = _block_mood(weights) if weights else None
+        mood_changes = p["kind"] == "text" and block_mood is not None and p["mood"] != block_mood
+        if current and ((mood_changes and length >= MIN_BLOCK_SECONDS) or length >= MAX_BLOCK_SECONDS):
+            groups.append(current)
+            current, weights = [], Counter()
+        current.append(p)
+        if p["kind"] == "text":
+            weights[p["mood"]] += p["wordCount"]
+    if current:
+        # a short tail joins the previous block instead of becoming a tiny block of its own
+        tail_short = _seconds(sum(q["wordCount"] for q in current), wpm) < MIN_BLOCK_SECONDS / 2
+        if groups and tail_short:
+            groups[-1] += current
+        else:
+            groups.append(current)
+    return [_summarise(g, data["chapter"], wpm) for g in groups]
+
 
 def analyze(document: dict, selected_section: int, wpm: int) -> dict:
-    # per-segment mood/intensity/pacing/setting, merge into music blocks
-    segment_step = 4
-    chapters = range(0, document["chapters"]) if selected_section == 0 else [selected_section-1]
-    blocks, t = [], 0
+    """document: Book Selection output. selected_section: 0 = whole book, n = chapter n.
+    Returns {"docId", "wpm", "blocks": [...]} (intent.md data flow #3)."""
+    chapters = range(1, document["chapters"] + 1) if selected_section == 0 else [selected_section]
+    blocks = []
     for chapter in chapters:
-        segs = document["segments"][chapter]
-        for i in range(0, len(segs), segment_step):
-            print(f"{i}/{len(segs)}")
-            group = segs[i:i + segment_step]
-            seg_info = get_segment_information([" ".join(s["text"]) for s in group])
-            if not seg_info:
-                seg_info = get_segment_information([" ".join(s["text"]) for s in group])
-            if not seg_info:
-                seg_info = {"mood": "Unknown mood", "pacing": "Unknown pacing", "intensity": -1.0, "setting": "Unknown setting"}
-            ids = [s["segmentId"] for s in group]
-            duration = round(sum(s["wordCount"] for s in group) / wpm * 60)
-            blocks.append({
-                "blockId": f"b{i // segment_step + 1}", "segmentIds": ids,
-                "mood": seg_info["mood"], "intensity": seg_info["intensity"], "pacing": seg_info["pacing"],
-                "setting": seg_info["setting"], "estStart": t, "estDuration": duration,
-            })
-            t += duration
+        blocks += _chapter_blocks(_load_chapter(document["docId"], chapter), wpm)
+    t = 0
+    for i, block in enumerate(blocks, start=1):
+        block["blockId"] = f"b{i}"          # unique across the whole book
+        block["estStart"] = t
+        t += block["estDuration"]
     return {"docId": document["docId"], "wpm": wpm, "blocks": blocks}

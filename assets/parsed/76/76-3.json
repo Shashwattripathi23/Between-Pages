@@ -1,0 +1,453 @@
+{
+ "bookId": 76,
+ "title": "Adventures of Huckleberry Finn",
+ "chapter": 3,
+ "source": "76-3.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:08:35+00:00"
+ },
+ "totalWords": 1682,
+ "moodCounts": {
+  "calm": 11,
+  "mysterious": 3,
+  "tense": 2,
+  "melancholic": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 149,
+   "text": "Well, I got a good going-over in the morning from old Miss Watson on account of my clothes; but the widow she didn’t scold, but only cleaned off the grease and clay, and looked so sorry that I thought I would behave a while if I could. Then Miss Watson she took me in the closet and prayed, but nothing come of it. She told me to pray every day, and whatever I asked for I would get it. But it warn’t so. I tried it. Once I got a fish-line, but no hooks. It warn’t any good to me without hooks. I tried for the hooks three or four times, but somehow I couldn’t make it work. By-and-by, one day, I asked Miss Watson to try for me, but she said I was a fool. She never told me why, and I couldn’t make it out no way.",
+   "mood": "melancholic",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3693,
+    "sadness": 0.3006,
+    "neutral": 0.2257,
+    "surprise": 0.0403,
+    "anger": 0.0338,
+    "fear": 0.0259,
+    "joy": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 14.9,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 306,
+   "text": "I set down one time back in the woods, and had a long think about it. I says to myself, if a body can get anything they pray for, why don’t Deacon Winn get back the money he lost on pork? Why can’t the widow get back her silver snuffbox that was stole? Why can’t Miss Watson fat up? No, says I to myself, there ain’t nothing in it. I went and told the widow about it, and she said the thing a body could get by praying for it was “spiritual gifts.” This was too many for me, but she told me what she meant—I must help other people, and do everything I could for other people, and look out for them all the time, and never think about myself. This was including Miss Watson, as I took it. I went out in the woods and turned it over in my mind a long time, but I couldn’t see no advantage about it—except for the other people; so at last I reckoned I wouldn’t worry about it any more, but just let it go. Sometimes the widow would take me one side and talk about Providence in a way to make a body’s mouth water; but maybe next day Miss Watson would take hold and knock it all down again. I judged I could see that there was two Providences, and a poor chap would stand considerable show with the widow’s Providence, but if Miss Watson’s got him there warn’t no help for him any more. I thought it all out, and reckoned I would belong to the widow’s if he wanted me, though I couldn’t make out how he was a-going to be any better off then than what he was before, seeing I was so ignorant, and so kind of low-down and ornery.",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4487,
+    "anger": 0.2126,
+    "disgust": 0.1841,
+    "fear": 0.0695,
+    "sadness": 0.0429,
+    "surprise": 0.0345,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 27.8,
+    "exclaimQuestionRate": 0.27,
+    "dialogueRate": 0.18
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 215,
+   "text": "Pap he hadn’t been seen for more than a year, and that was comfortable for me; I didn’t want to see him no more. He used to always whale me when he was sober and could get his hands on me; though I used to take to the woods most of the time when he was around. Well, about this time he was found in the river drownded, about twelve mile above town, so people said. They judged it was him, anyway; said this drownded man was just his size, and was ragged, and had uncommon long hair, which was all like pap; but they couldn’t make nothing out of the face, because it had been in the water so long it warn’t much like a face at all. They said he was floating on his back in the water. They took him and buried him on the bank. But I warn’t comfortable long, because I happened to think of something. I knowed mighty well that a drownded man don’t float on his back, but on his face. So I knowed, then, that this warn’t pap, but a woman dressed up in a man’s clothes. So I was uncomfortable again. I judged the old man would turn up again by-and-by, though I wished he wouldn’t.",
+   "mood": "tense",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "disgust": 0.727,
+    "neutral": 0.1699,
+    "fear": 0.056,
+    "surprise": 0.022,
+    "sadness": 0.0131,
+    "anger": 0.0093,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 405,
+   "text": "We played robber now and then about a month, and then I resigned. All the boys did. We hadn’t robbed nobody, hadn’t killed any people, but only just pretended. We used to hop out of the woods and go charging down on hog-drivers and women in carts taking garden stuff to market, but we never hived any of them. Tom Sawyer called the hogs “ingots,” and he called the turnips and stuff “julery,” and we would go to the cave and powwow over what we had done, and how many people we had killed and marked. But I couldn’t see no profit in it. One time Tom sent a boy to run about town with a blazing stick, which he called a slogan (which was the sign for the Gang to get together), and then he said he had got secret news by his spies that next day a whole parcel of Spanish merchants and rich A-rabs was going to camp in Cave Hollow with two hundred elephants, and six hundred camels, and over a thousand “sumter” mules, all loaded down with di’monds, and they didn’t have only a guard of four hundred soldiers, and so we would lay in ambuscade, as he called it, and kill the lot and scoop the things. He said we must slick up our swords and guns, and get ready. He never could go after even a turnip-cart but he must have the swords and guns all scoured up for it, though they was only lath and broomsticks, and you might scour at them till you rotted, and then they warn’t worth a mouthful of ashes more than what they was before. I didn’t believe we could lick such a crowd of Spaniards and A-rabs, but I wanted to see the camels and elephants, so I was on hand next day, Saturday, in the ambuscade; and when we got the word we rushed out of the woods and down the hill. But there warn’t no Spaniards and A-rabs, and there warn’t no camels nor no elephants. It warn’t anything but a Sunday-school picnic, and only a primer-class at that. We busted it up, and chased the children up the hollow; but we never got anything but some doughnuts and jam, though Ben Rogers got a rag doll, and Jo Harper got a hymn-book and a tract; and then the teacher charged in, and made us drop everything and cut.",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "disgust": 0.3622,
+    "neutral": 0.3348,
+    "anger": 0.2125,
+    "fear": 0.0383,
+    "surprise": 0.0316,
+    "sadness": 0.0154,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 31.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.46
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 130,
+   "text": "I didn’t see no di’monds, and I told Tom Sawyer so. He said there was loads of them there, anyway; and he said there was A-rabs there, too, and elephants and things. I said, why couldn’t we see them, then? He said if I warn’t so ignorant, but had read a book called Don Quixote, I would know without asking. He said it was all done by enchantment. He said there was hundreds of soldiers there, and elephants and treasure, and so on, but we had enemies which he called magicians; and they had turned the whole thing into an infant Sunday-school, just out of spite. I said, all right; then the thing for us to do was to go for the magicians. Tom Sawyer said I was a numskull.",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3857,
+    "disgust": 0.2568,
+    "neutral": 0.2552,
+    "surprise": 0.0794,
+    "sadness": 0.012,
+    "fear": 0.008,
+    "joy": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 16.2,
+    "exclaimQuestionRate": 0.12,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“Why,” said he, “a magician could call up a lot of genies, and they would hash you up like nothing before you could say Jack Robinson. They are as tall as a tree and as big around as a church.”",
+   "mood": "mysterious",
+   "intensity": 0.33,
+   "pacing": "medium",
+   "setting": [
+    "church"
+   ],
+   "emotions": {
+    "surprise": 0.6402,
+    "neutral": 0.3061,
+    "anger": 0.0246,
+    "disgust": 0.0164,
+    "fear": 0.0074,
+    "joy": 0.0027,
+    "sadness": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“Well,” I says, “s’pose we got some genies to help  us —can’t we lick the other crowd then?”",
+   "mood": "calm",
+   "intensity": 0.31,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5674,
+    "disgust": 0.2528,
+    "anger": 0.0657,
+    "fear": 0.0397,
+    "sadness": 0.0322,
+    "surprise": 0.0276,
+    "joy": 0.0145
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“How you going to get them?”",
+   "mood": "calm",
+   "intensity": 0.15,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3982,
+    "surprise": 0.2451,
+    "neutral": 0.1197,
+    "disgust": 0.1187,
+    "fear": 0.0878,
+    "sadness": 0.0226,
+    "joy": 0.0078
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“I don’t know. How do  they  get them?”",
+   "mood": "mysterious",
+   "intensity": 0.48,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6488,
+    "neutral": 0.1668,
+    "fear": 0.0642,
+    "anger": 0.0535,
+    "sadness": 0.0329,
+    "disgust": 0.0295,
+    "joy": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "“Why, they rub an old tin lamp or an iron ring, and then the genies come tearing in, with the thunder and lightning a-ripping around and the smoke a-rolling, and everything they’re told to do they up and do it. They don’t think nothing of pulling a shot-tower up by the roots, and belting a Sunday-school superintendent over the head with it—or any other man.”",
+   "mood": "calm",
+   "intensity": 0.1,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3607,
+    "disgust": 0.2595,
+    "neutral": 0.1913,
+    "surprise": 0.1491,
+    "fear": 0.0261,
+    "sadness": 0.0105,
+    "joy": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 32.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Who makes them tear around so?”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4961,
+    "surprise": 0.3319,
+    "disgust": 0.0775,
+    "anger": 0.0763,
+    "fear": 0.0085,
+    "sadness": 0.0072,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 94,
+   "text": "“Why, whoever rubs the lamp or the ring. They belong to whoever rubs the lamp or the ring, and they’ve got to do whatever he says. If he tells them to build a palace forty miles long out of di’monds, and fill it full of chewing-gum, or whatever you want, and fetch an emperor’s daughter from China for you to marry, they’ve got to do it—and they’ve got to do it before sun-up next morning, too. And more: they’ve got to waltz that palace around over the country wherever you want it, you understand.”",
+   "mood": "calm",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6984,
+    "disgust": 0.1359,
+    "anger": 0.1272,
+    "surprise": 0.0132,
+    "fear": 0.0106,
+    "sadness": 0.0075,
+    "joy": 0.0073
+   },
+   "stats": {
+    "avgSentenceLength": 23.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "“Well,” says I, “I think they are a pack of flat-heads for not keeping the palace themselves ’stead of fooling them away like that. And what’s more—if I was one of them I would see a man in Jericho before I would drop my business and come to him for the rubbing of an old tin lamp.”",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4756,
+    "neutral": 0.3031,
+    "anger": 0.1718,
+    "surprise": 0.0211,
+    "fear": 0.0136,
+    "sadness": 0.0105,
+    "joy": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 28.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“How you talk, Huck Finn. Why, you’d  have  to come when he rubbed it, whether you wanted to or not.”",
+   "mood": "calm",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7917,
+    "disgust": 0.1039,
+    "anger": 0.0366,
+    "surprise": 0.0273,
+    "fear": 0.0268,
+    "sadness": 0.0111,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“What! and I as high as a tree and as big as a church? All right, then; I  would  come; but I lay I’d make that man climb the highest tree there was in the country.”",
+   "mood": "mysterious",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [
+    "church"
+   ],
+   "emotions": {
+    "surprise": 0.6755,
+    "anger": 0.1121,
+    "fear": 0.1032,
+    "disgust": 0.0409,
+    "neutral": 0.0304,
+    "joy": 0.02,
+    "sadness": 0.0177
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Shucks, it ain’t no use to talk to you, Huck Finn. You don’t seem to know anything, somehow—perfect saphead.”",
+   "mood": "tense",
+   "intensity": 0.47,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6816,
+    "anger": 0.2111,
+    "neutral": 0.0557,
+    "sadness": 0.0173,
+    "surprise": 0.0164,
+    "fear": 0.0156,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 108,
+   "text": "I thought all this over for two or three days, and then I reckoned I would see if there was anything in it. I got an old tin lamp and an iron ring, and went out in the woods and rubbed and rubbed till I sweat like an Injun, calculating to build a palace and sell it; but it warn’t no use, none of the genies come. So then I judged that all that stuff was only just one of Tom Sawyer’s lies. I reckoned he believed in the A-rabs and the elephants, but as for me I think different. It had all the marks of a Sunday-school.",
+   "mood": "calm",
+   "intensity": 0.6,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7496,
+    "disgust": 0.1477,
+    "surprise": 0.0383,
+    "anger": 0.0382,
+    "sadness": 0.0144,
+    "fear": 0.007,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 21.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

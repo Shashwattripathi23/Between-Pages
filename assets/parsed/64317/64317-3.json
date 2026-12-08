@@ -1,0 +1,4376 @@
+{
+ "bookId": 64317,
+ "title": "The Great Gatsby",
+ "chapter": 3,
+ "source": "64317-3.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:10:20+00:00"
+ },
+ "totalWords": 5732,
+ "moodCounts": {
+  "calm": 90,
+  "mysterious": 26,
+  "tense": 21,
+  "joyful": 14,
+  "eerie": 10,
+  "melancholic": 10
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 140,
+   "text": "There was music from my neighbour’s house through the summer nights. In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars. At high tide in the afternoon I watched his guests diving from the tower of his raft, or taking the sun on the hot sand of his beach while his two motorboats slit the waters of the Sound, drawing aquaplanes over cataracts of foam. On weekends his Rolls-Royce became an omnibus, bearing parties to and from the city between nine in the morning and long past midnight, while his station wagon scampered like a brisk yellow bug to meet all trains. And on Mondays eight servants, including an extra gardener, toiled all day with mops and scrubbing-brushes and hammers and garden-shears, repairing the ravages of the night before.",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "slow",
+   "setting": [
+    "garden",
+    "night",
+    "city"
+   ],
+   "emotions": {
+    "disgust": 0.5729,
+    "neutral": 0.1764,
+    "fear": 0.1728,
+    "anger": 0.033,
+    "sadness": 0.0219,
+    "surprise": 0.017,
+    "joy": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 28.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 64,
+   "text": "Every Friday five crates of oranges and lemons arrived from a fruiterer in New York—every Monday these same oranges and lemons left his back door in a pyramid of pulpless halves. There was a machine in the kitchen which could extract the juice of two hundred oranges in half an hour if a little button was pressed two hundred times by a butler’s thumb.",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5062,
+    "surprise": 0.3128,
+    "disgust": 0.0859,
+    "anger": 0.0436,
+    "fear": 0.0231,
+    "sadness": 0.0156,
+    "joy": 0.0128
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 96,
+   "text": "At least once a fortnight a corps of caterers came down with several hundred feet of canvas and enough coloured lights to make a Christmas tree of Gatsby’s enormous garden. On buffet tables, garnished with glistening hors-d’oeuvre, spiced baked hams crowded against salads of harlequin designs and pastry pigs and turkeys bewitched to a dark gold. In the main hall a bar with a real brass rail was set up, and stocked with gins and liquors and with cordials so long forgotten that most of his female guests were too young to know one from another.",
+   "mood": "tense",
+   "intensity": 0.71,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "disgust": 0.8235,
+    "neutral": 0.1185,
+    "fear": 0.0155,
+    "joy": 0.0149,
+    "sadness": 0.0116,
+    "surprise": 0.0115,
+    "anger": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 129,
+   "text": "By seven o’clock the orchestra has arrived, no thin five-piece affair, but a whole pitful of oboes and trombones and saxophones and viols and cornets and piccolos, and low and high drums. The last swimmers have come in from the beach now and are dressing upstairs; the cars from New York are parked five deep in the drive, and already the halls and salons and verandas are gaudy with primary colours, and hair bobbed in strange new ways, and shawls beyond the dreams of Castile. The bar is in full swing, and floating rounds of cocktails permeate the garden outside, until the air is alive with chatter and laughter, and casual innuendo and introductions forgotten on the spot, and enthusiastic meetings between women who never knew each other’s names.",
+   "mood": "calm",
+   "intensity": 0.52,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "neutral": 0.7168,
+    "surprise": 0.2015,
+    "joy": 0.0311,
+    "disgust": 0.0271,
+    "fear": 0.0106,
+    "sadness": 0.0079,
+    "anger": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 43.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 110,
+   "text": "The lights grow brighter as the earth lurches away from the sun, and now the orchestra is playing yellow cocktail music, and the opera of voices pitches a key higher. Laughter is easier minute by minute, spilled with prodigality, tipped out at a cheerful word. The groups change more swiftly, swell with new arrivals, dissolve and form in the same breath; already there are wanderers, confident girls who weave here and there among the stouter and more stable, become for a sharp, joyous moment the centre of a group, and then, excited with triumph, glide on through the sea-change of faces and voices and colour under the constantly changing light.",
+   "mood": "joyful",
+   "intensity": 0.98,
+   "pacing": "slow",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "joy": 0.9849,
+    "neutral": 0.0083,
+    "anger": 0.0017,
+    "disgust": 0.0016,
+    "sadness": 0.0016,
+    "surprise": 0.0016,
+    "fear": 0.0003
+   },
+   "stats": {
+    "avgSentenceLength": 36.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 71,
+   "text": "Suddenly one of these gypsies, in trembling opal, seizes a cocktail out of the air, dumps it down for courage and, moving her hands like Frisco, dances out alone on the canvas platform. A momentary hush; the orchestra leader varies his rhythm obligingly for her, and there is a burst of chatter as the erroneous news goes around that she is Gilda Gray’s understudy from the Follies. The party has begun.",
+   "mood": "eerie",
+   "intensity": 0.89,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9288,
+    "neutral": 0.0357,
+    "surprise": 0.0124,
+    "disgust": 0.0116,
+    "sadness": 0.0058,
+    "anger": 0.0029,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 23.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 103,
+   "text": "I believe that on the first night I went to Gatsby’s house I was one of the few guests who had actually been invited. People were not invited—they went there. They got into automobiles which bore them out to Long Island, and somehow they ended up at Gatsby’s door. Once there they were introduced by somebody who knew Gatsby, and after that they conducted themselves according to the rules of behaviour associated with an amusement park. Sometimes they came and went without having met Gatsby at all, came for the party with a simplicity of heart that was its own ticket of admission.",
+   "mood": "calm",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.7263,
+    "surprise": 0.1633,
+    "disgust": 0.073,
+    "anger": 0.0218,
+    "joy": 0.0053,
+    "sadness": 0.0052,
+    "fear": 0.0051
+   },
+   "stats": {
+    "avgSentenceLength": 20.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 75,
+   "text": "I had been actually invited. A chauffeur in a uniform of robin’s-egg blue crossed my lawn early that Saturday morning with a surprisingly formal note from his employer: the honour would be entirely Gatsby’s, it said, if I would attend his “little party” that night. He had seen me several times, and had intended to call on me long before, but a peculiar combination of circumstances had prevented it—signed Jay Gatsby, in a majestic hand.",
+   "mood": "mysterious",
+   "intensity": 0.32,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "surprise": 0.5426,
+    "neutral": 0.2212,
+    "joy": 0.2038,
+    "anger": 0.0167,
+    "fear": 0.0074,
+    "sadness": 0.0045,
+    "disgust": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 116,
+   "text": "Dressed up in white flannels I went over to his lawn a little after seven, and wandered around rather ill at ease among swirls and eddies of people I didn’t know—though here and there was a face I had noticed on the commuting train. I was immediately struck by the number of young Englishmen dotted about; all well dressed, all looking a little hungry, and all talking in low, earnest voices to solid and prosperous Americans. I was sure that they were selling something: bonds or insurance or automobiles. They were at least agonizingly aware of the easy money in the vicinity and convinced that it was theirs for a few words in the right key.",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4101,
+    "surprise": 0.2394,
+    "disgust": 0.1208,
+    "fear": 0.1076,
+    "joy": 0.0842,
+    "sadness": 0.0192,
+    "anger": 0.0187
+   },
+   "stats": {
+    "avgSentenceLength": 29.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 69,
+   "text": "As soon as I arrived I made an attempt to find my host, but the two or three people of whom I asked his whereabouts stared at me in such an amazed way, and denied so vehemently any knowledge of his movements, that I slunk off in the direction of the cocktail table—the only place in the garden where a single man could linger without looking purposeless and alone.",
+   "mood": "mysterious",
+   "intensity": 0.8,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "surprise": 0.8579,
+    "disgust": 0.0591,
+    "anger": 0.0251,
+    "fear": 0.0237,
+    "neutral": 0.0193,
+    "sadness": 0.0129,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 69.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 42,
+   "text": "I was on my way to get roaring drunk from sheer embarrassment when Jordan Baker came out of the house and stood at the head of the marble steps, leaning a little backward and looking with contemptuous interest down into the garden.",
+   "mood": "tense",
+   "intensity": 0.52,
+   "pacing": "slow",
+   "setting": [
+    "garden",
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.7502,
+    "anger": 0.2301,
+    "fear": 0.0072,
+    "sadness": 0.005,
+    "neutral": 0.0047,
+    "joy": 0.0021,
+    "surprise": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 42.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "Welcome or not, I found it necessary to attach myself to someone before I should begin to address cordial remarks to the passersby.",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3851,
+    "disgust": 0.3494,
+    "joy": 0.1107,
+    "fear": 0.0925,
+    "sadness": 0.032,
+    "anger": 0.026,
+    "surprise": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Hello!” I roared, advancing toward her. My voice seemed unnaturally loud across the garden.",
+   "mood": "tense",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "fear": 0.4443,
+    "anger": 0.361,
+    "surprise": 0.0965,
+    "neutral": 0.0395,
+    "disgust": 0.0393,
+    "sadness": 0.0123,
+    "joy": 0.0071
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“I thought you might be here,” she responded absently as I came up. “I remembered you lived next door to—”",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4253,
+    "surprise": 0.2547,
+    "disgust": 0.1262,
+    "anger": 0.1014,
+    "fear": 0.0642,
+    "sadness": 0.0155,
+    "joy": 0.0126
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "She held my hand impersonally, as a promise that she’d take care of me in a minute, and gave ear to two girls in twin yellow dresses, who stopped at the foot of the steps.",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5118,
+    "disgust": 0.3195,
+    "anger": 0.0903,
+    "fear": 0.0519,
+    "joy": 0.0128,
+    "sadness": 0.0087,
+    "surprise": 0.0051
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Hello!” they cried together. “Sorry you didn’t win.”",
+   "mood": "melancholic",
+   "intensity": 0.06,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4294,
+    "neutral": 0.3662,
+    "surprise": 0.0734,
+    "disgust": 0.0359,
+    "joy": 0.0337,
+    "anger": 0.0331,
+    "fear": 0.0283
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "That was for the golf tournament. She had lost in the finals the week before.",
+   "mood": "melancholic",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5365,
+    "sadness": 0.3667,
+    "surprise": 0.0511,
+    "disgust": 0.0261,
+    "anger": 0.0103,
+    "fear": 0.0058,
+    "joy": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“You don’t know who we are,” said one of the girls in yellow, “but we met you here about a month ago.”",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8909,
+    "surprise": 0.0644,
+    "disgust": 0.0134,
+    "joy": 0.0134,
+    "anger": 0.0093,
+    "fear": 0.0056,
+    "sadness": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 89,
+   "text": "“You’ve dyed your hair since then,” remarked Jordan, and I started, but the girls had moved casually on and her remark was addressed to the premature moon, produced like the supper, no doubt, out of a caterer’s basket. With Jordan’s slender golden arm resting in mine, we descended the steps and sauntered about the garden. A tray of cocktails floated at us through the twilight, and we sat down at a table with the two girls in yellow and three men, each one introduced to us as Mr. Mumble.",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "neutral": 0.4595,
+    "disgust": 0.447,
+    "joy": 0.0345,
+    "surprise": 0.0168,
+    "fear": 0.0165,
+    "sadness": 0.0157,
+    "anger": 0.01
+   },
+   "stats": {
+    "avgSentenceLength": 22.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Do you come to these parties often?” inquired Jordan of the girl beside her.",
+   "mood": "calm",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7035,
+    "surprise": 0.1784,
+    "disgust": 0.05,
+    "fear": 0.0449,
+    "anger": 0.0151,
+    "sadness": 0.0048,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“The last one was the one I met you at,” answered the girl, in an alert confident voice. She turned to her companion: “Wasn’t it for you, Lucille?”",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8999,
+    "surprise": 0.0447,
+    "disgust": 0.0255,
+    "anger": 0.0094,
+    "fear": 0.0093,
+    "joy": 0.0088,
+    "sadness": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "It was for Lucille, too.",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9457,
+    "surprise": 0.0261,
+    "joy": 0.0105,
+    "sadness": 0.009,
+    "disgust": 0.004,
+    "anger": 0.003,
+    "fear": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 55,
+   "text": "“I like to come,” Lucille said. “I never care what I do, so I always have a good time. When I was here last I tore my gown on a chair, and he asked me my name and address—inside of a week I got a package from Croirier’s with a new evening gown in it.”",
+   "mood": "joyful",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.3583,
+    "neutral": 0.3263,
+    "anger": 0.1406,
+    "disgust": 0.14,
+    "surprise": 0.0145,
+    "sadness": 0.0119,
+    "fear": 0.0084
+   },
+   "stats": {
+    "avgSentenceLength": 18.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Did you keep it?” asked Jordan.",
+   "mood": "mysterious",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.405,
+    "anger": 0.2792,
+    "disgust": 0.16,
+    "neutral": 0.11,
+    "fear": 0.0222,
+    "sadness": 0.0183,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“Sure I did. I was going to wear it tonight, but it was too big in the bust and had to be altered. It was gas blue with lavender beads. Two hundred and sixty-five dollars.”",
+   "mood": "calm",
+   "intensity": 0.51,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6332,
+    "surprise": 0.1235,
+    "sadness": 0.1191,
+    "disgust": 0.0789,
+    "anger": 0.0182,
+    "fear": 0.0143,
+    "joy": 0.0129
+   },
+   "stats": {
+    "avgSentenceLength": 8.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“There’s something funny about a fellow that’ll do a thing like that,” said the other girl eagerly. “He doesn’t want any trouble with anybody.”",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.322,
+    "neutral": 0.2567,
+    "joy": 0.2529,
+    "surprise": 0.0892,
+    "anger": 0.0494,
+    "fear": 0.0171,
+    "sadness": 0.0126
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Who doesn’t?” I inquired.",
+   "mood": "mysterious",
+   "intensity": 0.44,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6151,
+    "neutral": 0.1758,
+    "anger": 0.1364,
+    "disgust": 0.0445,
+    "fear": 0.0172,
+    "sadness": 0.0071,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Gatsby. Somebody told me—”",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6672,
+    "surprise": 0.0916,
+    "anger": 0.0721,
+    "fear": 0.0564,
+    "disgust": 0.0497,
+    "joy": 0.0465,
+    "sadness": 0.0165
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "The two girls and Jordan leaned together confidentially.",
+   "mood": "joyful",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.4729,
+    "disgust": 0.3384,
+    "neutral": 0.14,
+    "fear": 0.021,
+    "anger": 0.0146,
+    "sadness": 0.0104,
+    "surprise": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Somebody told me they thought he killed a man once.”",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5202,
+    "anger": 0.2798,
+    "neutral": 0.1224,
+    "surprise": 0.0407,
+    "fear": 0.0166,
+    "sadness": 0.0152,
+    "joy": 0.0051
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "A thrill passed over all of us. The three Mr. Mumbles bent forward and listened eagerly.",
+   "mood": "joyful",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9206,
+    "neutral": 0.057,
+    "fear": 0.0077,
+    "surprise": 0.0052,
+    "anger": 0.0039,
+    "disgust": 0.0035,
+    "sadness": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 5.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I don’t think it’s so much that,” argued Lucille sceptically; “It’s more that he was a German spy during the war.”",
+   "mood": "calm",
+   "intensity": 0.45,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6389,
+    "surprise": 0.1867,
+    "fear": 0.1093,
+    "disgust": 0.0337,
+    "anger": 0.0227,
+    "sadness": 0.0051,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "One of the men nodded in confirmation.",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4178,
+    "neutral": 0.3773,
+    "joy": 0.137,
+    "anger": 0.0466,
+    "fear": 0.0094,
+    "sadness": 0.009,
+    "surprise": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I heard that from a man who knew all about him, grew up with him in Germany,” he assured us positively.",
+   "mood": "calm",
+   "intensity": 0.76,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8253,
+    "disgust": 0.0617,
+    "surprise": 0.0482,
+    "joy": 0.0467,
+    "anger": 0.0105,
+    "fear": 0.0052,
+    "sadness": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "“Oh, no,” said the first girl, “it couldn’t be that, because he was in the American army during the war.” As our credulity switched back to her she leaned forward with enthusiasm. “You look at him sometimes when he thinks nobody’s looking at him. I’ll bet he killed a man.”",
+   "mood": "calm",
+   "intensity": 0.12,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4991,
+    "neutral": 0.3784,
+    "anger": 0.0898,
+    "joy": 0.0106,
+    "fear": 0.0092,
+    "sadness": 0.0068,
+    "surprise": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 16.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 47,
+   "text": "She narrowed her eyes and shivered. Lucille shivered. We all turned and looked around for Gatsby. It was testimony to the romantic speculation he inspired that there were whispers about him from those who had found little that it was necessary to whisper about in this world.",
+   "mood": "eerie",
+   "intensity": 0.73,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.824,
+    "neutral": 0.0906,
+    "disgust": 0.0394,
+    "sadness": 0.025,
+    "anger": 0.0123,
+    "joy": 0.005,
+    "surprise": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 11.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 110,
+   "text": "The first supper—there would be another one after midnight—was now being served, and Jordan invited me to join her own party, who were spread around a table on the other side of the garden. There were three married couples and Jordan’s escort, a persistent undergraduate given to violent innuendo, and obviously under the impression that sooner or later Jordan was going to yield him up her person to a greater or lesser degree. Instead of rambling, this party had preserved a dignified homogeneity, and assumed to itself the function of representing the staid nobility of the countryside—East Egg condescending to West Egg and carefully on guard against its spectroscopic gaiety.",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "disgust": 0.5716,
+    "neutral": 0.3175,
+    "joy": 0.0491,
+    "anger": 0.0409,
+    "sadness": 0.0078,
+    "fear": 0.0069,
+    "surprise": 0.0063
+   },
+   "stats": {
+    "avgSentenceLength": 36.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Let’s get out,” whispered Jordan, after a somehow wasteful and inappropriate half-hour; “this is much too polite for me.”",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3317,
+    "anger": 0.3205,
+    "disgust": 0.3181,
+    "sadness": 0.0157,
+    "fear": 0.0073,
+    "joy": 0.004,
+    "surprise": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "We got up, and she explained that we were going to find the host: I had never met him, she said, and it was making me uneasy. The undergraduate nodded in a cynical, melancholy way.",
+   "mood": "melancholic",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5235,
+    "fear": 0.3324,
+    "disgust": 0.0773,
+    "neutral": 0.0489,
+    "joy": 0.0083,
+    "surprise": 0.0051,
+    "anger": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 17.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "The bar, where we glanced first, was crowded, but Gatsby was not there. She couldn’t find him from the top of the steps, and he wasn’t on the veranda. On a chance we tried an important-looking door, and walked into a high Gothic library, panelled with carved English oak, and probably transported complete from some ruin overseas.",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3875,
+    "neutral": 0.365,
+    "disgust": 0.1116,
+    "fear": 0.1092,
+    "sadness": 0.0122,
+    "anger": 0.0115,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 42,
+   "text": "A stout, middle-aged man, with enormous owl-eyed spectacles, was sitting somewhat drunk on the edge of a great table, staring with unsteady concentration at the shelves of books. As we entered he wheeled excitedly around and examined Jordan from head to foot.",
+   "mood": "eerie",
+   "intensity": 0.0,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4745,
+    "fear": 0.4721,
+    "neutral": 0.0295,
+    "surprise": 0.009,
+    "anger": 0.0071,
+    "sadness": 0.005,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“What do you think?” he demanded impetuously.",
+   "mood": "tense",
+   "intensity": 0.48,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6742,
+    "disgust": 0.1914,
+    "fear": 0.0637,
+    "neutral": 0.0376,
+    "sadness": 0.0165,
+    "surprise": 0.0141,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“About what?”",
+   "mood": "mysterious",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5299,
+    "neutral": 0.2876,
+    "anger": 0.1,
+    "disgust": 0.0526,
+    "fear": 0.0188,
+    "sadness": 0.0062,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "He waved his hand toward the bookshelves.",
+   "mood": "tense",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7726,
+    "anger": 0.0854,
+    "neutral": 0.0655,
+    "joy": 0.0486,
+    "fear": 0.0201,
+    "sadness": 0.0044,
+    "surprise": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“About that. As a matter of fact you needn’t bother to ascertain. I ascertained. They’re real.”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9527,
+    "surprise": 0.0177,
+    "anger": 0.0097,
+    "disgust": 0.0076,
+    "fear": 0.0046,
+    "joy": 0.0039,
+    "sadness": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“The books?”",
+   "mood": "mysterious",
+   "intensity": 0.61,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7744,
+    "neutral": 0.1626,
+    "disgust": 0.025,
+    "anger": 0.0207,
+    "fear": 0.0086,
+    "joy": 0.0046,
+    "sadness": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "He nodded.",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8243,
+    "disgust": 0.0805,
+    "joy": 0.057,
+    "anger": 0.0169,
+    "sadness": 0.0149,
+    "fear": 0.0036,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“Absolutely real—have pages and everything. I thought they’d be a nice durable cardboard. Matter of fact, they’re absolutely real.  Pages and—Here! Lemme show you.”",
+   "mood": "calm",
+   "intensity": 0.47,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6795,
+    "surprise": 0.2131,
+    "anger": 0.0407,
+    "joy": 0.0403,
+    "disgust": 0.0133,
+    "fear": 0.0084,
+    "sadness": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 4.8,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "Taking our scepticism for granted, he rushed to the bookcases and returned with Volume One of the Stoddard Lectures.",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4559,
+    "anger": 0.2152,
+    "fear": 0.1674,
+    "disgust": 0.1187,
+    "joy": 0.0247,
+    "surprise": 0.0149,
+    "sadness": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "“See!” he cried triumphantly. “It’s a bona-fide piece of printed matter. It fooled me. This fella’s a regular Belasco. It’s a triumph. What thoroughness! What realism! Knew when to stop, too—didn’t cut the pages. But what do you want? What do you expect?”",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.296,
+    "surprise": 0.2515,
+    "neutral": 0.1763,
+    "joy": 0.1596,
+    "disgust": 0.1011,
+    "fear": 0.0081,
+    "sadness": 0.0074
+   },
+   "stats": {
+    "avgSentenceLength": 4.3,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "He snatched the book from me and replaced it hastily on its shelf, muttering that if one brick was removed the whole library was liable to collapse.",
+   "mood": "tense",
+   "intensity": 0.48,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6388,
+    "fear": 0.1573,
+    "neutral": 0.0882,
+    "disgust": 0.0838,
+    "sadness": 0.0207,
+    "surprise": 0.0076,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“Who brought you?” he demanded. “Or did you just come? I was brought. Most people were brought.”",
+   "mood": "calm",
+   "intensity": 0.71,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7987,
+    "surprise": 0.0903,
+    "anger": 0.05,
+    "disgust": 0.0417,
+    "fear": 0.0126,
+    "sadness": 0.0041,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 4.2,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "Jordan looked at him alertly, cheerfully, without answering.",
+   "mood": "joyful",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9784,
+    "neutral": 0.0121,
+    "disgust": 0.0032,
+    "anger": 0.0024,
+    "sadness": 0.0019,
+    "surprise": 0.0014,
+    "fear": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "“I was brought by a woman named Roosevelt,” he continued. “Mrs. Claud Roosevelt. Do you know her? I met her somewhere last night. I’ve been drunk for about a week now, and I thought it might sober me up to sit in a library.”",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.3107,
+    "surprise": 0.2686,
+    "disgust": 0.1832,
+    "fear": 0.165,
+    "joy": 0.0444,
+    "anger": 0.014,
+    "sadness": 0.014
+   },
+   "stats": {
+    "avgSentenceLength": 7.3,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Has it?”",
+   "mood": "mysterious",
+   "intensity": 0.36,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6338,
+    "neutral": 0.2759,
+    "anger": 0.0414,
+    "disgust": 0.0168,
+    "fear": 0.0142,
+    "sadness": 0.0115,
+    "joy": 0.0064
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“A little bit, I think. I can’t tell yet. I’ve only been here an hour. Did I tell you about the books? They’re real. They’re—”",
+   "mood": "calm",
+   "intensity": 0.53,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7306,
+    "surprise": 0.2024,
+    "disgust": 0.0216,
+    "anger": 0.0167,
+    "fear": 0.0154,
+    "joy": 0.0077,
+    "sadness": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 4.2,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“You told us.”",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8577,
+    "anger": 0.0661,
+    "disgust": 0.032,
+    "surprise": 0.0133,
+    "fear": 0.0127,
+    "joy": 0.01,
+    "sadness": 0.0082
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "We shook hands with him gravely and went back outdoors.",
+   "mood": "melancholic",
+   "intensity": 0.33,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5429,
+    "fear": 0.2087,
+    "disgust": 0.1648,
+    "neutral": 0.0428,
+    "anger": 0.0329,
+    "joy": 0.0065,
+    "surprise": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 159,
+   "text": "There was dancing now on the canvas in the garden; old men pushing young girls backward in eternal graceless circles, superior couples holding each other tortuously, fashionably, and keeping in the corners—and a great number of single girls dancing individually or relieving the orchestra for a moment of the burden of the banjo or the traps. By midnight the hilarity had increased. A celebrated tenor had sung in Italian, and a notorious contralto had sung in jazz, and between the numbers people were doing “stunts” all over the garden, while happy, vacuous bursts of laughter rose toward the summer sky. A pair of stage twins, who turned out to be the girls in yellow, did a baby act in costume, and champagne was served in glasses bigger than finger-bowls. The moon had risen higher, and floating in the Sound was a triangle of silver scales, trembling a little to the stiff, tinny drip of the banjoes on the lawn.",
+   "mood": "joyful",
+   "intensity": 0.88,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "joy": 0.9245,
+    "neutral": 0.0426,
+    "disgust": 0.016,
+    "sadness": 0.0065,
+    "anger": 0.0052,
+    "surprise": 0.0037,
+    "fear": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 31.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 60,
+   "text": "I was still with Jordan Baker. We were sitting at a table with a man of about my age and a rowdy little girl, who gave way upon the slightest provocation to uncontrollable laughter. I was enjoying myself now. I had taken two finger-bowls of champagne, and the scene had changed before my eyes into something significant, elemental, and profound.",
+   "mood": "joyful",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9663,
+    "disgust": 0.0096,
+    "sadness": 0.0093,
+    "neutral": 0.0086,
+    "anger": 0.003,
+    "surprise": 0.0018,
+    "fear": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "At a lull in the entertainment the man looked at me and smiled.",
+   "mood": "joyful",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8883,
+    "disgust": 0.0493,
+    "neutral": 0.0396,
+    "sadness": 0.0155,
+    "anger": 0.0042,
+    "surprise": 0.0022,
+    "fear": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Your face is familiar,” he said politely. “Weren’t you in the First Division during the war?”",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8973,
+    "disgust": 0.0518,
+    "surprise": 0.0252,
+    "fear": 0.013,
+    "anger": 0.007,
+    "joy": 0.003,
+    "sadness": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Why yes. I was in the Twenty-eighth Infantry.”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.448,
+    "fear": 0.2656,
+    "anger": 0.1371,
+    "disgust": 0.0706,
+    "surprise": 0.0546,
+    "sadness": 0.014,
+    "joy": 0.0102
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“I was in the Sixteenth until June nineteen-eighteen. I knew I’d seen you somewhere before.”",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.884,
+    "surprise": 0.0438,
+    "fear": 0.0333,
+    "disgust": 0.0178,
+    "joy": 0.0083,
+    "anger": 0.0074,
+    "sadness": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "We talked for a moment about some wet, grey little villages in France. Evidently he lived in this vicinity, for he told me that he had just bought a hydroplane, and was going to try it out in the morning.",
+   "mood": "calm",
+   "intensity": 0.76,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8416,
+    "disgust": 0.0816,
+    "sadness": 0.0277,
+    "fear": 0.0149,
+    "joy": 0.0133,
+    "surprise": 0.0131,
+    "anger": 0.0079
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Want to go with me, old sport? Just near the shore along the Sound.”",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8834,
+    "disgust": 0.036,
+    "fear": 0.0249,
+    "anger": 0.0184,
+    "joy": 0.0139,
+    "sadness": 0.0131,
+    "surprise": 0.0103
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“What time?”",
+   "mood": "mysterious",
+   "intensity": 0.46,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6596,
+    "neutral": 0.2031,
+    "anger": 0.0583,
+    "fear": 0.0503,
+    "disgust": 0.0153,
+    "sadness": 0.0094,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Any time that suits you best.”",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.942,
+    "joy": 0.0253,
+    "anger": 0.0109,
+    "disgust": 0.0099,
+    "fear": 0.0046,
+    "surprise": 0.0039,
+    "sadness": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "It was on the tip of my tongue to ask his name when Jordan looked around and smiled.",
+   "mood": "joyful",
+   "intensity": 0.12,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4988,
+    "joy": 0.3811,
+    "disgust": 0.0905,
+    "anger": 0.0113,
+    "surprise": 0.0101,
+    "sadness": 0.0066,
+    "fear": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Having a gay time now?” she inquired.",
+   "mood": "mysterious",
+   "intensity": 0.28,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6038,
+    "neutral": 0.3288,
+    "disgust": 0.0196,
+    "fear": 0.018,
+    "anger": 0.0172,
+    "sadness": 0.0065,
+    "joy": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 48,
+   "text": "“Much better.” I turned again to my new acquaintance. “This is an unusual party for me. I haven’t even seen the host. I live over there—” I waved my hand at the invisible hedge in the distance, “and this man Gatsby sent over his chauffeur with an invitation.”",
+   "mood": "calm",
+   "intensity": 0.42,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5736,
+    "neutral": 0.151,
+    "surprise": 0.1483,
+    "anger": 0.0674,
+    "fear": 0.0416,
+    "sadness": 0.01,
+    "joy": 0.0081
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.5
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "For a moment he looked at me as if he failed to understand.",
+   "mood": "tense",
+   "intensity": 0.89,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9334,
+    "anger": 0.0456,
+    "fear": 0.0072,
+    "neutral": 0.0067,
+    "sadness": 0.0042,
+    "surprise": 0.0024,
+    "joy": 0.0005
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“I’m Gatsby,” he said suddenly.",
+   "mood": "mysterious",
+   "intensity": 0.9,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9285,
+    "neutral": 0.0257,
+    "fear": 0.0237,
+    "anger": 0.0117,
+    "disgust": 0.0047,
+    "joy": 0.0042,
+    "sadness": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“What!” I exclaimed. “Oh, I beg your pardon.”",
+   "mood": "tense",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4783,
+    "anger": 0.3974,
+    "sadness": 0.0364,
+    "disgust": 0.0362,
+    "surprise": 0.0277,
+    "neutral": 0.0178,
+    "joy": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“I thought you knew, old sport. I’m afraid I’m not a very good host.”",
+   "mood": "eerie",
+   "intensity": 0.89,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9295,
+    "neutral": 0.0386,
+    "sadness": 0.0112,
+    "surprise": 0.0078,
+    "disgust": 0.0065,
+    "anger": 0.0039,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 145,
+   "text": "He smiled understandingly—much more than understandingly. It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life. It faced—or seemed to face—the whole eternal world for an instant, and then concentrated on you with an irresistible prejudice in your favour. It understood you just so far as you wanted to be understood, believed in you as you would like to believe in yourself, and assured you that it had precisely the impression of you that, at your best, you hoped to convey. Precisely at that point it vanished—and I was looking at an elegant young roughneck, a year or two over thirty, whose elaborate formality of speech just missed being absurd. Some time before he introduced himself I’d got a strong impression that he was picking his words with care.",
+   "mood": "calm",
+   "intensity": 0.77,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8579,
+    "joy": 0.0842,
+    "disgust": 0.0232,
+    "surprise": 0.0149,
+    "anger": 0.0122,
+    "sadness": 0.0059,
+    "fear": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 24.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "Almost at the moment when Mr. Gatsby identified himself a butler hurried toward him with the information that Chicago was calling him on the wire. He excused himself with a small bow that included each of us in turn.",
+   "mood": "tense",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.98,
+    "anger": 0.0083,
+    "neutral": 0.0048,
+    "sadness": 0.0028,
+    "fear": 0.0015,
+    "joy": 0.0014,
+    "surprise": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“If you want anything just ask for it, old sport,” he urged me. “Excuse me. I will rejoin you later.”",
+   "mood": "calm",
+   "intensity": 0.64,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7499,
+    "anger": 0.1149,
+    "disgust": 0.0501,
+    "fear": 0.0459,
+    "sadness": 0.029,
+    "joy": 0.0071,
+    "surprise": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 6.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s79",
+   "index": 78,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "When he was gone I turned immediately to Jordan—constrained to assure her of my surprise. I had expected that Mr. Gatsby would be a florid and corpulent person in his middle years.",
+   "mood": "mysterious",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9737,
+    "joy": 0.008,
+    "neutral": 0.0057,
+    "fear": 0.0055,
+    "anger": 0.0036,
+    "sadness": 0.0022,
+    "disgust": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 10.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s80",
+   "index": 79,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Who is he?” I demanded. “Do you know?”",
+   "mood": "mysterious",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4504,
+    "anger": 0.2038,
+    "neutral": 0.1647,
+    "fear": 0.1094,
+    "disgust": 0.0544,
+    "sadness": 0.0105,
+    "joy": 0.0067
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s81",
+   "index": 80,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“He’s just a man named Gatsby.”",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8921,
+    "disgust": 0.0525,
+    "surprise": 0.033,
+    "anger": 0.0127,
+    "sadness": 0.0046,
+    "fear": 0.0028,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s82",
+   "index": 81,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Where is he from, I mean? And what does he do?”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3719,
+    "anger": 0.1906,
+    "neutral": 0.19,
+    "disgust": 0.1653,
+    "fear": 0.0694,
+    "sadness": 0.0103,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s83",
+   "index": 82,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Now you’re started on the subject,” she answered with a wan smile. “Well, he told me once he was an Oxford man.”",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8961,
+    "disgust": 0.0674,
+    "joy": 0.0155,
+    "anger": 0.0096,
+    "surprise": 0.006,
+    "sadness": 0.0027,
+    "fear": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s84",
+   "index": 83,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "A dim background started to take shape behind him, but at her next remark it faded away.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4443,
+    "neutral": 0.3376,
+    "surprise": 0.0714,
+    "fear": 0.0693,
+    "sadness": 0.0478,
+    "anger": 0.0232,
+    "joy": 0.0063
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s85",
+   "index": 84,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“However, I don’t believe it.”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4463,
+    "disgust": 0.2852,
+    "neutral": 0.0786,
+    "surprise": 0.0784,
+    "fear": 0.0755,
+    "sadness": 0.0307,
+    "joy": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s86",
+   "index": 85,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Why not?”",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3607,
+    "neutral": 0.2489,
+    "anger": 0.2481,
+    "fear": 0.0883,
+    "disgust": 0.0413,
+    "sadness": 0.0086,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s87",
+   "index": 86,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“I don’t know,” she insisted, “I just don’t think he went there.”",
+   "mood": "mysterious",
+   "intensity": 0.65,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7592,
+    "neutral": 0.1135,
+    "disgust": 0.0605,
+    "anger": 0.0316,
+    "fear": 0.0248,
+    "sadness": 0.0062,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s88",
+   "index": 87,
+   "kind": "text",
+   "wordCount": 77,
+   "text": "Something in her tone reminded me of the other girl’s “I think he killed a man,” and had the effect of stimulating my curiosity. I would have accepted without question the information that Gatsby sprang from the swamps of Louisiana or from the lower East Side of New York. That was comprehensible. But young men didn’t—at least in my provincial inexperience I believed they didn’t—drift coolly out of nowhere and buy a palace on Long Island Sound.",
+   "mood": "calm",
+   "intensity": 0.37,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.596,
+    "disgust": 0.2282,
+    "surprise": 0.1162,
+    "anger": 0.0361,
+    "fear": 0.009,
+    "sadness": 0.0074,
+    "joy": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 19.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s89",
+   "index": 88,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“Anyhow, he gives large parties,” said Jordan, changing the subject with an urban distaste for the concrete. “And I like large parties. They’re so intimate. At small parties there isn’t any privacy.”",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5444,
+    "neutral": 0.4148,
+    "anger": 0.0159,
+    "sadness": 0.0092,
+    "joy": 0.0077,
+    "surprise": 0.0048,
+    "fear": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s90",
+   "index": 89,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "There was the boom of a bass drum, and the voice of the orchestra leader rang out suddenly above the echolalia of the garden.",
+   "mood": "mysterious",
+   "intensity": 0.63,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "surprise": 0.7716,
+    "fear": 0.1402,
+    "neutral": 0.0414,
+    "disgust": 0.0171,
+    "anger": 0.0145,
+    "joy": 0.0097,
+    "sadness": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s91",
+   "index": 90,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "“Ladies and gentlemen,” he cried. “At the request of Mr. Gatsby we are going to play for you Mr. Vladmir Tostoff’s latest work, which attracted so much attention at Carnegie Hall last May. If you read the papers you know there was a big sensation.” He smiled with jovial condescension, and added: “Some sensation!” Whereupon everybody laughed.",
+   "mood": "joyful",
+   "intensity": 0.61,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.7611,
+    "neutral": 0.1463,
+    "disgust": 0.0616,
+    "anger": 0.0163,
+    "sadness": 0.0074,
+    "surprise": 0.0061,
+    "fear": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 11.4,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 1.2
+   }
+  },
+  {
+   "segmentId": "s92",
+   "index": 91,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“The piece is known,” he concluded lustily, “as ‘Vladmir Tostoff’s Jazz History of the World!’ ”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5085,
+    "neutral": 0.3316,
+    "anger": 0.0561,
+    "joy": 0.047,
+    "fear": 0.0327,
+    "surprise": 0.0131,
+    "sadness": 0.011
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s93",
+   "index": 92,
+   "kind": "text",
+   "wordCount": 161,
+   "text": "The nature of Mr. Tostoff’s composition eluded me, because just as it began my eyes fell on Gatsby, standing alone on the marble steps and looking from one group to another with approving eyes. His tanned skin was drawn attractively tight on his face and his short hair looked as though it were trimmed every day. I could see nothing sinister about him. I wondered if the fact that he was not drinking helped to set him off from his guests, for it seemed to me that he grew more correct as the fraternal hilarity increased. When the “Jazz History of the World” was over, girls were putting their heads on men’s shoulders in a puppyish, convivial way, girls were swooning backward playfully into men’s arms, even into groups, knowing that someone would arrest their falls—but no one swooned backward on Gatsby, and no French bob touched Gatsby’s shoulder, and no singing quartets were formed with Gatsby’s head for one link.",
+   "mood": "calm",
+   "intensity": 0.2,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4121,
+    "surprise": 0.2136,
+    "neutral": 0.1825,
+    "fear": 0.1217,
+    "anger": 0.0308,
+    "joy": 0.0227,
+    "sadness": 0.0167
+   },
+   "stats": {
+    "avgSentenceLength": 26.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s94",
+   "index": 93,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“I beg your pardon.”",
+   "mood": "calm",
+   "intensity": 0.27,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4665,
+    "sadness": 0.1956,
+    "anger": 0.1423,
+    "fear": 0.1029,
+    "disgust": 0.0769,
+    "joy": 0.0112,
+    "surprise": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s95",
+   "index": 94,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Gatsby’s butler was suddenly standing beside us.",
+   "mood": "mysterious",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8317,
+    "fear": 0.09,
+    "neutral": 0.0374,
+    "anger": 0.019,
+    "disgust": 0.015,
+    "joy": 0.0036,
+    "sadness": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s96",
+   "index": 95,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“Miss Baker?” he inquired. “I beg your pardon, but Mr. Gatsby would like to speak to you alone.”",
+   "mood": "melancholic",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4604,
+    "neutral": 0.3274,
+    "disgust": 0.0757,
+    "fear": 0.0706,
+    "anger": 0.0505,
+    "surprise": 0.0094,
+    "joy": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s97",
+   "index": 96,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“With me?” she exclaimed in surprise.",
+   "mood": "mysterious",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9645,
+    "joy": 0.0132,
+    "anger": 0.008,
+    "neutral": 0.0063,
+    "fear": 0.0051,
+    "disgust": 0.0017,
+    "sadness": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s98",
+   "index": 97,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Yes, madame.”",
+   "mood": "tense",
+   "intensity": 0.34,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5609,
+    "disgust": 0.2258,
+    "neutral": 0.1532,
+    "sadness": 0.0288,
+    "fear": 0.0231,
+    "surprise": 0.0048,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s99",
+   "index": 98,
+   "kind": "text",
+   "wordCount": 52,
+   "text": "She got up slowly, raising her eyebrows at me in astonishment, and followed the butler toward the house. I noticed that she wore her evening-dress, all her dresses, like sports clothes—there was a jauntiness about her movements as if she had first learned to walk upon golf courses on clean, crisp mornings.",
+   "mood": "mysterious",
+   "intensity": 0.8,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "surprise": 0.85,
+    "disgust": 0.0496,
+    "fear": 0.045,
+    "neutral": 0.04,
+    "anger": 0.0074,
+    "joy": 0.0056,
+    "sadness": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s100",
+   "index": 99,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "I was alone and it was almost two. For some time confused and intriguing sounds had issued from a long, many-windowed room which overhung the terrace. Eluding Jordan’s undergraduate, who was now engaged in an obstetrical conversation with two chorus girls, and who implored me to join him, I went inside.",
+   "mood": "eerie",
+   "intensity": 0.76,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.8305,
+    "neutral": 0.0695,
+    "surprise": 0.0464,
+    "disgust": 0.0207,
+    "sadness": 0.0192,
+    "anger": 0.0102,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s101",
+   "index": 100,
+   "kind": "text",
+   "wordCount": 157,
+   "text": "The large room was full of people. One of the girls in yellow was playing the piano, and beside her stood a tall, red-haired young lady from a famous chorus, engaged in song. She had drunk a quantity of champagne, and during the course of her song she had decided, ineptly, that everything was very, very sad—she was not only singing, she was weeping too. Whenever there was a pause in the song she filled it with gasping, broken sobs, and then took up the lyric again in a quavering soprano. The tears coursed down her cheeks—not freely, however, for when they came into contact with her heavily beaded eyelashes they assumed an inky colour, and pursued the rest of their way in slow black rivulets. A humorous suggestion was made that she sing the notes on her face, whereupon she threw up her hands, sank into a chair, and went off into a deep vinous sleep.",
+   "mood": "melancholic",
+   "intensity": 0.73,
+   "pacing": "slow",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "sadness": 0.8119,
+    "disgust": 0.081,
+    "neutral": 0.0784,
+    "surprise": 0.0108,
+    "fear": 0.0073,
+    "joy": 0.006,
+    "anger": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 26.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s102",
+   "index": 101,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“She had a fight with a man who says he’s her husband,” explained a girl at my elbow.",
+   "mood": "tense",
+   "intensity": 0.88,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9186,
+    "anger": 0.0415,
+    "neutral": 0.0157,
+    "fear": 0.0101,
+    "surprise": 0.0078,
+    "sadness": 0.0058,
+    "joy": 0.0005
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s103",
+   "index": 102,
+   "kind": "text",
+   "wordCount": 87,
+   "text": "I looked around. Most of the remaining women were now having fights with men said to be their husbands. Even Jordan’s party, the quartet from East Egg, were rent asunder by dissension. One of the men was talking with curious intensity to a young actress, and his wife, after attempting to laugh at the situation in a dignified and indifferent way, broke down entirely and resorted to flank attacks—at intervals she appeared suddenly at his side like an angry diamond, and hissed: “You promised!” into his ear.",
+   "mood": "tense",
+   "intensity": 0.55,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7248,
+    "disgust": 0.1791,
+    "surprise": 0.0422,
+    "neutral": 0.0329,
+    "fear": 0.0138,
+    "sadness": 0.0054,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 21.8,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s104",
+   "index": 103,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "The reluctance to go home was not confined to wayward men. The hall was at present occupied by two deplorably sober men and their highly indignant wives. The wives were sympathizing with each other in slightly raised voices.",
+   "mood": "calm",
+   "intensity": 0.27,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5233,
+    "anger": 0.257,
+    "sadness": 0.1178,
+    "neutral": 0.0776,
+    "fear": 0.0183,
+    "joy": 0.0039,
+    "surprise": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 12.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s105",
+   "index": 104,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Whenever he sees I’m having a good time he wants to go home.”",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6189,
+    "joy": 0.1906,
+    "disgust": 0.1144,
+    "anger": 0.0577,
+    "sadness": 0.009,
+    "fear": 0.0051,
+    "surprise": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s106",
+   "index": 105,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Never heard anything so selfish in my life.”",
+   "mood": "tense",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6,
+    "disgust": 0.3572,
+    "neutral": 0.0295,
+    "sadness": 0.0057,
+    "fear": 0.0047,
+    "joy": 0.0016,
+    "surprise": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s107",
+   "index": 106,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“We’re always the first ones to leave.”",
+   "mood": "calm",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9581,
+    "surprise": 0.0103,
+    "anger": 0.0085,
+    "disgust": 0.0075,
+    "joy": 0.0073,
+    "fear": 0.0054,
+    "sadness": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s108",
+   "index": 107,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“So are we.”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9482,
+    "disgust": 0.0166,
+    "anger": 0.0165,
+    "fear": 0.0069,
+    "surprise": 0.0052,
+    "sadness": 0.0043,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s109",
+   "index": 108,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Well, we’re almost the last tonight,” said one of the men sheepishly. “The orchestra left half an hour ago.”",
+   "mood": "calm",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7518,
+    "disgust": 0.13,
+    "fear": 0.0467,
+    "sadness": 0.0436,
+    "anger": 0.0104,
+    "joy": 0.009,
+    "surprise": 0.0085
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s110",
+   "index": 109,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "In spite of the wives’ agreement that such malevolence was beyond credibility, the dispute ended in a short struggle, and both wives were lifted, kicking, into the night.",
+   "mood": "tense",
+   "intensity": 0.85,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "anger": 0.892,
+    "disgust": 0.0404,
+    "neutral": 0.0404,
+    "sadness": 0.0197,
+    "joy": 0.0032,
+    "fear": 0.0024,
+    "surprise": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 28.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s111",
+   "index": 110,
+   "kind": "text",
+   "wordCount": 49,
+   "text": "As I waited for my hat in the hall the door of the library opened and Jordan Baker and Gatsby came out together. He was saying some last word to her, but the eagerness in his manner tightened abruptly into formality as several people approached him to say goodbye.",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5424,
+    "fear": 0.1413,
+    "disgust": 0.1408,
+    "joy": 0.089,
+    "surprise": 0.0471,
+    "anger": 0.0284,
+    "sadness": 0.0109
+   },
+   "stats": {
+    "avgSentenceLength": 24.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s112",
+   "index": 111,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "Jordan’s party were calling impatiently to her from the porch, but she lingered for a moment to shake hands.",
+   "mood": "eerie",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4595,
+    "anger": 0.4377,
+    "neutral": 0.0532,
+    "disgust": 0.032,
+    "sadness": 0.0071,
+    "surprise": 0.0069,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s113",
+   "index": 112,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“I’ve just heard the most amazing thing,” she whispered. “How long were we in there?”",
+   "mood": "mysterious",
+   "intensity": 0.77,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8604,
+    "neutral": 0.0862,
+    "joy": 0.0142,
+    "anger": 0.0135,
+    "fear": 0.0134,
+    "disgust": 0.0096,
+    "sadness": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s114",
+   "index": 113,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Why, about an hour.”",
+   "mood": "mysterious",
+   "intensity": 0.71,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8223,
+    "neutral": 0.1165,
+    "anger": 0.0284,
+    "disgust": 0.0193,
+    "fear": 0.0067,
+    "sadness": 0.0048,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s115",
+   "index": 114,
+   "kind": "text",
+   "wordCount": 69,
+   "text": "“It was … simply amazing,” she repeated abstractedly. “But I swore I wouldn’t tell it and here I am tantalizing you.” She yawned gracefully in my face. “Please come and see me … Phone book … Under the name of Mrs. Sigourney Howard … My aunt …” She was hurrying off as she talked—her brown hand waved a jaunty salute as she melted into her party at the door.",
+   "mood": "joyful",
+   "intensity": 0.83,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8945,
+    "neutral": 0.0657,
+    "disgust": 0.0111,
+    "surprise": 0.0109,
+    "anger": 0.0073,
+    "fear": 0.0072,
+    "sadness": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 17.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.5
+   }
+  },
+  {
+   "segmentId": "s116",
+   "index": 115,
+   "kind": "text",
+   "wordCount": 48,
+   "text": "Rather ashamed that on my first appearance I had stayed so late, I joined the last of Gatsby’s guests, who were clustered around him. I wanted to explain that I’d hunted for him early in the evening and to apologize for not having known him in the garden.",
+   "mood": "melancholic",
+   "intensity": 0.57,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "sadness": 0.7177,
+    "disgust": 0.151,
+    "neutral": 0.0895,
+    "fear": 0.0186,
+    "surprise": 0.0128,
+    "joy": 0.0057,
+    "anger": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s117",
+   "index": 116,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "“Don’t mention it,” he enjoined me eagerly. “Don’t give it another thought, old sport.” The familiar expression held no more familiarity than the hand which reassuringly brushed my shoulder. “And don’t forget we’re going up in the hydroplane tomorrow morning, at nine o’clock.”",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8915,
+    "fear": 0.0295,
+    "disgust": 0.0292,
+    "joy": 0.0211,
+    "anger": 0.0178,
+    "sadness": 0.009,
+    "surprise": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 14.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s118",
+   "index": 117,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "Then the butler, behind his shoulder:",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6133,
+    "neutral": 0.214,
+    "surprise": 0.0946,
+    "anger": 0.0403,
+    "fear": 0.0179,
+    "joy": 0.0115,
+    "sadness": 0.0083
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s119",
+   "index": 118,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Philadelphia wants you on the phone, sir.”",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8238,
+    "fear": 0.0798,
+    "anger": 0.0328,
+    "sadness": 0.0256,
+    "surprise": 0.0175,
+    "disgust": 0.013,
+    "joy": 0.0075
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s120",
+   "index": 119,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“All right, in a minute. Tell them I’ll be right there … Good night.”",
+   "mood": "calm",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.9254,
+    "anger": 0.0248,
+    "joy": 0.0196,
+    "disgust": 0.0147,
+    "fear": 0.006,
+    "sadness": 0.0055,
+    "surprise": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s121",
+   "index": 120,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Good night.”",
+   "mood": "joyful",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.5996,
+    "joy": 0.3612,
+    "disgust": 0.0185,
+    "sadness": 0.0099,
+    "anger": 0.0047,
+    "fear": 0.0033,
+    "surprise": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s122",
+   "index": 121,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“Good night.” He smiled—and suddenly there seemed to be a pleasant significance in having been among the last to go, as if he had desired it all the time. “Good night, old sport … Good night.”",
+   "mood": "joyful",
+   "intensity": 0.8,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "joy": 0.8864,
+    "neutral": 0.085,
+    "disgust": 0.0142,
+    "sadness": 0.0049,
+    "surprise": 0.0048,
+    "anger": 0.0039,
+    "fear": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s123",
+   "index": 122,
+   "kind": "text",
+   "wordCount": 118,
+   "text": "But as I walked down the steps I saw that the evening was not quite over. Fifty feet from the door a dozen headlights illuminated a bizarre and tumultuous scene. In the ditch beside the road, right side up, but violently shorn of one wheel, rested a new coupé which had left Gatsby’s drive not two minutes before. The sharp jut of a wall accounted for the detachment of the wheel, which was now getting considerable attention from half a dozen curious chauffeurs. However, as they had left their cars blocking the road, a harsh, discordant din from those in the rear had been audible for some time, and added to the already violent confusion of the scene.",
+   "mood": "tense",
+   "intensity": 0.64,
+   "pacing": "medium",
+   "setting": [
+    "road"
+   ],
+   "emotions": {
+    "disgust": 0.7494,
+    "fear": 0.1048,
+    "anger": 0.0858,
+    "neutral": 0.0304,
+    "surprise": 0.0228,
+    "sadness": 0.0046,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 23.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s124",
+   "index": 123,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "A man in a long duster had dismounted from the wreck and now stood in the middle of the road, looking from the car to the tyre and from the tyre to the observers in a pleasant, puzzled way.",
+   "mood": "calm",
+   "intensity": 0.36,
+   "pacing": "slow",
+   "setting": [
+    "road"
+   ],
+   "emotions": {
+    "neutral": 0.5539,
+    "joy": 0.1972,
+    "surprise": 0.1605,
+    "disgust": 0.0412,
+    "fear": 0.0173,
+    "anger": 0.0172,
+    "sadness": 0.0127
+   },
+   "stats": {
+    "avgSentenceLength": 39.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s125",
+   "index": 124,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“See!” he explained. “It went in the ditch.”",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3414,
+    "disgust": 0.3177,
+    "surprise": 0.187,
+    "fear": 0.0763,
+    "neutral": 0.0561,
+    "sadness": 0.0135,
+    "joy": 0.008
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s126",
+   "index": 125,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "The fact was infinitely astonishing to him, and I recognized first the unusual quality of wonder, and then the man—it was the late patron of Gatsby’s library.",
+   "mood": "mysterious",
+   "intensity": 0.97,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9787,
+    "fear": 0.0064,
+    "neutral": 0.0058,
+    "joy": 0.003,
+    "anger": 0.003,
+    "disgust": 0.0022,
+    "sadness": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s127",
+   "index": 126,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“How’d it happen?”",
+   "mood": "mysterious",
+   "intensity": 0.68,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7617,
+    "anger": 0.0865,
+    "neutral": 0.0768,
+    "fear": 0.0387,
+    "disgust": 0.0183,
+    "sadness": 0.0128,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s128",
+   "index": 127,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "He shrugged his shoulders.",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5189,
+    "neutral": 0.3295,
+    "joy": 0.0691,
+    "anger": 0.048,
+    "sadness": 0.026,
+    "fear": 0.0057,
+    "surprise": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s129",
+   "index": 128,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“I know nothing whatever about mechanics,” he said decisively.",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5817,
+    "disgust": 0.1486,
+    "fear": 0.1054,
+    "anger": 0.1004,
+    "surprise": 0.03,
+    "joy": 0.0222,
+    "sadness": 0.0118
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s130",
+   "index": 129,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“But how did it happen? Did you run into the wall?”",
+   "mood": "mysterious",
+   "intensity": 0.8,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8567,
+    "anger": 0.0568,
+    "neutral": 0.0305,
+    "fear": 0.0288,
+    "disgust": 0.0169,
+    "sadness": 0.0078,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s131",
+   "index": 130,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“Don’t ask me,” said Owl Eyes, washing his hands of the whole matter. “I know very little about driving—next to nothing. It happened, and that’s all I know.”",
+   "mood": "calm",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.661,
+    "disgust": 0.1348,
+    "anger": 0.0911,
+    "fear": 0.0798,
+    "sadness": 0.0208,
+    "surprise": 0.0091,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 9.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s132",
+   "index": 131,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Well, if you’re a poor driver you oughtn’t to try driving at night.”",
+   "mood": "calm",
+   "intensity": 0.3,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.4859,
+    "fear": 0.1886,
+    "disgust": 0.1796,
+    "anger": 0.0835,
+    "sadness": 0.0554,
+    "joy": 0.0036,
+    "surprise": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s133",
+   "index": 132,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“But I wasn’t even trying,” he explained indignantly, “I wasn’t even trying.”",
+   "mood": "tense",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5674,
+    "disgust": 0.3775,
+    "neutral": 0.0275,
+    "surprise": 0.0124,
+    "sadness": 0.0098,
+    "fear": 0.0042,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s134",
+   "index": 133,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "An awed hush fell upon the bystanders.",
+   "mood": "eerie",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6547,
+    "neutral": 0.1165,
+    "sadness": 0.106,
+    "disgust": 0.0874,
+    "surprise": 0.0234,
+    "anger": 0.0071,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s135",
+   "index": 134,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Do you want to commit suicide?”",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.3021,
+    "anger": 0.2155,
+    "neutral": 0.1903,
+    "disgust": 0.1337,
+    "surprise": 0.0766,
+    "sadness": 0.0762,
+    "joy": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s136",
+   "index": 135,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“You’re lucky it was just a wheel! A bad driver and not even trying!”",
+   "mood": "calm",
+   "intensity": 0.2,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5673,
+    "anger": 0.3723,
+    "surprise": 0.0244,
+    "neutral": 0.0227,
+    "sadness": 0.0061,
+    "fear": 0.005,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s137",
+   "index": 136,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“You don’t understand,” explained the criminal. “I wasn’t driving. There’s another man in the car.”",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4401,
+    "anger": 0.2224,
+    "surprise": 0.1878,
+    "neutral": 0.0887,
+    "fear": 0.0364,
+    "sadness": 0.0204,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s138",
+   "index": 137,
+   "kind": "text",
+   "wordCount": 67,
+   "text": "The shock that followed this declaration found voice in a sustained “Ah-h-h!” as the door of the coupé swung slowly open. The crowd—it was now a crowd—stepped back involuntarily, and when the door had opened wide there was a ghostly pause. Then, very gradually, part by part, a pale, dangling individual stepped out of the wreck, pawing tentatively at the ground with a large uncertain dancing shoe.",
+   "mood": "mysterious",
+   "intensity": 0.15,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5505,
+    "fear": 0.4041,
+    "disgust": 0.0195,
+    "neutral": 0.0136,
+    "anger": 0.0065,
+    "joy": 0.0033,
+    "sadness": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 22.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s139",
+   "index": 138,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "Blinded by the glare of the headlights and confused by the incessant groaning of the horns, the apparition stood swaying for a moment before he perceived the man in the duster.",
+   "mood": "eerie",
+   "intensity": 0.59,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7108,
+    "neutral": 0.1222,
+    "disgust": 0.1108,
+    "surprise": 0.0272,
+    "anger": 0.0165,
+    "sadness": 0.011,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s140",
+   "index": 139,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Wha’s matter?” he inquired calmly. “Did we run outa gas?”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4003,
+    "surprise": 0.2372,
+    "anger": 0.2291,
+    "fear": 0.0632,
+    "disgust": 0.05,
+    "joy": 0.0111,
+    "sadness": 0.0091
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s141",
+   "index": 140,
+   "kind": "text",
+   "wordCount": 1,
+   "text": "“Look!”",
+   "mood": "tense",
+   "intensity": 0.4,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6334,
+    "fear": 0.231,
+    "disgust": 0.0569,
+    "neutral": 0.0429,
+    "surprise": 0.0155,
+    "sadness": 0.0107,
+    "joy": 0.0095
+   },
+   "stats": {
+    "avgSentenceLength": 1.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s142",
+   "index": 141,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "Half a dozen fingers pointed at the amputated wheel—he stared at it for a moment, and then looked upward as though he suspected that it had dropped from the sky.",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.399,
+    "surprise": 0.3134,
+    "anger": 0.1361,
+    "neutral": 0.0766,
+    "disgust": 0.0511,
+    "sadness": 0.0187,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s143",
+   "index": 142,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“It came off,” someone explained.",
+   "mood": "calm",
+   "intensity": 0.66,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7839,
+    "surprise": 0.1277,
+    "anger": 0.0404,
+    "disgust": 0.0299,
+    "joy": 0.0068,
+    "fear": 0.0062,
+    "sadness": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s144",
+   "index": 143,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "He nodded.",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8243,
+    "disgust": 0.0805,
+    "joy": 0.057,
+    "anger": 0.0169,
+    "sadness": 0.0149,
+    "fear": 0.0036,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s145",
+   "index": 144,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“At first I din’ notice we’d stopped.”",
+   "mood": "mysterious",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4424,
+    "neutral": 0.1983,
+    "fear": 0.1764,
+    "anger": 0.0918,
+    "disgust": 0.0729,
+    "sadness": 0.0152,
+    "joy": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s146",
+   "index": 145,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "A pause. Then, taking a long breath and straightening his shoulders, he remarked in a determined voice:",
+   "mood": "calm",
+   "intensity": 0.68,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7912,
+    "disgust": 0.1064,
+    "joy": 0.0382,
+    "anger": 0.0281,
+    "sadness": 0.0128,
+    "fear": 0.0122,
+    "surprise": 0.0109
+   },
+   "stats": {
+    "avgSentenceLength": 8.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s147",
+   "index": 146,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Wonder’ff tell me where there’s a gas’line station?”",
+   "mood": "mysterious",
+   "intensity": 0.65,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8066,
+    "neutral": 0.1518,
+    "anger": 0.0146,
+    "fear": 0.0092,
+    "sadness": 0.0064,
+    "joy": 0.0059,
+    "disgust": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s148",
+   "index": 147,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "At least a dozen men, some of them a little better off than he was, explained to him that wheel and car were no longer joined by any physical bond.",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9407,
+    "surprise": 0.0206,
+    "sadness": 0.0167,
+    "disgust": 0.0091,
+    "joy": 0.0058,
+    "anger": 0.0052,
+    "fear": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s149",
+   "index": 148,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Back out,” he suggested after a moment. “Put her in reverse.”",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7322,
+    "disgust": 0.1557,
+    "fear": 0.0444,
+    "anger": 0.0422,
+    "surprise": 0.0121,
+    "sadness": 0.0105,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s150",
+   "index": 149,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“But the wheel’s off!”",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4522,
+    "surprise": 0.1999,
+    "disgust": 0.1126,
+    "fear": 0.077,
+    "neutral": 0.0693,
+    "sadness": 0.0689,
+    "joy": 0.02
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s151",
+   "index": 150,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "He hesitated.",
+   "mood": "eerie",
+   "intensity": 0.91,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9401,
+    "neutral": 0.0343,
+    "disgust": 0.0114,
+    "surprise": 0.0052,
+    "sadness": 0.0041,
+    "anger": 0.0035,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s152",
+   "index": 151,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“No harm in trying,” he said.",
+   "mood": "calm",
+   "intensity": 0.21,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.442,
+    "neutral": 0.2339,
+    "disgust": 0.1551,
+    "sadness": 0.0882,
+    "fear": 0.0703,
+    "joy": 0.0092,
+    "surprise": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s153",
+   "index": 152,
+   "kind": "text",
+   "wordCount": 87,
+   "text": "The caterwauling horns had reached a crescendo and I turned away and cut across the lawn toward home. I glanced back once. A wafer of a moon was shining over Gatsby’s house, making the night fine as before, and surviving the laughter and the sound of his still glowing garden. A sudden emptiness seemed to flow now from the windows and the great doors, endowing with complete isolation the figure of the host, who stood on the porch, his hand up in a formal gesture of farewell.",
+   "mood": "melancholic",
+   "intensity": 0.14,
+   "pacing": "medium",
+   "setting": [
+    "garden",
+    "house",
+    "night"
+   ],
+   "emotions": {
+    "sadness": 0.418,
+    "neutral": 0.2756,
+    "disgust": 0.1677,
+    "fear": 0.0624,
+    "surprise": 0.0444,
+    "anger": 0.0197,
+    "joy": 0.0121
+   },
+   "stats": {
+    "avgSentenceLength": 21.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s154",
+   "index": 153,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s155",
+   "index": 154,
+   "kind": "text",
+   "wordCount": 54,
+   "text": "Reading over what I have written so far, I see I have given the impression that the events of three nights several weeks apart were all that absorbed me. On the contrary, they were merely casual events in a crowded summer, and, until much later, they absorbed me infinitely less than my personal affairs.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.8819,
+    "disgust": 0.0437,
+    "joy": 0.0338,
+    "surprise": 0.0246,
+    "anger": 0.0085,
+    "sadness": 0.0047,
+    "fear": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s156",
+   "index": 155,
+   "kind": "text",
+   "wordCount": 105,
+   "text": "Most of the time I worked. In the early morning the sun threw my shadow westward as I hurried down the white chasms of lower New York to the Probity Trust. I knew the other clerks and young bond-salesmen by their first names, and lunched with them in dark, crowded restaurants on little pig sausages and mashed potatoes and coffee. I even had a short affair with a girl who lived in Jersey City and worked in the accounting department, but her brother began throwing mean looks in my direction, so when she went on her vacation in July I let it blow quietly away.",
+   "mood": "tense",
+   "intensity": 0.72,
+   "pacing": "slow",
+   "setting": [
+    "city"
+   ],
+   "emotions": {
+    "disgust": 0.8174,
+    "fear": 0.0931,
+    "anger": 0.039,
+    "neutral": 0.0318,
+    "sadness": 0.0133,
+    "joy": 0.0039,
+    "surprise": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 26.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s157",
+   "index": 156,
+   "kind": "text",
+   "wordCount": 82,
+   "text": "I took dinner usually at the Yale Club—for some reason it was the gloomiest event of my day—and then I went upstairs to the library and studied investments and securities for a conscientious hour. There were generally a few rioters around, but they never came into the library, so it was a good place to work. After that, if the night was mellow, I strolled down Madison Avenue past the old Murray Hill Hotel, and over 33rd Street to the Pennsylvania Station.",
+   "mood": "melancholic",
+   "intensity": 0.89,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "sadness": 0.9217,
+    "neutral": 0.03,
+    "joy": 0.0245,
+    "fear": 0.0108,
+    "disgust": 0.0091,
+    "surprise": 0.0024,
+    "anger": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 27.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s158",
+   "index": 157,
+   "kind": "text",
+   "wordCount": 150,
+   "text": "I began to like New York, the racy, adventurous feel of it at night, and the satisfaction that the constant flicker of men and women and machines gives to the restless eye. I liked to walk up Fifth Avenue and pick out romantic women from the crowd and imagine that in a few minutes I was going to enter into their lives, and no one would ever know or disapprove. Sometimes, in my mind, I followed them to their apartments on the corners of hidden streets, and they turned and smiled back at me before they faded through a door into warm darkness. At the enchanted metropolitan twilight I felt a haunting loneliness sometimes, and felt it in others—poor young clerks who loitered in front of windows waiting until it was time for a solitary restaurant dinner—young clerks in the dusk, wasting the most poignant moments of night and life.",
+   "mood": "eerie",
+   "intensity": 0.79,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.8674,
+    "sadness": 0.0773,
+    "neutral": 0.0241,
+    "disgust": 0.0196,
+    "surprise": 0.0048,
+    "joy": 0.0048,
+    "anger": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 37.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s159",
+   "index": 158,
+   "kind": "text",
+   "wordCount": 73,
+   "text": "Again at eight o’clock, when the dark lanes of the Forties were lined five deep with throbbing taxicabs, bound for the theatre district, I felt a sinking in my heart. Forms leaned together in the taxis as they waited, and voices sang, and there was laughter from unheard jokes, and lighted cigarettes made unintelligible circles inside. Imagining that I, too, was hurrying towards gaiety and sharing their intimate excitement, I wished them well.",
+   "mood": "melancholic",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9637,
+    "fear": 0.0113,
+    "neutral": 0.0088,
+    "surprise": 0.0061,
+    "joy": 0.006,
+    "disgust": 0.0034,
+    "anger": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 24.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s160",
+   "index": 159,
+   "kind": "text",
+   "wordCount": 197,
+   "text": "For a while I lost sight of Jordan Baker, and then in midsummer I found her again. At first I was flattered to go places with her, because she was a golf champion, and everyone knew her name. Then it was something more. I wasn’t actually in love, but I felt a sort of tender curiosity. The bored haughty face that she turned to the world concealed something—most affectations conceal something eventually, even though they don’t in the beginning—and one day I found what it was. When we were on a house-party together up in Warwick, she left a borrowed car out in the rain with the top down, and then lied about it—and suddenly I remembered the story about her that had eluded me that night at Daisy’s. At her first big golf tournament there was a row that nearly reached the newspapers—a suggestion that she had moved her ball from a bad lie in the semifinal round. The thing approached the proportions of a scandal—then died away. A caddy retracted his statement, and the only other witness admitted that he might have been mistaken. The incident and the name had remained together in my mind.",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "night",
+    "rain"
+   ],
+   "emotions": {
+    "disgust": 0.4684,
+    "neutral": 0.2437,
+    "joy": 0.1809,
+    "anger": 0.0509,
+    "sadness": 0.0351,
+    "surprise": 0.0167,
+    "fear": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s161",
+   "index": 160,
+   "kind": "text",
+   "wordCount": 83,
+   "text": "Jordan Baker instinctively avoided clever, shrewd men, and now I saw that this was because she felt safer on a plane where any divergence from a code would be thought impossible. She was incurably dishonest. She wasn’t able to endure being at a disadvantage and, given this unwillingness, I suppose she had begun dealing in subterfuges when she was very young in order to keep that cool, insolent smile turned to the world and yet satisfy the demands of her hard, jaunty body.",
+   "mood": "joyful",
+   "intensity": 0.2,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5145,
+    "joy": 0.3118,
+    "disgust": 0.1006,
+    "anger": 0.0339,
+    "sadness": 0.0321,
+    "fear": 0.0055,
+    "surprise": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 27.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s162",
+   "index": 161,
+   "kind": "text",
+   "wordCount": 60,
+   "text": "It made no difference to me. Dishonesty in a woman is a thing you never blame deeply—I was casually sorry, and then I forgot. It was on that same house-party that we had a curious conversation about driving a car. It started because she passed so close to some workmen that our fender flicked a button on one man’s coat.",
+   "mood": "tense",
+   "intensity": 0.64,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.7591,
+    "neutral": 0.1164,
+    "surprise": 0.0564,
+    "anger": 0.035,
+    "sadness": 0.0169,
+    "fear": 0.0144,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s163",
+   "index": 162,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“You’re a rotten driver,” I protested. “Either you ought to be more careful, or you oughtn’t to drive at all.”",
+   "mood": "tense",
+   "intensity": 0.51,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.728,
+    "anger": 0.2213,
+    "fear": 0.024,
+    "sadness": 0.0124,
+    "neutral": 0.0118,
+    "surprise": 0.0016,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s164",
+   "index": 163,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“I am careful.”",
+   "mood": "calm",
+   "intensity": 0.46,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.684,
+    "fear": 0.2244,
+    "sadness": 0.0323,
+    "disgust": 0.0231,
+    "anger": 0.0209,
+    "surprise": 0.0081,
+    "joy": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s165",
+   "index": 164,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“No, you’re not.”",
+   "mood": "calm",
+   "intensity": 0.42,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5764,
+    "fear": 0.1521,
+    "disgust": 0.1156,
+    "anger": 0.0936,
+    "sadness": 0.0363,
+    "surprise": 0.0217,
+    "joy": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s166",
+   "index": 165,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Well, other people are,” she said lightly.",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7629,
+    "disgust": 0.1848,
+    "anger": 0.0187,
+    "fear": 0.0152,
+    "sadness": 0.0081,
+    "joy": 0.0067,
+    "surprise": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s167",
+   "index": 166,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“What’s that got to do with it?”",
+   "mood": "mysterious",
+   "intensity": 0.32,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5075,
+    "anger": 0.1852,
+    "neutral": 0.1724,
+    "disgust": 0.0738,
+    "fear": 0.0285,
+    "sadness": 0.0247,
+    "joy": 0.0078
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s168",
+   "index": 167,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“They’ll keep out of my way,” she insisted. “It takes two to make an accident.”",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9024,
+    "fear": 0.0357,
+    "anger": 0.0185,
+    "disgust": 0.0182,
+    "sadness": 0.0153,
+    "surprise": 0.0068,
+    "joy": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s169",
+   "index": 168,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Suppose you met somebody just as careless as yourself.”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3735,
+    "fear": 0.215,
+    "disgust": 0.1973,
+    "neutral": 0.1636,
+    "sadness": 0.0316,
+    "surprise": 0.0164,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s170",
+   "index": 169,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“I hope I never will,” she answered. “I hate careless people. That’s why I like you.”",
+   "mood": "tense",
+   "intensity": 0.67,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8174,
+    "disgust": 0.1452,
+    "neutral": 0.0167,
+    "fear": 0.0097,
+    "sadness": 0.0067,
+    "joy": 0.003,
+    "surprise": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 5.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s171",
+   "index": 170,
+   "kind": "text",
+   "wordCount": 109,
+   "text": "Her grey, sun-strained eyes stared straight ahead, but she had deliberately shifted our relations, and for a moment I thought I loved her. But I am slow-thinking and full of interior rules that act as brakes on my desires, and I knew that first I had to get myself definitely out of that tangle back home. I’d been writing letters once a week and signing them: “Love, Nick,” and all I could think of was how, when that certain girl played tennis, a faint moustache of perspiration appeared on her upper lip. Nevertheless there was a vague understanding that had to be tactfully broken off before I was free.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5043,
+    "neutral": 0.3895,
+    "anger": 0.0369,
+    "fear": 0.0268,
+    "sadness": 0.0233,
+    "surprise": 0.0147,
+    "joy": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 27.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s172",
+   "index": 171,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "Everyone suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8929,
+    "disgust": 0.0514,
+    "anger": 0.0273,
+    "surprise": 0.0156,
+    "joy": 0.0068,
+    "sadness": 0.0046,
+    "fear": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 28.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

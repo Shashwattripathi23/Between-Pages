@@ -1,0 +1,801 @@
+{
+ "bookId": 76,
+ "title": "Adventures of Huckleberry Finn",
+ "chapter": 7,
+ "source": "76-7.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:09:02+00:00"
+ },
+ "totalWords": 2681,
+ "moodCounts": {
+  "calm": 15,
+  "tense": 7,
+  "eerie": 7,
+  "mysterious": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Git up! What you ’bout?”",
+   "mood": "tense",
+   "intensity": 0.74,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8326,
+    "disgust": 0.0895,
+    "fear": 0.0252,
+    "surprise": 0.0195,
+    "neutral": 0.0158,
+    "sadness": 0.0113,
+    "joy": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 2.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "I opened my eyes and looked around, trying to make out where I was. It was after sun-up, and I had been sound asleep. Pap was standing over me looking sour and sick, too. He says:",
+   "mood": "tense",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9124,
+    "sadness": 0.0455,
+    "neutral": 0.027,
+    "anger": 0.0061,
+    "fear": 0.0043,
+    "surprise": 0.0031,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“What you doin’ with this gun?”",
+   "mood": "tense",
+   "intensity": 0.31,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5042,
+    "surprise": 0.1903,
+    "disgust": 0.1484,
+    "fear": 0.0765,
+    "neutral": 0.0512,
+    "sadness": 0.0203,
+    "joy": 0.0091
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "I judged he didn’t know nothing about what he had been doing, so I says:",
+   "mood": "calm",
+   "intensity": 0.0,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3686,
+    "neutral": 0.3649,
+    "anger": 0.1706,
+    "surprise": 0.0727,
+    "fear": 0.0106,
+    "sadness": 0.0095,
+    "joy": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Somebody tried to get in, so I was laying for him.”",
+   "mood": "tense",
+   "intensity": 0.3,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5303,
+    "fear": 0.2324,
+    "disgust": 0.1896,
+    "sadness": 0.0256,
+    "neutral": 0.0141,
+    "surprise": 0.0057,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Why didn’t you roust me out?”",
+   "mood": "tense",
+   "intensity": 0.56,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6908,
+    "fear": 0.1277,
+    "surprise": 0.0854,
+    "disgust": 0.0453,
+    "neutral": 0.0297,
+    "sadness": 0.0182,
+    "joy": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Well, I tried to, but I couldn’t; I couldn’t budge you.”",
+   "mood": "tense",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6569,
+    "anger": 0.1315,
+    "sadness": 0.1184,
+    "disgust": 0.0478,
+    "neutral": 0.0344,
+    "surprise": 0.0065,
+    "joy": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“Well, all right. Don’t stand there palavering all day, but out with you and see if there’s a fish on the lines for breakfast. I’ll be along in a minute.”",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.94,
+    "fear": 0.0165,
+    "disgust": 0.0138,
+    "anger": 0.0106,
+    "joy": 0.0098,
+    "sadness": 0.007,
+    "surprise": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 101,
+   "text": "He unlocked the door, and I cleared out up the river-bank. I noticed some pieces of limbs and such things floating down, and a sprinkling of bark; so I knowed the river had begun to rise. I reckoned I would have great times now if I was over at the town. The June rise used to be always luck for me; because as soon as that rise begins here comes cordwood floating down, and pieces of log rafts—sometimes a dozen logs together; so all you have to do is to catch them and sell them to the wood-yards and the sawmill.",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "slow",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "neutral": 0.3787,
+    "disgust": 0.301,
+    "surprise": 0.1325,
+    "fear": 0.0985,
+    "anger": 0.061,
+    "sadness": 0.0176,
+    "joy": 0.0108
+   },
+   "stats": {
+    "avgSentenceLength": 25.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 216,
+   "text": "I went along up the bank with one eye out for pap and t’other one out for what the rise might fetch along. Well, all at once here comes a canoe; just a beauty, too, about thirteen or fourteen foot long, riding high like a duck. I shot head-first off of the bank like a frog, clothes and all on, and struck out for the canoe. I just expected there’d be somebody laying down in it, because people often done that to fool folks, and when a chap had pulled a skiff out most to it they’d raise up and laugh at him. But it warn’t so this time. It was a drift-canoe sure enough, and I clumb in and paddled her ashore. Thinks I, the old man will be glad when he sees this—she’s worth ten dollars. But when I got to shore pap wasn’t in sight yet, and as I was running her into a little creek like a gully, all hung over with vines and willows, I struck another idea: I judged I’d hide her good, and then, ’stead of taking to the woods when I run off, I’d go down the river about fifty mile and camp in one place for good, and not have such a rough time tramping on foot.",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "slow",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "neutral": 0.5615,
+    "surprise": 0.1347,
+    "disgust": 0.098,
+    "fear": 0.0816,
+    "anger": 0.0778,
+    "joy": 0.0289,
+    "sadness": 0.0175
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "It was pretty close to the shanty, and I thought I heard the old man coming all the time; but I got her hid; and then I out and looked around a bunch of willows, and there was the old man down the path a piece just drawing a bead on a bird with his gun. So he hadn’t seen anything.",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3568,
+    "disgust": 0.3081,
+    "neutral": 0.1587,
+    "fear": 0.11,
+    "anger": 0.0483,
+    "sadness": 0.0113,
+    "joy": 0.0068
+   },
+   "stats": {
+    "avgSentenceLength": 30.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "When he got along I was hard at it taking up a “trot” line. He abused me a little for being so slow; but I told him I fell in the river, and that was what made me so long. I knowed he would see I was wet, and then he would be asking questions. We got five catfish off the lines and went home.",
+   "mood": "calm",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "disgust": 0.5938,
+    "neutral": 0.2047,
+    "fear": 0.0723,
+    "surprise": 0.053,
+    "anger": 0.0495,
+    "sadness": 0.0221,
+    "joy": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 16.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 91,
+   "text": "While we laid off after breakfast to sleep up, both of us being about wore out, I got to thinking that if I could fix up some way to keep pap and the widow from trying to follow me, it would be a certainer thing than trusting to luck to get far enough off before they missed me; you see, all kinds of things might happen. Well, I didn’t see no way for a while, but by-and-by pap raised up a minute to drink another barrel of water, and he says:",
+   "mood": "calm",
+   "intensity": 0.8,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8706,
+    "surprise": 0.0686,
+    "disgust": 0.0143,
+    "fear": 0.0139,
+    "joy": 0.0134,
+    "anger": 0.0112,
+    "sadness": 0.0081
+   },
+   "stats": {
+    "avgSentenceLength": 45.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“Another time a man comes a-prowling round here you roust me out, you hear? That man warn’t here for no good. I’d a shot him. Next time you roust me out, you hear?”",
+   "mood": "tense",
+   "intensity": 0.39,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6153,
+    "anger": 0.2264,
+    "disgust": 0.0726,
+    "neutral": 0.0491,
+    "sadness": 0.0172,
+    "surprise": 0.014,
+    "joy": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 8.2,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "Then he dropped down and went to sleep again; but what he had been saying give me the very idea I wanted. I says to myself, I can fix it now so nobody won’t think of following me.",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3027,
+    "neutral": 0.271,
+    "disgust": 0.2167,
+    "sadness": 0.094,
+    "fear": 0.0547,
+    "surprise": 0.045,
+    "joy": 0.0158
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 170,
+   "text": "About twelve o’clock we turned out and went along up the bank. The river was coming up pretty fast, and lots of driftwood going by on the rise. By-and-by along comes part of a log raft—nine logs fast together. We went out with the skiff and towed it ashore. Then we had dinner. Anybody but pap would a waited and seen the day through, so as to catch more stuff; but that warn’t pap’s style. Nine logs was enough for one time; he must shove right over to town and sell. So he locked me in and took the skiff, and started off towing the raft about half-past three. I judged he wouldn’t come back that night. I waited till I reckoned he had got a good start; then I out with my saw, and went to work on that log again. Before he was t’other side of the river I was out of the hole; him and his raft was just a speck on the water away off yonder.",
+   "mood": "calm",
+   "intensity": 0.47,
+   "pacing": "medium",
+   "setting": [
+    "river",
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.6109,
+    "fear": 0.1367,
+    "surprise": 0.1282,
+    "disgust": 0.0535,
+    "anger": 0.0401,
+    "sadness": 0.0235,
+    "joy": 0.0071
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 137,
+   "text": "I took the sack of corn meal and took it to where the canoe was hid, and shoved the vines and branches apart and put it in; then I done the same with the side of bacon; then the whisky-jug. I took all the coffee and sugar there was, and all the ammunition; I took the wadding; I took the bucket and gourd; I took a dipper and a tin cup, and my old saw and two blankets, and the skillet and the coffee-pot. I took fish-lines and matches and other things—everything that was worth a cent. I cleaned out the place. I wanted an axe, but there wasn’t any, only the one out at the woodpile, and I knowed why I was going to leave that. I fetched out the gun, and now I was done.",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.439,
+    "neutral": 0.3601,
+    "anger": 0.1246,
+    "fear": 0.0266,
+    "surprise": 0.0255,
+    "sadness": 0.0121,
+    "joy": 0.012
+   },
+   "stats": {
+    "avgSentenceLength": 22.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 121,
+   "text": "I had wore the ground a good deal crawling out of the hole and dragging out so many things. So I fixed that as good as I could from the outside by scattering dust on the place, which covered up the smoothness and the sawdust. Then I fixed the piece of log back into its place, and put two rocks under it and one against it to hold it there, for it was bent up at that place and didn’t quite touch ground. If you stood four or five foot away and didn’t know it was sawed, you wouldn’t never notice it; and besides, this was the back of the cabin, and it warn’t likely anybody would go fooling around there.",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5289,
+    "neutral": 0.3362,
+    "anger": 0.0555,
+    "surprise": 0.0283,
+    "fear": 0.0255,
+    "sadness": 0.0208,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 30.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 83,
+   "text": "It was all grass clear to the canoe, so I hadn’t left a track. I followed around to see. I stood on the bank and looked out over the river. All safe. So I took the gun and went up a piece into the woods, and was hunting around for some birds when I see a wild pig; hogs soon went wild in them bottoms after they had got away from the prairie farms. I shot this fellow and took him into camp.",
+   "mood": "eerie",
+   "intensity": 0.31,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "fear": 0.5704,
+    "disgust": 0.2577,
+    "neutral": 0.0823,
+    "anger": 0.0558,
+    "surprise": 0.0203,
+    "sadness": 0.0088,
+    "joy": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 13.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 159,
+   "text": "I took the axe and smashed in the door. I beat it and hacked it considerable a-doing it. I fetched the pig in, and took him back nearly to the table and hacked into his throat with the axe, and laid him down on the ground to bleed; I say ground because it  was  ground—hard packed, and no boards. Well, next I took an old sack and put a lot of big rocks in it—all I could drag—and I started it from the pig, and dragged it to the door and through the woods down to the river and dumped it in, and down it sunk, out of sight. You could easy see that something had been dragged over the ground. I did wish Tom Sawyer was there; I knowed he would take an interest in this kind of business, and throw in the fancy touches. Nobody could spread himself like Tom Sawyer in such a thing as that.",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "disgust": 0.3041,
+    "anger": 0.2754,
+    "sadness": 0.1258,
+    "fear": 0.1028,
+    "surprise": 0.0986,
+    "neutral": 0.0833,
+    "joy": 0.0098
+   },
+   "stats": {
+    "avgSentenceLength": 22.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 264,
+   "text": "Well, last I pulled out some of my hair, and blooded the axe good, and stuck it on the back side, and slung the axe in the corner. Then I took up the pig and held him to my breast with my jacket (so he couldn’t drip) till I got a good piece below the house and then dumped him into the river. Now I thought of something else. So I went and got the bag of meal and my old saw out of the canoe, and fetched them to the house. I took the bag to where it used to stand, and ripped a hole in the bottom of it with the saw, for there warn’t no knives and forks on the place—pap done everything with his clasp-knife about the cooking. Then I carried the sack about a hundred yards across the grass and through the willows east of the house, to a shallow lake that was five mile wide and full of rushes—and ducks too, you might say, in the season. There was a slough or a creek leading out of it on the other side that went miles away, I don’t know where, but it didn’t go to the river. The meal sifted out and made a little track all the way to the lake. I dropped pap’s whetstone there too, so as to look like it had been done by accident. Then I tied up the rip in the meal sack with a string, so it wouldn’t leak no more, and took it and my saw to the canoe again.",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "slow",
+   "setting": [
+    "house",
+    "river"
+   ],
+   "emotions": {
+    "disgust": 0.505,
+    "neutral": 0.3144,
+    "anger": 0.1008,
+    "fear": 0.0392,
+    "surprise": 0.0195,
+    "sadness": 0.0156,
+    "joy": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 26.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 185,
+   "text": "It was about dark now; so I dropped the canoe down the river under some willows that hung over the bank, and waited for the moon to rise. I made fast to a willow; then I took a bite to eat, and by-and-by laid down in the canoe to smoke a pipe and lay out a plan. I says to myself, they’ll follow the track of that sackful of rocks to the shore and then drag the river for me. And they’ll follow that meal track to the lake and go browsing down the creek that leads out of it to find the robbers that killed me and took the things. They won’t ever hunt the river for anything but my dead carcass. They’ll soon get tired of that, and won’t bother no more about me. All right; I can stop anywhere I want to. Jackson’s Island is good enough for me; I know that island pretty well, and nobody ever comes there. And then I can paddle over to town nights, and slink around and pick up things I want. Jackson’s Island’s the place.",
+   "mood": "calm",
+   "intensity": 0.41,
+   "pacing": "medium",
+   "setting": [
+    "river",
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.5944,
+    "fear": 0.1835,
+    "anger": 0.0995,
+    "disgust": 0.0937,
+    "sadness": 0.0172,
+    "joy": 0.0063,
+    "surprise": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 18.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 94,
+   "text": "I was pretty tired, and the first thing I knowed I was asleep. When I woke up I didn’t know where I was for a minute. I set up and looked around, a little scared. Then I remembered. The river looked miles and miles across. The moon was so bright I could a counted the drift logs that went a-slipping along, black and still, hundreds of yards out from shore. Everything was dead quiet, and it looked late, and  smelt  late. You know what I mean—I don’t know the words to put it in.",
+   "mood": "eerie",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "fear": 0.8522,
+    "surprise": 0.0723,
+    "sadness": 0.0335,
+    "neutral": 0.02,
+    "anger": 0.0104,
+    "disgust": 0.0102,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 11.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 156,
+   "text": "I took a good gap and a stretch, and was just going to unhitch and start when I heard a sound away over the water. I listened. Pretty soon I made it out. It was that dull kind of a regular sound that comes from oars working in rowlocks when it’s a still night. I peeped out through the willow branches, and there it was—a skiff, away across the water. I couldn’t tell how many was in it. It kept a-coming, and when it was abreast of me I see there warn’t but one man in it. Think’s I, maybe it’s pap, though I warn’t expecting him. He dropped below me with the current, and by-and-by he came a-swinging up shore in the easy water, and he went by so close I could a reached out the gun and touched him. Well, it  was  pap, sure enough—and sober, too, by the way he laid his oars.",
+   "mood": "calm",
+   "intensity": 0.0,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "surprise": 0.2509,
+    "neutral": 0.2489,
+    "fear": 0.2342,
+    "disgust": 0.1612,
+    "sadness": 0.072,
+    "anger": 0.0243,
+    "joy": 0.0085
+   },
+   "stats": {
+    "avgSentenceLength": 15.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 84,
+   "text": "I didn’t lose no time. The next minute I was a-spinning down stream soft but quick in the shade of the bank. I made two mile and a half, and then struck out a quarter of a mile or more towards the middle of the river, because pretty soon I would be passing the ferry landing, and people might see me and hail me. I got out amongst the driftwood, and then laid down in the bottom of the canoe and let her float.",
+   "mood": "eerie",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "fear": 0.9252,
+    "surprise": 0.0219,
+    "neutral": 0.0201,
+    "anger": 0.0176,
+    "joy": 0.0076,
+    "sadness": 0.0054,
+    "disgust": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 234,
+   "text": "I laid there, and had a good rest and a smoke out of my pipe, looking away into the sky; not a cloud in it. The sky looks ever so deep when you lay down on your back in the moonshine; I never knowed it before. And how far a body can hear on the water such nights! I heard people talking at the ferry landing. I heard what they said, too—every word of it. One man said it was getting towards the long days and the short nights now. T’other one said  this  warn’t one of the short ones, he reckoned—and then they laughed, and he said it over again, and they laughed again; then they waked up another fellow and told him, and laughed, but he didn’t laugh; he ripped out something brisk, and said let him alone. The first fellow said he ’lowed to tell it to his old woman—she would think it was pretty good; but he said that warn’t nothing to some things he had said in his time. I heard one man say it was nearly three o’clock, and he hoped daylight wouldn’t wait more than about a week longer. After that the talk got further and further away, and I couldn’t make out the words any more; but I could hear the mumble, and now and then a laugh, too, but it seemed a long ways off.",
+   "mood": "mysterious",
+   "intensity": 0.29,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "surprise": 0.4474,
+    "disgust": 0.1567,
+    "neutral": 0.1369,
+    "fear": 0.1333,
+    "anger": 0.0675,
+    "sadness": 0.0442,
+    "joy": 0.014
+   },
+   "stats": {
+    "avgSentenceLength": 23.4,
+    "exclaimQuestionRate": 0.1,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "I was away below the ferry now. I rose up, and there was Jackson’s Island, about two mile and a half down stream, heavy timbered and standing up out of the middle of the river, big and dark and solid, like a steamboat without any lights. There warn’t any signs of the bar at the head—it was all under water now.",
+   "mood": "eerie",
+   "intensity": 0.77,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "fear": 0.8319,
+    "disgust": 0.0641,
+    "surprise": 0.0487,
+    "neutral": 0.0284,
+    "sadness": 0.0149,
+    "anger": 0.0108,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 20.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 78,
+   "text": "It didn’t take me long to get there. I shot past the head at a ripping rate, the current was so swift, and then I got into the dead water and landed on the side towards the Illinois shore. I run the canoe into a deep dent in the bank that I knowed about; I had to part the willow branches to get in; and when I made fast nobody could a seen the canoe from the outside.",
+   "mood": "eerie",
+   "intensity": 0.47,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6385,
+    "surprise": 0.1709,
+    "anger": 0.0735,
+    "neutral": 0.0595,
+    "disgust": 0.033,
+    "sadness": 0.0207,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 107,
+   "text": "I went up and set down on a log at the head of the island, and looked out on the big river and the black driftwood and away over to the town, three mile away, where there was three or four lights twinkling. A monstrous big lumber-raft was about a mile up stream, coming along down, with a lantern in the middle of it. I watched it come creeping down, and when it was most abreast of where I stood I heard a man say, “Stern oars, there! heave her head to stabboard!” I heard that just as plain as if the man was by my side.",
+   "mood": "eerie",
+   "intensity": 0.59,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "fear": 0.7385,
+    "disgust": 0.1437,
+    "anger": 0.0605,
+    "surprise": 0.0415,
+    "neutral": 0.0082,
+    "sadness": 0.0054,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 26.8,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "There was a little gray in the sky now; so I stepped into the woods, and laid down for a nap before breakfast.",
+   "mood": "eerie",
+   "intensity": 0.3,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4738,
+    "sadness": 0.1689,
+    "neutral": 0.1608,
+    "disgust": 0.1202,
+    "anger": 0.039,
+    "surprise": 0.029,
+    "joy": 0.0083
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

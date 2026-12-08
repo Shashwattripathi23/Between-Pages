@@ -1,0 +1,1346 @@
+{
+ "bookId": 84,
+ "title": "Frankenstein; or, The Modern Prometheus",
+ "chapter": 7,
+ "source": "84-7.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:13:41+00:00"
+ },
+ "totalWords": 3558,
+ "moodCounts": {
+  "melancholic": 21,
+  "eerie": 13,
+  "calm": 8,
+  "joyful": 4,
+  "tense": 4,
+  "mysterious": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "On my return, I found the following letter from my father:—",
+   "mood": "calm",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4865,
+    "disgust": 0.0982,
+    "sadness": 0.0951,
+    "anger": 0.0931,
+    "surprise": 0.0874,
+    "joy": 0.0837,
+    "fear": 0.0561
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“My dear Victor,",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6269,
+    "surprise": 0.1971,
+    "sadness": 0.0875,
+    "joy": 0.0495,
+    "fear": 0.0241,
+    "anger": 0.0088,
+    "disgust": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 141,
+   "text": "“You have probably waited impatiently for a letter to fix the date of your return to us; and I was at first tempted to write only a few lines, merely mentioning the day on which I should expect you. But that would be a cruel kindness, and I dare not do it. What would be your surprise, my son, when you expected a happy and glad welcome, to behold, on the contrary, tears and wretchedness? And how, Victor, can I relate our misfortune? Absence cannot have rendered you callous to our joys and griefs; and how shall I inflict pain on my long absent son? I wish to prepare you for the woeful news, but I know it is impossible; even now your eye skims over the page to seek the words which are to convey to you the horrible tidings.",
+   "mood": "eerie",
+   "intensity": 0.43,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6121,
+    "disgust": 0.1868,
+    "anger": 0.097,
+    "sadness": 0.0619,
+    "surprise": 0.0296,
+    "neutral": 0.0107,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 23.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.17
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“William is dead!—that sweet child, whose smiles delighted and warmed my heart, who was so gentle, yet so gay! Victor, he is murdered!",
+   "mood": "melancholic",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7803,
+    "joy": 0.1622,
+    "surprise": 0.025,
+    "neutral": 0.0174,
+    "anger": 0.0066,
+    "disgust": 0.0065,
+    "fear": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 1.5,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“I will not attempt to console you; but will simply relate the circumstances of the transaction.",
+   "mood": "calm",
+   "intensity": 0.77,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8306,
+    "sadness": 0.057,
+    "disgust": 0.0497,
+    "anger": 0.0425,
+    "fear": 0.0143,
+    "joy": 0.0034,
+    "surprise": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 115,
+   "text": "“Last Thursday (May 7th), I, my niece, and your two brothers, went to walk in Plainpalais. The evening was warm and serene, and we prolonged our walk farther than usual. It was already dusk before we thought of returning; and then we discovered that William and Ernest, who had gone on before, were not to be found. We accordingly rested on a seat until they should return. Presently Ernest came, and enquired if we had seen his brother; he said, that he had been playing with him, that William had run away to hide himself, and that he vainly sought for him, and afterwards waited for a long time, but that he did not return.",
+   "mood": "joyful",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.6678,
+    "sadness": 0.2791,
+    "neutral": 0.0374,
+    "disgust": 0.0056,
+    "surprise": 0.0041,
+    "anger": 0.0035,
+    "fear": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.2
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 105,
+   "text": "“This account rather alarmed us, and we continued to search for him until night fell, when Elizabeth conjectured that he might have returned to the house. He was not there. We returned again, with torches; for I could not rest, when I thought that my sweet boy had lost himself, and was exposed to all the damps and dews of night; Elizabeth also suffered extreme anguish. About five in the morning I discovered my lovely boy, whom the night before I had seen blooming and active in health, stretched on the grass livid and motionless; the print of the murder’s finger was on his neck.",
+   "mood": "melancholic",
+   "intensity": 0.06,
+   "pacing": "slow",
+   "setting": [
+    "night",
+    "house"
+   ],
+   "emotions": {
+    "sadness": 0.3567,
+    "disgust": 0.3015,
+    "fear": 0.2366,
+    "anger": 0.0825,
+    "neutral": 0.0143,
+    "surprise": 0.0065,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 26.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 63,
+   "text": "“He was conveyed home, and the anguish that was visible in my countenance betrayed the secret to Elizabeth. She was very earnest to see the corpse. At first I attempted to prevent her but she persisted, and entering the room where it lay, hastily examined the neck of the victim, and clasping her hands exclaimed, ‘O God! I have murdered my darling child!’",
+   "mood": "eerie",
+   "intensity": 0.3,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.5755,
+    "anger": 0.2772,
+    "sadness": 0.0859,
+    "disgust": 0.0466,
+    "surprise": 0.0075,
+    "neutral": 0.0053,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 15.8,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 84,
+   "text": "“She fainted, and was restored with extreme difficulty. When she again lived, it was only to weep and sigh. She told me, that that same evening William had teased her to let him wear a very valuable miniature that she possessed of your mother. This picture is gone, and was doubtless the temptation which urged the murderer to the deed. We have no trace of him at present, although our exertions to discover him are unremitted; but they will not restore my beloved William!",
+   "mood": "melancholic",
+   "intensity": 0.66,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7656,
+    "disgust": 0.11,
+    "neutral": 0.0386,
+    "anger": 0.0326,
+    "fear": 0.0325,
+    "surprise": 0.0162,
+    "joy": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 16.8,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 0.2
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 72,
+   "text": "“Come, dearest Victor; you alone can console Elizabeth. She weeps continually, and accuses herself unjustly as the cause of his death; her words pierce my heart. We are all unhappy; but will not that be an additional motive for you, my son, to return and be our comforter? Your dear mother! Alas, Victor! I now say, Thank God she did not live to witness the cruel, miserable death of her youngest darling!",
+   "mood": "melancholic",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9631,
+    "disgust": 0.0118,
+    "neutral": 0.0076,
+    "fear": 0.0056,
+    "surprise": 0.0052,
+    "anger": 0.0052,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.17
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 52,
+   "text": "“Come, Victor; not brooding thoughts of vengeance against the assassin, but with feelings of peace and gentleness, that will heal, instead of festering, the wounds of our minds. Enter the house of mourning, my friend, but with kindness and affection for those who love you, and not with hatred for your enemies.",
+   "mood": "melancholic",
+   "intensity": 0.05,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "neutral": 0.4052,
+    "sadness": 0.3591,
+    "anger": 0.0879,
+    "disgust": 0.0756,
+    "joy": 0.0566,
+    "fear": 0.0132,
+    "surprise": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Your affectionate and afflicted father,",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4637,
+    "neutral": 0.2282,
+    "joy": 0.1298,
+    "anger": 0.1036,
+    "sadness": 0.0615,
+    "fear": 0.007,
+    "surprise": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Alphonse Frankenstein.",
+   "mood": "eerie",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5119,
+    "neutral": 0.2515,
+    "disgust": 0.147,
+    "surprise": 0.0569,
+    "anger": 0.0177,
+    "sadness": 0.0081,
+    "joy": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Geneva, May 12th, 17—.”",
+   "mood": "calm",
+   "intensity": 0.49,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6235,
+    "surprise": 0.1327,
+    "joy": 0.1116,
+    "sadness": 0.0597,
+    "anger": 0.0341,
+    "fear": 0.0215,
+    "disgust": 0.0168
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "Clerval, who had watched my countenance as I read this letter, was surprised to observe the despair that succeeded the joy I at first expressed on receiving news from my friends. I threw the letter on the table, and covered my face with my hands.",
+   "mood": "melancholic",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3768,
+    "sadness": 0.3254,
+    "fear": 0.2591,
+    "neutral": 0.0162,
+    "disgust": 0.0099,
+    "joy": 0.0075,
+    "anger": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 22.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“My dear Frankenstein,” exclaimed Henry, when he perceived me weep with bitterness, “are you always to be unhappy? My dear friend, what has happened?”",
+   "mood": "tense",
+   "intensity": 0.14,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5303,
+    "sadness": 0.3926,
+    "neutral": 0.0318,
+    "disgust": 0.0301,
+    "fear": 0.0067,
+    "surprise": 0.0061,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "I motioned him to take up the letter, while I walked up and down the room in the extremest agitation. Tears also gushed from the eyes of Clerval, as he read the account of my misfortune.",
+   "mood": "melancholic",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "sadness": 0.8399,
+    "disgust": 0.0583,
+    "neutral": 0.0512,
+    "anger": 0.0235,
+    "surprise": 0.0134,
+    "fear": 0.0094,
+    "joy": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“I can offer you no consolation, my friend,” said he; “your disaster is irreparable. What do you intend to do?”",
+   "mood": "melancholic",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7133,
+    "neutral": 0.0924,
+    "fear": 0.0899,
+    "disgust": 0.0585,
+    "anger": 0.0343,
+    "surprise": 0.0091,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“To go instantly to Geneva: come with me, Henry, to order the horses.”",
+   "mood": "eerie",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.445,
+    "neutral": 0.4292,
+    "anger": 0.0629,
+    "surprise": 0.0322,
+    "disgust": 0.0124,
+    "joy": 0.0099,
+    "sadness": 0.0084
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 129,
+   "text": "During our walk, Clerval endeavoured to say a few words of consolation; he could only express his heartfelt sympathy. “Poor William!” said he, “dear lovely child, he now sleeps with his angel mother! Who that had seen him bright and joyous in his young beauty, but must weep over his untimely loss! To die so miserably; to feel the murderer’s grasp! How much more a murdered that could destroy radiant innocence! Poor little fellow! one only consolation have we; his friends mourn and weep, but he is at rest. The pang is over, his sufferings are at an end for ever. A sod covers his gentle form, and he knows no pain. He can no longer be a subject for pity; we must reserve that for his miserable survivors.”",
+   "mood": "melancholic",
+   "intensity": 0.98,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9817,
+    "neutral": 0.0052,
+    "disgust": 0.0044,
+    "joy": 0.0025,
+    "fear": 0.0024,
+    "surprise": 0.002,
+    "anger": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 12.9,
+    "exclaimQuestionRate": 0.6,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 42,
+   "text": "Clerval spoke thus as we hurried through the streets; the words impressed themselves on my mind and I remembered them afterwards in solitude. But now, as soon as the horses arrived, I hurried into a cabriolet, and bade farewell to my friend.",
+   "mood": "melancholic",
+   "intensity": 0.11,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.3722,
+    "fear": 0.263,
+    "disgust": 0.1367,
+    "neutral": 0.0975,
+    "anger": 0.0715,
+    "joy": 0.0532,
+    "surprise": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 133,
+   "text": "My journey was very melancholy. At first I wished to hurry on, for I longed to console and sympathise with my loved and sorrowing friends; but when I drew near my native town, I slackened my progress. I could hardly sustain the multitude of feelings that crowded into my mind. I passed through scenes familiar to my youth, but which I had not seen for nearly six years. How altered every thing might be during that time! One sudden and desolating change had taken place; but a thousand little circumstances might have by degrees worked other alterations, which, although they were done more tranquilly, might not be the less decisive. Fear overcame me; I dared no advance, dreading a thousand nameless evils that made me tremble, although I was unable to define them.",
+   "mood": "eerie",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8378,
+    "sadness": 0.1486,
+    "neutral": 0.0039,
+    "surprise": 0.0029,
+    "joy": 0.0025,
+    "disgust": 0.0024,
+    "anger": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.14,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "I remained two days at Lausanne, in this painful state of mind. I contemplated the lake: the waters were placid; all around was calm; and the snowy mountains, “the palaces of nature,” were not changed. By degrees the calm and heavenly scene restored me, and I continued my journey towards Geneva.",
+   "mood": "melancholic",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [
+    "snow"
+   ],
+   "emotions": {
+    "sadness": 0.8971,
+    "joy": 0.0399,
+    "neutral": 0.0269,
+    "fear": 0.0209,
+    "disgust": 0.0108,
+    "surprise": 0.003,
+    "anger": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 74,
+   "text": "The road ran by the side of the lake, which became narrower as I approached my native town. I discovered more distinctly the black sides of Jura, and the bright summit of Mont Blanc. I wept like a child. “Dear mountains! my own beautiful lake! how do you welcome your wanderer? Your summits are clear; the sky and lake are blue and placid. Is this to prognosticate peace, or to mock at my unhappiness?”",
+   "mood": "melancholic",
+   "intensity": 0.9,
+   "pacing": "fast",
+   "setting": [
+    "road"
+   ],
+   "emotions": {
+    "sadness": 0.9282,
+    "surprise": 0.0243,
+    "neutral": 0.0167,
+    "joy": 0.0127,
+    "disgust": 0.0104,
+    "anger": 0.0054,
+    "fear": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 9.2,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 59,
+   "text": "I fear, my friend, that I shall render myself tedious by dwelling on these preliminary circumstances; but they were days of comparative happiness, and I think of them with pleasure. My country, my beloved country! who but a native can tell the delight I took in again beholding thy streams, thy mountains, and, more than all, thy lovely lake!",
+   "mood": "joyful",
+   "intensity": 0.7,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8361,
+    "fear": 0.1383,
+    "sadness": 0.012,
+    "neutral": 0.0056,
+    "surprise": 0.003,
+    "anger": 0.003,
+    "disgust": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 91,
+   "text": "Yet, as I drew nearer home, grief and fear again overcame me. Night also closed around; and when I could hardly see the dark mountains, I felt still more gloomily. The picture appeared a vast and dim scene of evil, and I foresaw obscurely that I was destined to become the most wretched of human beings. Alas! I prophesied truly, and failed only in one single circumstance, that in all the misery I imagined and dreaded, I did not conceive the hundredth part of the anguish I was destined to endure.",
+   "mood": "melancholic",
+   "intensity": 0.88,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "sadness": 0.9275,
+    "fear": 0.052,
+    "neutral": 0.008,
+    "disgust": 0.0068,
+    "joy": 0.0023,
+    "anger": 0.0019,
+    "surprise": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 18.2,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 150,
+   "text": "It was completely dark when I arrived in the environs of Geneva; the gates of the town were already shut; and I was obliged to pass the night at Secheron, a village at the distance of half a league from the city. The sky was serene; and, as I was unable to rest, I resolved to visit the spot where my poor William had been murdered. As I could not pass through the town, I was obliged to cross the lake in a boat to arrive at Plainpalais. During this short voyage I saw the lightning playing on the summit of Mont Blanc in the most beautiful figures. The storm appeared to approach rapidly, and, on landing, I ascended a low hill, that I might observe its progress. It advanced; the heavens were clouded, and I soon felt the rain coming slowly in large drops, but its violence quickly increased.",
+   "mood": "melancholic",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [
+    "city",
+    "night",
+    "rain"
+   ],
+   "emotions": {
+    "sadness": 0.8403,
+    "fear": 0.0595,
+    "disgust": 0.037,
+    "joy": 0.034,
+    "neutral": 0.0163,
+    "anger": 0.0108,
+    "surprise": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 147,
+   "text": "I quitted my seat, and walked on, although the darkness and storm increased every minute, and the thunder burst with a terrific crash over my head. It was echoed from Salêve, the Juras, and the Alps of Savoy; vivid flashes of lightning dazzled my eyes, illuminating the lake, making it appear like a vast sheet of fire; then for an instant every thing seemed of a pitchy darkness, until the eye recovered itself from the preceding flash. The storm, as is often the case in Switzerland, appeared at once in various parts of the heavens. The most violent storm hung exactly north of the town, over the part of the lake which lies between the promontory of Belrive and the village of Copêt. Another storm enlightened Jura with faint flashes; and another darkened and sometimes disclosed the Môle, a peaked mountain to the east of the lake.",
+   "mood": "eerie",
+   "intensity": 0.72,
+   "pacing": "slow",
+   "setting": [
+    "storm",
+    "fire"
+   ],
+   "emotions": {
+    "fear": 0.8215,
+    "anger": 0.0993,
+    "disgust": 0.0412,
+    "surprise": 0.0223,
+    "neutral": 0.0076,
+    "sadness": 0.0069,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 29.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 257,
+   "text": "While I watched the tempest, so beautiful yet terrific, I wandered on with a hasty step. This noble war in the sky elevated my spirits; I clasped my hands, and exclaimed aloud, “William, dear angel! this is thy funeral, this thy dirge!” As I said these words, I perceived in the gloom a figure which stole from behind a clump of trees near me; I stood fixed, gazing intently: I could not be mistaken. A flash of lightning illuminated the object, and discovered its shape plainly to me; its gigantic stature, and the deformity of its aspect more hideous than belongs to humanity, instantly informed me that it was the wretch, the filthy dæmon, to whom I had given life. What did he there? Could he be (I shuddered at the conception) the murderer of my brother? No sooner did that idea cross my imagination, than I became convinced of its truth; my teeth chattered, and I was forced to lean against a tree for support. The figure passed me quickly, and I lost it in the gloom. Nothing in human shape could have destroyed the fair child.  He  was the murderer! I could not doubt it. The mere presence of the idea was an irresistible proof of the fact. I thought of pursuing the devil; but it would have been in vain, for another flash discovered him to me hanging among the rocks of the nearly perpendicular ascent of Mont Salêve, a hill that bounds Plainpalais on the south. He soon reached the summit, and disappeared.",
+   "mood": "eerie",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8004,
+    "disgust": 0.1338,
+    "anger": 0.0391,
+    "surprise": 0.0103,
+    "sadness": 0.0088,
+    "neutral": 0.0057,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 18.4,
+    "exclaimQuestionRate": 0.36,
+    "dialogueRate": 0.14
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 103,
+   "text": "I remained motionless. The thunder ceased; but the rain still continued, and the scene was enveloped in an impenetrable darkness. I revolved in my mind the events which I had until now sought to forget: the whole train of my progress toward the creation; the appearance of the works of my own hands at my bedside; its departure. Two years had now nearly elapsed since the night on which he first received life; and was this his first crime? Alas! I had turned loose into the world a depraved wretch, whose delight was in carnage and misery; had he not murdered my brother?",
+   "mood": "melancholic",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "rain"
+   ],
+   "emotions": {
+    "sadness": 0.3508,
+    "disgust": 0.2822,
+    "fear": 0.2685,
+    "anger": 0.0511,
+    "surprise": 0.0303,
+    "neutral": 0.0152,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 17.2,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 101,
+   "text": "No one can conceive the anguish I suffered during the remainder of the night, which I spent, cold and wet, in the open air. But I did not feel the inconvenience of the weather; my imagination was busy in scenes of evil and despair. I considered the being whom I had cast among mankind, and endowed with the will and power to effect purposes of horror, such as the deed which he had now done, nearly in the light of my own vampire, my own spirit let loose from the grave, and forced to destroy all that was dear to me.",
+   "mood": "melancholic",
+   "intensity": 0.36,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "sadness": 0.6664,
+    "fear": 0.3097,
+    "disgust": 0.0067,
+    "neutral": 0.0056,
+    "joy": 0.0051,
+    "anger": 0.0049,
+    "surprise": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 33.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 196,
+   "text": "Day dawned; and I directed my steps towards the town. The gates were open, and I hastened to my father’s house. My first thought was to discover what I knew of the murderer, and cause instant pursuit to be made. But I paused when I reflected on the story that I had to tell. A being whom I myself had formed, and endued with life, had met me at midnight among the precipices of an inaccessible mountain. I remembered also the nervous fever with which I had been seized just at the time that I dated my creation, and which would give an air of delirium to a tale otherwise so utterly improbable. I well knew that if any other had communicated such a relation to me, I should have looked upon it as the ravings of insanity. Besides, the strange nature of the animal would elude all pursuit, even if I were so far credited as to persuade my relatives to commence it. And then of what use would be pursuit? Who could arrest a creature capable of scaling the overhanging sides of Mont Salêve? These reflections determined me, and I resolved to remain silent.",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.9799,
+    "neutral": 0.005,
+    "surprise": 0.0046,
+    "disgust": 0.0035,
+    "sadness": 0.0033,
+    "anger": 0.0027,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 17.8,
+    "exclaimQuestionRate": 0.18,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "It was about five in the morning when I entered my father’s house. I told the servants not to disturb the family, and went into the library to attend their usual hour of rising.",
+   "mood": "eerie",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.7001,
+    "anger": 0.1376,
+    "disgust": 0.0957,
+    "sadness": 0.0298,
+    "neutral": 0.0194,
+    "joy": 0.0118,
+    "surprise": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 215,
+   "text": "Six years had elapsed, passed in a dream but for one indelible trace, and I stood in the same place where I had last embraced my father before my departure for Ingolstadt. Beloved and venerable parent! He still remained to me. I gazed on the picture of my mother, which stood over the mantel-piece. It was an historical subject, painted at my father’s desire, and represented Caroline Beaufort in an agony of despair, kneeling by the coffin of her dead father. Her garb was rustic, and her cheek pale; but there was an air of dignity and beauty, that hardly permitted the sentiment of pity. Below this picture was a miniature of William; and my tears flowed when I looked upon it. While I was thus engaged, Ernest entered: he had heard me arrive, and hastened to welcome me: “Welcome, my dearest Victor,” said he. “Ah! I wish you had come three months ago, and then you would have found us all joyous and delighted. You come to us now to share a misery which nothing can alleviate; yet your presence will, I hope, revive our father, who seems sinking under his misfortune; and your persuasions will induce poor Elizabeth to cease her vain and tormenting self-accusations.—Poor William! he was our darling and our pride!”",
+   "mood": "melancholic",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9644,
+    "fear": 0.0099,
+    "neutral": 0.0083,
+    "joy": 0.0079,
+    "disgust": 0.0053,
+    "surprise": 0.0027,
+    "anger": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 17.9,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 59,
+   "text": "Tears, unrestrained, fell from my brother’s eyes; a sense of mortal agony crept over my frame. Before, I had only imagined the wretchedness of my desolated home; the reality came on me as a new, and a not less terrible, disaster. I tried to calm Ernest; I enquired more minutely concerning my father, and here I named my cousin.",
+   "mood": "melancholic",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5863,
+    "fear": 0.3823,
+    "neutral": 0.0117,
+    "disgust": 0.0089,
+    "anger": 0.0056,
+    "joy": 0.0028,
+    "surprise": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“She most of all,” said Ernest, “requires consolation; she accused herself of having caused the death of my brother, and that made her very wretched. But since the murderer has been discovered—”",
+   "mood": "tense",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7241,
+    "sadness": 0.1629,
+    "fear": 0.0562,
+    "neutral": 0.0305,
+    "anger": 0.0219,
+    "surprise": 0.0026,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "“The murderer discovered! Good God! how can that be? who could attempt to pursue him? It is impossible; one might as well try to overtake the winds, or confine a mountain-stream with a straw. I saw him too; he was free last night!”",
+   "mood": "mysterious",
+   "intensity": 0.28,
+   "pacing": "fast",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "surprise": 0.4876,
+    "anger": 0.2098,
+    "disgust": 0.2003,
+    "neutral": 0.0342,
+    "fear": 0.0255,
+    "joy": 0.0238,
+    "sadness": 0.0189
+   },
+   "stats": {
+    "avgSentenceLength": 7.2,
+    "exclaimQuestionRate": 0.83,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 73,
+   "text": "“I do not know what you mean,” replied my brother, in accents of wonder, “but to us the discovery we have made completes our misery. No one would believe it at first; and even now Elizabeth will not be convinced, notwithstanding all the evidence. Indeed, who would credit that Justine Moritz, who was so amiable, and fond of all the family, could suddenly become so capable of so frightful, so appalling a crime?”",
+   "mood": "tense",
+   "intensity": 0.96,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9685,
+    "surprise": 0.0099,
+    "disgust": 0.0098,
+    "neutral": 0.0052,
+    "anger": 0.0035,
+    "sadness": 0.0025,
+    "joy": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 24.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Justine Moritz! Poor, poor girl, is she the accused? But it is wrongfully; every one knows that; no one believes it, surely, Ernest?”",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3743,
+    "disgust": 0.3564,
+    "sadness": 0.1931,
+    "fear": 0.0428,
+    "neutral": 0.0234,
+    "surprise": 0.0076,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 7.7,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 55,
+   "text": "“No one did at first; but several circumstances came out, that have almost forced conviction upon us; and her own behaviour has been so confused, as to add to the evidence of facts a weight that, I fear, leaves no hope for doubt. But she will be tried today, and you will then hear all.”",
+   "mood": "eerie",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9498,
+    "neutral": 0.0312,
+    "sadness": 0.0064,
+    "anger": 0.0046,
+    "disgust": 0.0034,
+    "joy": 0.0028,
+    "surprise": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 27.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 124,
+   "text": "He then related that, the morning on which the murder of poor William had been discovered, Justine had been taken ill, and confined to her bed for several days. During this interval, one of the servants, happening to examine the apparel she had worn on the night of the murder, had discovered in her pocket the picture of my mother, which had been judged to be the temptation of the murderer. The servant instantly showed it to one of the others, who, without saying a word to any of the family, went to a magistrate; and, upon their deposition, Justine was apprehended. On being charged with the fact, the poor girl confirmed the suspicion in a great measure by her extreme confusion of manner.",
+   "mood": "eerie",
+   "intensity": 0.65,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.7745,
+    "disgust": 0.1203,
+    "anger": 0.0707,
+    "neutral": 0.015,
+    "sadness": 0.0143,
+    "surprise": 0.0032,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "This was a strange tale, but it did not shake my faith; and I replied earnestly, “You are all mistaken; I know the murderer. Justine, poor, good Justine, is innocent.”",
+   "mood": "eerie",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8433,
+    "disgust": 0.0529,
+    "neutral": 0.049,
+    "sadness": 0.0232,
+    "anger": 0.0199,
+    "surprise": 0.0077,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 59,
+   "text": "At that instant my father entered. I saw unhappiness deeply impressed on his countenance, but he endeavoured to welcome me cheerfully; and, after we had exchanged our mournful greeting, would have introduced some other topic than that of our disaster, had not Ernest exclaimed, “Good God, papa! Victor says that he knows who was the murderer of poor William.”",
+   "mood": "joyful",
+   "intensity": 0.16,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.5705,
+    "sadness": 0.4087,
+    "neutral": 0.0064,
+    "disgust": 0.0049,
+    "surprise": 0.0044,
+    "anger": 0.0026,
+    "fear": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“We do also, unfortunately,” replied my father, “for indeed I had rather have been for ever ignorant than have discovered so much depravity and ungratitude in one I valued so highly.”",
+   "mood": "tense",
+   "intensity": 0.42,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6627,
+    "sadness": 0.2425,
+    "neutral": 0.059,
+    "anger": 0.0196,
+    "fear": 0.0096,
+    "surprise": 0.0044,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“My dear father, you are mistaken; Justine is innocent.”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3712,
+    "fear": 0.2877,
+    "sadness": 0.1724,
+    "anger": 0.096,
+    "disgust": 0.0461,
+    "joy": 0.0234,
+    "surprise": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“If she is, God forbid that she should suffer as guilty. She is to be tried today, and I hope, I sincerely hope, that she will be acquitted.”",
+   "mood": "melancholic",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5029,
+    "neutral": 0.3033,
+    "disgust": 0.0866,
+    "anger": 0.0558,
+    "fear": 0.0281,
+    "joy": 0.0208,
+    "surprise": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 99,
+   "text": "This speech calmed me. I was firmly convinced in my own mind that Justine, and indeed every human being, was guiltless of this murder. I had no fear, therefore, that any circumstantial evidence could be brought forward strong enough to convict her. My tale was not one to announce publicly; its astounding horror would be looked upon as madness by the vulgar. Did any one indeed exist, except I, the creator, who would believe, unless his senses convinced him, in the existence of the living monument of presumption and rash ignorance which I had let loose upon the world?",
+   "mood": "eerie",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9733,
+    "surprise": 0.0127,
+    "disgust": 0.0045,
+    "neutral": 0.0041,
+    "joy": 0.0018,
+    "anger": 0.0018,
+    "sadness": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 19.8,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 172,
+   "text": "We were soon joined by Elizabeth. Time had altered her since I last beheld her; it had endowed her with loveliness surpassing the beauty of her childish years. There was the same candour, the same vivacity, but it was allied to an expression more full of sensibility and intellect. She welcomed me with the greatest affection. “Your arrival, my dear cousin,” said she, “fills me with hope. You perhaps will find some means to justify my poor guiltless Justine. Alas! who is safe, if she be convicted of crime? I rely on her innocence as certainly as I do upon my own. Our misfortune is doubly hard to us; we have not only lost that lovely darling boy, but this poor girl, whom I sincerely love, is to be torn away by even a worse fate. If she is condemned, I never shall know joy more. But she will not, I am sure she will not; and then I shall be happy again, even after the sad death of my little William.”",
+   "mood": "melancholic",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.8587,
+    "joy": 0.0772,
+    "neutral": 0.0423,
+    "disgust": 0.0111,
+    "fear": 0.005,
+    "surprise": 0.0036,
+    "anger": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 14.3,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“She is innocent, my Elizabeth,” said I, “and that shall be proved; fear nothing, but let your spirits be cheered by the assurance of her acquittal.”",
+   "mood": "joyful",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9803,
+    "neutral": 0.0083,
+    "fear": 0.0042,
+    "anger": 0.0026,
+    "disgust": 0.0021,
+    "sadness": 0.0018,
+    "surprise": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "“How kind and generous you are! every one else believes in her guilt, and that made me wretched, for I knew that it was impossible: and to see every one else prejudiced in so deadly a manner rendered me hopeless and despairing.” She wept.",
+   "mood": "melancholic",
+   "intensity": 0.55,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7203,
+    "fear": 0.1702,
+    "joy": 0.0418,
+    "disgust": 0.0367,
+    "neutral": 0.0201,
+    "anger": 0.0092,
+    "surprise": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“Dearest niece,” said my father, “dry your tears. If she is, as you believe, innocent, rely on the justice of our laws, and the activity with which I shall prevent the slightest shadow of partiality.”",
+   "mood": "calm",
+   "intensity": 0.68,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7665,
+    "disgust": 0.0858,
+    "anger": 0.0631,
+    "sadness": 0.0308,
+    "joy": 0.0307,
+    "fear": 0.0219,
+    "surprise": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 17.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  }
+ ]
+}

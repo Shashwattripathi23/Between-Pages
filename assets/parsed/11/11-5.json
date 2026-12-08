@@ -1,0 +1,1927 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 5,
+ "source": "11-5.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:14:25+00:00"
+ },
+ "totalWords": 2169,
+ "moodCounts": {
+  "calm": 32,
+  "tense": 17,
+  "mysterious": 11,
+  "eerie": 8,
+  "melancholic": 6,
+  "joyful": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice.",
+   "mood": "melancholic",
+   "intensity": 0.4,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6447,
+    "neutral": 0.2404,
+    "disgust": 0.0759,
+    "fear": 0.0205,
+    "anger": 0.0067,
+    "joy": 0.0065,
+    "surprise": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Who are  you? ” said the Caterpillar.",
+   "mood": "mysterious",
+   "intensity": 0.45,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6807,
+    "neutral": 0.2268,
+    "anger": 0.0428,
+    "fear": 0.0189,
+    "disgust": 0.0172,
+    "sadness": 0.0071,
+    "joy": 0.0065
+   },
+   "stats": {
+    "avgSentenceLength": 3.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "This was not an encouraging opening for a conversation. Alice replied, rather shyly, “I—I hardly know, sir, just at present—at least I know who I  was  when I got up this morning, but I think I must have been changed several times since then.”",
+   "mood": "eerie",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9175,
+    "neutral": 0.0474,
+    "disgust": 0.0122,
+    "surprise": 0.0097,
+    "joy": 0.0052,
+    "anger": 0.004,
+    "sadness": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“What do you mean by that?” said the Caterpillar sternly. “Explain yourself!”",
+   "mood": "tense",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.69,
+    "fear": 0.1634,
+    "disgust": 0.0518,
+    "neutral": 0.0455,
+    "surprise": 0.0376,
+    "sadness": 0.0087,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“I can’t explain  myself , I’m afraid, sir,” said Alice, “because I’m not myself, you see.”",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9758,
+    "neutral": 0.0093,
+    "sadness": 0.0065,
+    "surprise": 0.0026,
+    "anger": 0.0025,
+    "disgust": 0.0022,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“I don’t see,” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3878,
+    "disgust": 0.2791,
+    "neutral": 0.1962,
+    "anger": 0.0666,
+    "fear": 0.0507,
+    "sadness": 0.0165,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“I’m afraid I can’t put it more clearly,” Alice replied very politely, “for I can’t understand it myself to begin with; and being so many different sizes in a day is very confusing.”",
+   "mood": "eerie",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9462,
+    "neutral": 0.0266,
+    "sadness": 0.0088,
+    "surprise": 0.0079,
+    "disgust": 0.0056,
+    "anger": 0.0036,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 33.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“It isn’t,” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9093,
+    "disgust": 0.0373,
+    "anger": 0.0222,
+    "sadness": 0.0107,
+    "fear": 0.0096,
+    "surprise": 0.0095,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "“Well, perhaps you haven’t found it so yet,” said Alice; “but when you have to turn into a chrysalis—you will some day, you know—and then after that into a butterfly, I should think you’ll feel it a little queer, won’t you?”",
+   "mood": "calm",
+   "intensity": 0.36,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6158,
+    "disgust": 0.2601,
+    "surprise": 0.0587,
+    "fear": 0.04,
+    "anger": 0.0158,
+    "sadness": 0.0051,
+    "joy": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 41.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Not a bit,” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9168,
+    "disgust": 0.0506,
+    "anger": 0.0106,
+    "surprise": 0.0078,
+    "sadness": 0.0069,
+    "fear": 0.0049,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“Well, perhaps your feelings may be different,” said Alice; “all I know is, it would feel very queer to  me .”",
+   "mood": "eerie",
+   "intensity": 0.28,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5291,
+    "disgust": 0.2484,
+    "neutral": 0.1208,
+    "sadness": 0.0617,
+    "surprise": 0.0223,
+    "anger": 0.0115,
+    "joy": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“You!” said the Caterpillar contemptuously. “Who are  you? ”",
+   "mood": "tense",
+   "intensity": 0.57,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7664,
+    "disgust": 0.1928,
+    "fear": 0.0152,
+    "neutral": 0.0107,
+    "surprise": 0.0089,
+    "sadness": 0.0045,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "Which brought them back again to the beginning of the conversation. Alice felt a little irritated at the Caterpillar’s making such  very short remarks, and she drew herself up and said, very gravely, “I think, you ought to tell me who  you  are, first.”",
+   "mood": "tense",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9681,
+    "sadness": 0.0104,
+    "disgust": 0.0081,
+    "fear": 0.0066,
+    "neutral": 0.0048,
+    "surprise": 0.001,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Why?” said the Caterpillar.",
+   "mood": "mysterious",
+   "intensity": 0.83,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8835,
+    "anger": 0.0556,
+    "neutral": 0.023,
+    "disgust": 0.016,
+    "fear": 0.0137,
+    "sadness": 0.0055,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "Here was another puzzling question; and as Alice could not think of any good reason, and as the Caterpillar seemed to be in a  very  unpleasant state of mind, she turned away.",
+   "mood": "melancholic",
+   "intensity": 0.38,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5864,
+    "surprise": 0.2016,
+    "fear": 0.1234,
+    "neutral": 0.0552,
+    "disgust": 0.018,
+    "anger": 0.0108,
+    "joy": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“Come back!” the Caterpillar called after her. “I’ve something important to say!”",
+   "mood": "tense",
+   "intensity": 0.33,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5953,
+    "fear": 0.2697,
+    "neutral": 0.0568,
+    "surprise": 0.0229,
+    "joy": 0.0207,
+    "disgust": 0.0176,
+    "sadness": 0.017
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "This sounded promising, certainly: Alice turned and came back again.",
+   "mood": "joyful",
+   "intensity": 0.14,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5275,
+    "joy": 0.3893,
+    "surprise": 0.0586,
+    "fear": 0.0089,
+    "anger": 0.0054,
+    "disgust": 0.0054,
+    "sadness": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Keep your temper,” said the Caterpillar.",
+   "mood": "tense",
+   "intensity": 0.49,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6711,
+    "neutral": 0.1805,
+    "disgust": 0.1196,
+    "sadness": 0.0168,
+    "fear": 0.0074,
+    "joy": 0.0024,
+    "surprise": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Is that all?” said Alice, swallowing down her anger as well as she could.",
+   "mood": "tense",
+   "intensity": 0.75,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8276,
+    "neutral": 0.0761,
+    "disgust": 0.058,
+    "surprise": 0.0217,
+    "sadness": 0.0094,
+    "fear": 0.0054,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“No,” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.46,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6413,
+    "disgust": 0.1777,
+    "fear": 0.0656,
+    "sadness": 0.0586,
+    "anger": 0.0458,
+    "surprise": 0.0083,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "Alice thought she might as well wait, as she had nothing else to do, and perhaps after all it might tell her something worth hearing. For some minutes it puffed away without speaking, but at last it unfolded its arms, took the hookah out of its mouth again, and said, “So you think you’re changed, do you?”",
+   "mood": "calm",
+   "intensity": 0.28,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5743,
+    "disgust": 0.2993,
+    "anger": 0.0532,
+    "surprise": 0.0467,
+    "fear": 0.0125,
+    "sadness": 0.0094,
+    "joy": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 28.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“I’m afraid I am, sir,” said Alice; “I can’t remember things as I used—and I don’t keep the same size for ten minutes together!”",
+   "mood": "tense",
+   "intensity": 0.96,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.968,
+    "neutral": 0.0084,
+    "anger": 0.0066,
+    "surprise": 0.0063,
+    "sadness": 0.006,
+    "disgust": 0.0032,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Can’t remember  what  things?” said the Caterpillar.",
+   "mood": "mysterious",
+   "intensity": 0.81,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8594,
+    "neutral": 0.0515,
+    "fear": 0.0284,
+    "sadness": 0.0211,
+    "anger": 0.0186,
+    "disgust": 0.0185,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Well, I’ve tried to say “How doth the little busy bee,” but it all came different!” Alice replied in a very melancholy voice.",
+   "mood": "melancholic",
+   "intensity": 0.96,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9728,
+    "neutral": 0.0137,
+    "surprise": 0.0058,
+    "disgust": 0.0034,
+    "joy": 0.0021,
+    "fear": 0.0015,
+    "anger": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Repeat, ‘ You are old, Father William ,’” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.34,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.623,
+    "disgust": 0.2799,
+    "anger": 0.0375,
+    "sadness": 0.0335,
+    "fear": 0.0176,
+    "surprise": 0.0058,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "Alice folded her hands, and began:—",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.407,
+    "fear": 0.2161,
+    "disgust": 0.1723,
+    "anger": 0.1001,
+    "joy": 0.0432,
+    "surprise": 0.0428,
+    "sadness": 0.0186
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“You are old, Father William,” the young man said, “And your hair has become very white; And yet you incessantly stand on your head— Do you think, at your age, it is right?”",
+   "mood": "calm",
+   "intensity": 0.29,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4602,
+    "surprise": 0.1704,
+    "neutral": 0.133,
+    "fear": 0.1151,
+    "anger": 0.0958,
+    "sadness": 0.0194,
+    "joy": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 33.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“In my youth,” Father William replied to his son, “I feared it might injure the brain; But, now that I’m perfectly sure I have none, Why, I do it again and again.”",
+   "mood": "eerie",
+   "intensity": 0.98,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9815,
+    "anger": 0.0043,
+    "neutral": 0.0041,
+    "sadness": 0.0039,
+    "joy": 0.0024,
+    "surprise": 0.002,
+    "disgust": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“You are old,” said the youth, “as I mentioned before, And have grown most uncommonly fat; Yet you turned a back-somersault in at the door— Pray, what is the reason of that?”",
+   "mood": "mysterious",
+   "intensity": 0.39,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5986,
+    "neutral": 0.2067,
+    "disgust": 0.0626,
+    "fear": 0.0439,
+    "anger": 0.0407,
+    "sadness": 0.0398,
+    "joy": 0.0076
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“In my youth,” said the sage, as he shook his grey locks, “I kept all my limbs very supple By the use of this ointment—one shilling the box— Allow me to sell you a couple?”",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.452,
+    "disgust": 0.2346,
+    "fear": 0.1782,
+    "anger": 0.0464,
+    "joy": 0.0405,
+    "surprise": 0.026,
+    "sadness": 0.0223
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“You are old,” said the youth, “and your jaws are too weak For anything tougher than suet; Yet you finished the goose, with the bones and the beak— Pray, how did you manage to do it?”",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.2293,
+    "sadness": 0.1956,
+    "surprise": 0.1884,
+    "anger": 0.1624,
+    "neutral": 0.1391,
+    "fear": 0.0777,
+    "joy": 0.0074
+   },
+   "stats": {
+    "avgSentenceLength": 36.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“In my youth,” said his father, “I took to the law, And argued each case with my wife; And the muscular strength, which it gave to my jaw, Has lasted the rest of my life.”",
+   "mood": "calm",
+   "intensity": 0.26,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.483,
+    "disgust": 0.2264,
+    "fear": 0.1024,
+    "sadness": 0.0756,
+    "anger": 0.0729,
+    "joy": 0.0337,
+    "surprise": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“You are old,” said the youth, “one would hardly suppose That your eye was as steady as ever; Yet you balanced an eel on the end of your nose— What made you so awfully clever?”",
+   "mood": "mysterious",
+   "intensity": 0.21,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4457,
+    "disgust": 0.2402,
+    "neutral": 0.2118,
+    "anger": 0.0423,
+    "fear": 0.0281,
+    "joy": 0.0185,
+    "sadness": 0.0133
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“I have answered three questions, and that is enough,” Said his father; “don’t give yourself airs! Do you think I can listen all day to such stuff? Be off, or I’ll kick you down stairs!”",
+   "mood": "tense",
+   "intensity": 0.58,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.714,
+    "fear": 0.1388,
+    "neutral": 0.0588,
+    "disgust": 0.0581,
+    "surprise": 0.012,
+    "sadness": 0.0114,
+    "joy": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 11.7,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“That is not said right,” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4115,
+    "neutral": 0.3491,
+    "anger": 0.1385,
+    "sadness": 0.0632,
+    "fear": 0.0322,
+    "surprise": 0.0042,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Not  quite  right, I’m afraid,” said Alice, timidly; “some of the words have got altered.”",
+   "mood": "eerie",
+   "intensity": 0.99,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9906,
+    "neutral": 0.0029,
+    "sadness": 0.0024,
+    "joy": 0.0014,
+    "surprise": 0.0012,
+    "anger": 0.0009,
+    "disgust": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“It is wrong from beginning to end,” said the Caterpillar decidedly, and there was silence for some minutes.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3439,
+    "neutral": 0.2304,
+    "fear": 0.228,
+    "anger": 0.1197,
+    "sadness": 0.0693,
+    "surprise": 0.007,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "The Caterpillar was the first to speak.",
+   "mood": "calm",
+   "intensity": 0.33,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.515,
+    "joy": 0.1821,
+    "surprise": 0.1722,
+    "fear": 0.0804,
+    "disgust": 0.0371,
+    "anger": 0.0092,
+    "sadness": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“What size do you want to be?” it asked.",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8318,
+    "anger": 0.0456,
+    "disgust": 0.0431,
+    "surprise": 0.04,
+    "fear": 0.0291,
+    "sadness": 0.0075,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Oh, I’m not particular as to size,” Alice hastily replied; “only one doesn’t like changing so often, you know.”",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.889,
+    "disgust": 0.0589,
+    "surprise": 0.0225,
+    "anger": 0.0135,
+    "sadness": 0.008,
+    "fear": 0.005,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“I  don’t  know,” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4571,
+    "surprise": 0.2728,
+    "fear": 0.1311,
+    "sadness": 0.0672,
+    "disgust": 0.0366,
+    "anger": 0.0269,
+    "joy": 0.0083
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "Alice said nothing: she had never been so much contradicted in her life before, and she felt that she was losing her temper.",
+   "mood": "melancholic",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.3164,
+    "anger": 0.2927,
+    "disgust": 0.2414,
+    "neutral": 0.1278,
+    "fear": 0.0149,
+    "joy": 0.0039,
+    "surprise": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Are you content now?” said the Caterpillar.",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4915,
+    "surprise": 0.3276,
+    "anger": 0.0828,
+    "disgust": 0.0789,
+    "joy": 0.0078,
+    "fear": 0.0057,
+    "sadness": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“Well, I should like to be a  little  larger, sir, if you wouldn’t mind,” said Alice: “three inches is such a wretched height to be.”",
+   "mood": "calm",
+   "intensity": 0.47,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6346,
+    "fear": 0.1646,
+    "sadness": 0.1244,
+    "neutral": 0.055,
+    "anger": 0.0118,
+    "surprise": 0.0051,
+    "joy": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“It is a very good height indeed!” said the Caterpillar angrily, rearing itself upright as it spoke (it was exactly three inches high).",
+   "mood": "tense",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9458,
+    "neutral": 0.0257,
+    "disgust": 0.0152,
+    "surprise": 0.0062,
+    "fear": 0.0036,
+    "joy": 0.0019,
+    "sadness": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "“But I’m not used to it!” pleaded poor Alice in a piteous tone. And she thought of herself, “I wish the creatures wouldn’t be so easily offended!”",
+   "mood": "tense",
+   "intensity": 0.33,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5952,
+    "disgust": 0.2617,
+    "neutral": 0.0589,
+    "sadness": 0.0457,
+    "surprise": 0.019,
+    "fear": 0.0144,
+    "joy": 0.0051
+   },
+   "stats": {
+    "avgSentenceLength": 13.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“You’ll get used to it in time,” said the Caterpillar; and it put the hookah into its mouth and began smoking again.",
+   "mood": "calm",
+   "intensity": 0.68,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8121,
+    "disgust": 0.1351,
+    "anger": 0.0209,
+    "fear": 0.009,
+    "sadness": 0.0087,
+    "surprise": 0.0078,
+    "joy": 0.0065
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 67,
+   "text": "This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of its mouth and yawned once or twice, and shook itself. Then it got down off the mushroom, and crawled away in the grass, merely remarking as it went, “One side will make you grow taller, and the other side will make you grow shorter.”",
+   "mood": "calm",
+   "intensity": 0.45,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6851,
+    "disgust": 0.2334,
+    "fear": 0.0404,
+    "anger": 0.0164,
+    "surprise": 0.0106,
+    "sadness": 0.0096,
+    "joy": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 22.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“One side of  what?  The other side of  what? ” thought Alice to herself.",
+   "mood": "mysterious",
+   "intensity": 0.11,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4511,
+    "neutral": 0.34,
+    "fear": 0.1372,
+    "anger": 0.0259,
+    "disgust": 0.021,
+    "sadness": 0.0149,
+    "joy": 0.0098
+   },
+   "stats": {
+    "avgSentenceLength": 4.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Of the mushroom,” said the Caterpillar, just as if she had asked it aloud; and in another moment it was out of sight.",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.573,
+    "neutral": 0.1711,
+    "fear": 0.1323,
+    "surprise": 0.0571,
+    "anger": 0.053,
+    "sadness": 0.0094,
+    "joy": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 60,
+   "text": "Alice remained looking thoughtfully at the mushroom for a minute, trying to make out which were the two sides of it; and as it was perfectly round, she found this a very difficult question. However, at last she stretched her arms round it as far as they would go, and broke off a bit of the edge with each hand.",
+   "mood": "calm",
+   "intensity": 0.3,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4804,
+    "fear": 0.1853,
+    "disgust": 0.1532,
+    "surprise": 0.0761,
+    "anger": 0.055,
+    "sadness": 0.0252,
+    "joy": 0.0248
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "“And now which is which?” she said to herself, and nibbled a little of the right-hand bit to try the effect: the next moment she felt a violent blow underneath her chin: it had struck her foot!",
+   "mood": "tense",
+   "intensity": 0.84,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.896,
+    "fear": 0.0552,
+    "disgust": 0.0383,
+    "surprise": 0.004,
+    "neutral": 0.0032,
+    "sadness": 0.0024,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 37.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 75,
+   "text": "She was a good deal frightened by this very sudden change, but she felt that there was no time to be lost, as she was shrinking rapidly; so she set to work at once to eat some of the other bit. Her chin was pressed so closely against her foot, that there was hardly room to open her mouth; but she did it at last, and managed to swallow a morsel of the lefthand bit.",
+   "mood": "eerie",
+   "intensity": 0.98,
+   "pacing": "slow",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.9827,
+    "neutral": 0.0055,
+    "disgust": 0.0043,
+    "surprise": 0.0025,
+    "anger": 0.0019,
+    "sadness": 0.0018,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 37.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "text",
+   "wordCount": 64,
+   "text": "“Come, my head’s free at last!” said Alice in a tone of delight, which changed into alarm in another moment, when she found that her shoulders were nowhere to be found: all she could see, when she looked down, was an immense length of neck, which seemed to rise like a stalk out of a sea of green leaves that lay far below her.",
+   "mood": "eerie",
+   "intensity": 0.61,
+   "pacing": "slow",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "fear": 0.707,
+    "neutral": 0.0921,
+    "joy": 0.0646,
+    "anger": 0.0626,
+    "surprise": 0.0524,
+    "sadness": 0.0142,
+    "disgust": 0.0071
+   },
+   "stats": {
+    "avgSentenceLength": 64.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "“What  can  all that green stuff be?” said Alice. “And where  have  my shoulders got to? And oh, my poor hands, how is it I can’t see you?” She was moving them about as she spoke, but no result seemed to follow, except a little shaking among the distant green leaves.",
+   "mood": "tense",
+   "intensity": 0.76,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8488,
+    "surprise": 0.0924,
+    "sadness": 0.0173,
+    "disgust": 0.0159,
+    "neutral": 0.0155,
+    "anger": 0.0085,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 108,
+   "text": "As there seemed to be no chance of getting her hands up to her head, she tried to get her head down to them, and was delighted to find that her neck would bend about easily in any direction, like a serpent. She had just succeeded in curving it down into a graceful zigzag, and was going to dive in among the leaves, which she found to be nothing but the tops of the trees under which she had been wandering, when a sharp hiss made her draw back in a hurry: a large pigeon had flown into her face, and was beating her violently with its wings.",
+   "mood": "tense",
+   "intensity": 0.33,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5846,
+    "disgust": 0.2539,
+    "fear": 0.1161,
+    "neutral": 0.018,
+    "joy": 0.0137,
+    "surprise": 0.0088,
+    "sadness": 0.0049
+   },
+   "stats": {
+    "avgSentenceLength": 54.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Serpent!” screamed the Pigeon.",
+   "mood": "tense",
+   "intensity": 0.38,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5743,
+    "neutral": 0.1903,
+    "fear": 0.0921,
+    "disgust": 0.0827,
+    "surprise": 0.0376,
+    "joy": 0.0147,
+    "sadness": 0.0084
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“I’m  not  a serpent!” said Alice indignantly. “Let me alone!”",
+   "mood": "tense",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7934,
+    "fear": 0.1705,
+    "disgust": 0.014,
+    "sadness": 0.0107,
+    "neutral": 0.0051,
+    "joy": 0.0032,
+    "surprise": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“Serpent, I say again!” repeated the Pigeon, but in a more subdued tone, and added with a kind of sob, “I’ve tried every way, and nothing seems to suit them!”",
+   "mood": "melancholic",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4224,
+    "neutral": 0.1801,
+    "disgust": 0.17,
+    "anger": 0.142,
+    "fear": 0.0537,
+    "surprise": 0.0242,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“I haven’t the least idea what you’re talking about,” said Alice.",
+   "mood": "mysterious",
+   "intensity": 0.27,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5502,
+    "neutral": 0.2784,
+    "disgust": 0.1068,
+    "anger": 0.0473,
+    "sadness": 0.0077,
+    "fear": 0.0058,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "“I’ve tried the roots of trees, and I’ve tried banks, and I’ve tried hedges,” the Pigeon went on, without attending to her; “but those serpents! There’s no pleasing them!”",
+   "mood": "tense",
+   "intensity": 0.41,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6629,
+    "anger": 0.2528,
+    "neutral": 0.0288,
+    "sadness": 0.0231,
+    "surprise": 0.0169,
+    "fear": 0.0122,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 14.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "Alice was more and more puzzled, but she thought there was no use in saying anything more till the Pigeon had finished.",
+   "mood": "mysterious",
+   "intensity": 0.61,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7744,
+    "neutral": 0.1688,
+    "anger": 0.025,
+    "sadness": 0.0115,
+    "disgust": 0.0095,
+    "fear": 0.0086,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“As if it wasn’t trouble enough hatching the eggs,” said the Pigeon; “but I must be on the look-out for serpents night and day! Why, I haven’t had a wink of sleep these three weeks!”",
+   "mood": "mysterious",
+   "intensity": 0.58,
+   "pacing": "fast",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "surprise": 0.6673,
+    "neutral": 0.0886,
+    "disgust": 0.0699,
+    "sadness": 0.0672,
+    "anger": 0.0659,
+    "fear": 0.0362,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 17.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“I’m very sorry you’ve been annoyed,” said Alice, who was beginning to see its meaning.",
+   "mood": "melancholic",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4276,
+    "neutral": 0.302,
+    "surprise": 0.1348,
+    "anger": 0.066,
+    "disgust": 0.0396,
+    "joy": 0.0217,
+    "fear": 0.0082
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "“And just as I’d taken the highest tree in the wood,” continued the Pigeon, raising its voice to a shriek, “and just as I was thinking I should be free of them at last, they must needs come wriggling down from the sky! Ugh, Serpent!”",
+   "mood": "tense",
+   "intensity": 0.84,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.8725,
+    "anger": 0.0354,
+    "fear": 0.0344,
+    "sadness": 0.034,
+    "neutral": 0.0135,
+    "surprise": 0.0089,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 22.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“But I’m  not  a serpent, I tell you!” said Alice. “I’m a—I’m a—”",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.2731,
+    "surprise": 0.2068,
+    "fear": 0.2003,
+    "neutral": 0.1694,
+    "disgust": 0.0752,
+    "joy": 0.0516,
+    "sadness": 0.0236
+   },
+   "stats": {
+    "avgSentenceLength": 6.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Well!  What  are you?” said the Pigeon. “I can see you’re trying to invent something!”",
+   "mood": "mysterious",
+   "intensity": 0.73,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.816,
+    "anger": 0.0858,
+    "neutral": 0.0346,
+    "disgust": 0.0249,
+    "joy": 0.0204,
+    "fear": 0.011,
+    "sadness": 0.0074
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I—I’m a little girl,” said Alice, rather doubtfully, as she remembered the number of changes she had gone through that day.",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3758,
+    "fear": 0.3023,
+    "neutral": 0.2627,
+    "disgust": 0.0237,
+    "sadness": 0.0165,
+    "anger": 0.0103,
+    "joy": 0.0088
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "“A likely story indeed!” said the Pigeon in a tone of the deepest contempt. “I’ve seen a good many little girls in my time, but never one  with such a neck as that! No, no! You’re a serpent; and there’s no use denying it. I suppose you’ll be telling me next that you never tasted an egg!”",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5878,
+    "anger": 0.3691,
+    "neutral": 0.0222,
+    "surprise": 0.0075,
+    "fear": 0.0069,
+    "sadness": 0.0052,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 11.4,
+    "exclaimQuestionRate": 0.8,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“I  have  tasted eggs, certainly,” said Alice, who was a very truthful child; “but little girls eat eggs quite as much as serpents do, you know.”",
+   "mood": "calm",
+   "intensity": 0.66,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7474,
+    "joy": 0.0895,
+    "disgust": 0.0667,
+    "surprise": 0.0496,
+    "sadness": 0.0292,
+    "fear": 0.0097,
+    "anger": 0.0078
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“I don’t believe it,” said the Pigeon; “but if they do, why then they’re a kind of serpent, that’s all I can say.”",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.449,
+    "surprise": 0.3943,
+    "anger": 0.0673,
+    "disgust": 0.0593,
+    "fear": 0.0224,
+    "sadness": 0.004,
+    "joy": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "This was such a new idea to Alice, that she was quite silent for a minute or two, which gave the Pigeon the opportunity of adding, “You’re looking for eggs, I know  that  well enough; and what does it matter to me whether you’re a little girl or a serpent?”",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8867,
+    "disgust": 0.0526,
+    "surprise": 0.0211,
+    "anger": 0.0152,
+    "fear": 0.0137,
+    "sadness": 0.0055,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 50.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“It matters a good deal to  me ,” said Alice hastily; “but I’m not looking for eggs, as it happens; and if I was, I shouldn’t want yours : I don’t like them raw.”",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4082,
+    "disgust": 0.3854,
+    "anger": 0.0906,
+    "sadness": 0.0624,
+    "fear": 0.0371,
+    "joy": 0.0127,
+    "surprise": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 34.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 102,
+   "text": "“Well, be off, then!” said the Pigeon in a sulky tone, as it settled down again into its nest. Alice crouched down among the trees as well as she could, for her neck kept getting entangled among the branches, and every now and then she had to stop and untwist it. After a while she remembered that she still held the pieces of mushroom in her hands, and she set to work very carefully, nibbling first at one and then at the other, and growing sometimes taller and sometimes shorter, until she had succeeded in bringing herself down to her usual height.",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3993,
+    "disgust": 0.3716,
+    "neutral": 0.1024,
+    "fear": 0.0624,
+    "sadness": 0.0557,
+    "surprise": 0.0058,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 34.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 160,
+   "text": "It was so long since she had been anything near the right size, that it felt quite strange at first; but she got used to it in a few minutes, and began talking to herself, as usual. “Come, there’s half my plan done now! How puzzling all these changes are! I’m never sure what I’m going to be, from one minute to another! However, I’ve got back to my right size: the next thing is, to get into that beautiful garden—how is  that to be done, I wonder?” As she said this, she came suddenly upon an open place, with a little house in it about four feet high. “Whoever lives there,” thought Alice, “it’ll never do to come upon them this  size: why, I should frighten them out of their wits!” So she began nibbling at the righthand bit again, and did not venture to go near the house till she had brought herself down to nine inches high.",
+   "mood": "mysterious",
+   "intensity": 0.53,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "garden"
+   ],
+   "emotions": {
+    "surprise": 0.74,
+    "fear": 0.207,
+    "neutral": 0.0171,
+    "anger": 0.0148,
+    "disgust": 0.0142,
+    "sadness": 0.0035,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 26.7,
+    "exclaimQuestionRate": 0.83,
+    "dialogueRate": 1.0
+   }
+  }
+ ]
+}

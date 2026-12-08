@@ -1,0 +1,1829 @@
+{
+ "bookId": 345,
+ "title": "Dracula",
+ "chapter": 9,
+ "source": "345-9.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:17:47+00:00"
+ },
+ "totalWords": 5927,
+ "moodCounts": {
+  "calm": 31,
+  "eerie": 14,
+  "melancholic": 11,
+  "joyful": 8,
+  "tense": 2,
+  "mysterious": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“ Buda-Pesth, 24 August.",
+   "mood": "calm",
+   "intensity": 0.23,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4968,
+    "joy": 0.2659,
+    "surprise": 0.0861,
+    "sadness": 0.0764,
+    "fear": 0.0348,
+    "anger": 0.0207,
+    "disgust": 0.0191
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“My dearest Lucy,",
+   "mood": "melancholic",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6975,
+    "joy": 0.1563,
+    "neutral": 0.0949,
+    "surprise": 0.0378,
+    "fear": 0.0055,
+    "disgust": 0.0046,
+    "anger": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 422,
+   "text": "“I know you will be anxious to hear all that has happened since we parted at the railway station at Whitby. Well, my dear, I got to Hull all right, and caught the boat to Hamburg, and then the train on here. I feel that I can hardly recall anything of the journey, except that I knew I was coming to Jonathan, and, that as I should have to do some nursing, I had better get all the sleep I could.... I found my dear one, oh, so thin and pale and weak-looking. All the resolution has gone out of his dear eyes, and that quiet dignity which I told you was in his face has vanished. He is only a wreck of himself, and he does not remember anything that has happened to him for a long time past. At least, he wants me to believe so, and I shall never ask. He has had some terrible shock, and I fear it might tax his poor brain if he were to try to recall it. Sister Agatha, who is a good creature and a born nurse, tells me that he raved of dreadful things whilst he was off his head. I wanted her to tell me what they were; but she would only cross herself, and say she would never tell; that the ravings of the sick were the secrets of God, and that if a nurse through her vocation should hear them, she should respect her trust. She is a sweet, good soul, and the next day, when she saw I was troubled, she opened up the subject again, and after saying that she could never mention what my poor dear raved about, added: ‘I can tell you this much, my dear: that it was not about anything which he has done wrong himself; and you, as his wife to be, have no cause to be concerned. He has not forgotten you or what he owes to you. His fear was of great and terrible things, which no mortal can treat of.’ I do believe the dear soul thought I might be jealous lest my poor dear should have fallen in love with any other girl. The idea of my  being jealous about Jonathan! And yet, my dear, let me whisper, I felt a thrill of joy through me when I  knew  that no other woman was a cause of trouble. I am now sitting by his bedside, where I can see his face while he sleeps. He is waking!...",
+   "mood": "eerie",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9492,
+    "sadness": 0.0166,
+    "disgust": 0.0084,
+    "neutral": 0.0081,
+    "joy": 0.0075,
+    "surprise": 0.007,
+    "anger": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 24.8,
+    "exclaimQuestionRate": 0.12,
+    "dialogueRate": 0.06
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 112,
+   "text": "“When he woke he asked me for his coat, as he wanted to get something from the pocket; I asked Sister Agatha, and she brought all his things. I saw that amongst them was his note-book, and was going to ask him to let me look at itfor I knew then that I might find some clue to his troublebut I suppose he must have seen my wish in my eyes, for he sent me over to the window, saying he wanted to be quite alone for a moment. Then he called me back, and when I came he had his hand over the note-book, and he said to me very solemnly:",
+   "mood": "melancholic",
+   "intensity": 0.08,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4494,
+    "fear": 0.3685,
+    "neutral": 0.0845,
+    "disgust": 0.0462,
+    "anger": 0.0275,
+    "joy": 0.0155,
+    "surprise": 0.0083
+   },
+   "stats": {
+    "avgSentenceLength": 37.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 220,
+   "text": "“‘Wilhelmina’I knew then that he was in deadly earnest, for he has never called me by that name since he asked me to marry him‘you know, dear, my ideas of the trust between husband and wife: there should be no secret, no concealment. I have had a great shock, and when I try to think of what it is I feel my head spin round, and I do not know if it was all real or the dreaming of a madman. You know I have had brain fever, and that is to be mad. The secret is here, and I do not want to know it. I want to take up my life here, with our marriage.’ For, my dear, we had decided to be married as soon as the formalities are complete. ‘Are you willing, Wilhelmina, to share my ignorance? Here is the book. Take it and keep it, read it if you will, but never let me know; unless, indeed, some solemn duty should come upon me to go back to the bitter hours, asleep or awake, sane or mad, recorded here.’ He fell back exhausted, and I put the book under his pillow, and kissed him. I have asked Sister Agatha to beg the Superior to let our wedding be this afternoon, and am waiting her reply....",
+   "mood": "eerie",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8408,
+    "surprise": 0.0622,
+    "anger": 0.0619,
+    "neutral": 0.014,
+    "sadness": 0.0107,
+    "disgust": 0.0074,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 24.4,
+    "exclaimQuestionRate": 0.11,
+    "dialogueRate": 0.11
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“She has come and told me that the chaplain of the English mission church has been sent for. We are to be married in an hour, or as soon after as Jonathan awakes....",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [
+    "church"
+   ],
+   "emotions": {
+    "neutral": 0.6253,
+    "joy": 0.229,
+    "surprise": 0.0905,
+    "sadness": 0.0309,
+    "fear": 0.0119,
+    "anger": 0.0077,
+    "disgust": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 16.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 320,
+   "text": "“Lucy, the time has come and gone. I feel very solemn, but very, very happy. Jonathan woke a little after the hour, and all was ready, and he sat up in bed, propped up with pillows. He answered his ‘I will’ firmly and strongly. I could hardly speak; my heart was so full that even those words seemed to choke me. The dear sisters were so kind. Please God, I shall never, never forget them, nor the grave and sweet responsibilities I have taken upon me. I must tell you of my wedding present. When the chaplain and the sisters had left me alone with my husbandoh, Lucy, it is the first time I have written the words ‘my husband’left me alone with my husband, I took the book from under his pillow, and wrapped it up in white paper, and tied it with a little bit of pale blue ribbon which was round my neck, and sealed it over the knot with sealing-wax, and for my seal I used my wedding ring. Then I kissed it and showed it to my husband, and told him that I would keep it so, and then it would be an outward and visible sign for us all our lives that we trusted each other; that I would never open it unless it were for his own dear sake or for the sake of some stern duty. Then he took my hand in his, and oh, Lucy, it was the first time he took  his wife’s  hand, and said that it was the dearest thing in all the wide world, and that he would go through all the past again to win it, if need be. The poor dear meant to have said a part of the past, but he cannot think of time yet, and I shall not wonder if at first he mixes up not only the month, but the year.",
+   "mood": "melancholic",
+   "intensity": 0.9,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9301,
+    "neutral": 0.0311,
+    "joy": 0.0202,
+    "surprise": 0.0079,
+    "disgust": 0.0066,
+    "fear": 0.0028,
+    "anger": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 26.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.08
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 80,
+   "text": "“Well, my dear, what could I say? I could only tell him that I was the happiest woman in all the wide world, and that I had nothing to give him except myself, my life, and my trust, and that with these went my love and duty for all the days of my life. And, my dear, when he kissed me, and drew me to him with his poor weak hands, it was like a very solemn pledge between us....",
+   "mood": "joyful",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9253,
+    "neutral": 0.0299,
+    "sadness": 0.019,
+    "disgust": 0.018,
+    "anger": 0.0033,
+    "surprise": 0.0033,
+    "fear": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 26.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 173,
+   "text": "“Lucy dear, do you know why I tell you all this? It is not only because it is all sweet to me, but because you have been, and are, very dear to me. It was my privilege to be your friend and guide when you came from the schoolroom to prepare for the world of life. I want you to see now, and with the eyes of a very happy wife, whither duty has led me; so that in your own married life you too may be all happy as I am. My dear, please Almighty God, your life may be all it promises: a long day of sunshine, with no harsh wind, no forgetting duty, no distrust. I must not wish you no pain, for that can never be; but I do hope you will be always  as happy as I am  now . Good-bye, my dear. I shall post this at once, and, perhaps, write you very soon again. I must stop, for Jonathan is wakingI must attend to my husband!",
+   "mood": "joyful",
+   "intensity": 0.71,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8262,
+    "neutral": 0.1135,
+    "sadness": 0.0293,
+    "anger": 0.0123,
+    "surprise": 0.0089,
+    "fear": 0.0068,
+    "disgust": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 19.2,
+    "exclaimQuestionRate": 0.22,
+    "dialogueRate": 0.11
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Your ever-loving",
+   "mood": "calm",
+   "intensity": 0.41,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6683,
+    "joy": 0.2562,
+    "surprise": 0.0251,
+    "anger": 0.0214,
+    "sadness": 0.0142,
+    "disgust": 0.0107,
+    "fear": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "heading",
+   "wordCount": 2,
+   "text": "“MINA HARKER.”"
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "Letter, Lucy Westenra to Mina Harker.",
+   "mood": "melancholic",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3755,
+    "sadness": 0.346,
+    "joy": 0.1484,
+    "surprise": 0.0922,
+    "disgust": 0.0169,
+    "anger": 0.0155,
+    "fear": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“ Whitby, 30 August.",
+   "mood": "calm",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.66,
+    "sadness": 0.123,
+    "surprise": 0.0914,
+    "joy": 0.0797,
+    "anger": 0.018,
+    "fear": 0.0167,
+    "disgust": 0.0112
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“My dearest Mina,",
+   "mood": "melancholic",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6928,
+    "joy": 0.1545,
+    "neutral": 0.0686,
+    "surprise": 0.0613,
+    "fear": 0.0115,
+    "disgust": 0.0068,
+    "anger": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 185,
+   "text": "“Oceans of love and millions of kisses, and may you soon be in your own home with your husband. I wish you could be coming home soon enough to stay with us here. The strong air would soon restore Jonathan; it has quite restored me. I have an appetite like a cormorant, am full of life, and sleep well. You will be glad to know that I have quite given up walking in my sleep. I think I have not stirred out of my bed for a week, that is when I once got into it at night. Arthur says I am getting fat. By the way, I forgot to tell you that Arthur is here. We have such walks and drives, and rides, and rowing, and tennis, and fishing together; and I love him more than ever. He  tells  me that he loves me more, but I doubt that, for at first he told me that he couldn’t love me more than he did then. But this is nonsense. There he is, calling to me. So no more just at present from your loving",
+   "mood": "joyful",
+   "intensity": 0.64,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "ocean"
+   ],
+   "emotions": {
+    "joy": 0.7712,
+    "neutral": 0.1291,
+    "sadness": 0.0663,
+    "surprise": 0.026,
+    "disgust": 0.0029,
+    "anger": 0.0027,
+    "fear": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 14.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.08
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "heading",
+   "wordCount": 1,
+   "text": "“LUCY."
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“P. S.Mother sends her love. She seems better, poor dear. “P. P. S.We are to be married on 28 September.”",
+   "mood": "melancholic",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9628,
+    "neutral": 0.0154,
+    "joy": 0.0069,
+    "disgust": 0.0056,
+    "surprise": 0.0056,
+    "fear": 0.0018,
+    "anger": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 3.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "Dr. Seward’s Diary.",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6993,
+    "disgust": 0.1234,
+    "sadness": 0.0835,
+    "fear": 0.053,
+    "surprise": 0.0236,
+    "anger": 0.0094,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 1.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 167,
+   "text": "20 August. The case of Renfield grows even more interesting. He has now so far quieted that there are spells of cessation from his passion. For the first week after his attack he was perpetually violent. Then one night, just as the moon rose, he grew quiet, and kept murmuring to himself: “Now I can wait; now I can wait.” The attendant came to tell me, so I ran down at once to have a look at him. He was still in the strait-waistcoat and in the padded room, but the suffused look had gone from his face, and his eyes had something of their old pleadingI might almost say, “cringing”softness. I was satisfied with his present condition, and directed him to be relieved. The attendants hesitated, but finally carried out my wishes without protest. It was a strange thing that the patient had humour enough to see their distrust, for, coming close to me, he said in a whisper, all the while looking furtively at them:",
+   "mood": "eerie",
+   "intensity": 0.34,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.5757,
+    "disgust": 0.2308,
+    "neutral": 0.0928,
+    "anger": 0.0688,
+    "sadness": 0.0154,
+    "surprise": 0.0106,
+    "joy": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 18.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.44
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“They think I could hurt you! Fancy  me  hurting  you ! The fools!”",
+   "mood": "melancholic",
+   "intensity": 0.26,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4966,
+    "anger": 0.2348,
+    "joy": 0.0886,
+    "surprise": 0.0839,
+    "neutral": 0.0657,
+    "fear": 0.0165,
+    "disgust": 0.0139
+   },
+   "stats": {
+    "avgSentenceLength": 4.3,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 124,
+   "text": "It was soothing, somehow, to the feelings to find myself dissociated even in the mind of this poor madman from the others; but all the same I do not follow his thought. Am I to take it that I have anything in common with him, so that we are, as it were, to stand together; or has he to gain from me some good so stupendous that my well-being is needful to him? I must find out later on. To-night he will not speak. Even the offer of a kitten or even a full-grown cat will not tempt him. He will only say: “I don’t take any stock in cats. I have more to think of now, and I can wait; I can wait.”",
+   "mood": "calm",
+   "intensity": 0.35,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.5588,
+    "sadness": 0.2128,
+    "disgust": 0.1393,
+    "fear": 0.0409,
+    "joy": 0.0314,
+    "anger": 0.0142,
+    "surprise": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 17.7,
+    "exclaimQuestionRate": 0.14,
+    "dialogueRate": 0.29
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "After a while I left him. The attendant tells me that he was quiet until just before dawn, and that then he began to get uneasy, and at length violent, until at last he fell into a paroxysm which exhausted him so that he swooned into a sort of coma.",
+   "mood": "eerie",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9497,
+    "disgust": 0.0243,
+    "neutral": 0.0121,
+    "sadness": 0.0058,
+    "surprise": 0.0045,
+    "anger": 0.0024,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 81,
+   "text": "... Three nights has the same thing happenedviolent all day then quiet from moonrise to sunrise. I wish I could get some clue to the cause. It would almost seem as if there was some influence which came and went. Happy thought! We shall to-night play sane wits against mad ones. He escaped before without our help; to-night he shall escape with it. We shall give him a chance, and have the men ready to follow in case they are required....",
+   "mood": "calm",
+   "intensity": 0.12,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.3598,
+    "surprise": 0.2419,
+    "joy": 0.2059,
+    "sadness": 0.1645,
+    "anger": 0.0175,
+    "fear": 0.0053,
+    "disgust": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 10.1,
+    "exclaimQuestionRate": 0.12,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 117,
+   "text": "23 August. “The unexpected always happens.” How well Disraeli knew life. Our bird when he found the cage open would not fly, so all our subtle arrangements were for nought. At any rate, we have proved one thing; that the spells of quietness last a reasonable time. We shall in future be able to ease his bonds for a few hours each day. I have given orders to the night attendant merely to shut him in the padded room, when once he is quiet, until an hour before sunrise. The poor soul’s body will enjoy the relief even if his mind cannot appreciate it. Hark! The unexpected again! I am called; the patient has once more escaped.",
+   "mood": "joyful",
+   "intensity": 0.29,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "room"
+   ],
+   "emotions": {
+    "joy": 0.527,
+    "neutral": 0.2365,
+    "sadness": 0.1409,
+    "surprise": 0.075,
+    "disgust": 0.0108,
+    "anger": 0.0076,
+    "fear": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 11.7,
+    "exclaimQuestionRate": 0.2,
+    "dialogueRate": 0.2
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 184,
+   "text": "Later. Another night adventure. Renfield artfully waited until the attendant was entering the room to inspect. Then he dashed out past him and flew down the passage. I sent word for the attendants to follow. Again he went into the grounds of the deserted house, and we found him in the same place, pressed against the old chapel door. When he saw me he became furious, and had not the attendants seized him in time, he would have tried to kill me. As we were holding him a strange thing happened. He suddenly redoubled his efforts, and then as suddenly grew calm. I looked round instinctively, but could see nothing. Then I caught the patient’s eye and followed it, but could trace nothing as it looked into the moonlit sky except a big bat, which was flapping its silent and ghostly way to the west. Bats usually wheel and flit about, but this one seemed to go straight on, as if it knew where it was bound for or had some intention of its own. The patient grew calmer every instant, and presently said:",
+   "mood": "tense",
+   "intensity": 0.72,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "night",
+    "room"
+   ],
+   "emotions": {
+    "anger": 0.8089,
+    "fear": 0.0868,
+    "disgust": 0.0351,
+    "neutral": 0.0327,
+    "surprise": 0.0288,
+    "sadness": 0.0044,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 14.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“You needn’t tie me; I shall go quietly!” Without trouble we came back to the house. I feel there is something ominous in his calm, and shall not forget this night....",
+   "mood": "eerie",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.965,
+    "sadness": 0.011,
+    "neutral": 0.0104,
+    "anger": 0.0059,
+    "surprise": 0.0034,
+    "disgust": 0.0029,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "Lucy Westenra’s Diary",
+   "mood": "calm",
+   "intensity": 0.59,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6952,
+    "sadness": 0.1039,
+    "surprise": 0.0762,
+    "fear": 0.0607,
+    "disgust": 0.0332,
+    "joy": 0.0182,
+    "anger": 0.0126
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 133,
+   "text": "Hillingham, 24 August. I must imitate Mina, and keep writing things down. Then we can have long talks when we do meet. I wonder when it will be. I wish she were with me again, for I feel so unhappy. Last night I seemed to be dreaming again just as I was at Whitby. Perhaps it is the change of air, or getting home again. It is all dark and horrid to me, for I can remember nothing; but I am full of vague fear, and I feel so weak and worn out. When Arthur came to lunch he looked quite grieved when he saw me, and I hadn’t the spirit to try to be cheerful. I wonder if I could sleep in mother’s room to-night. I shall make an excuse and try.",
+   "mood": "melancholic",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "room"
+   ],
+   "emotions": {
+    "sadness": 0.9786,
+    "fear": 0.0084,
+    "neutral": 0.0057,
+    "disgust": 0.003,
+    "surprise": 0.0024,
+    "joy": 0.0011,
+    "anger": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 12.1,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 150,
+   "text": "25 August. Another bad night. Mother did not seem to take to my proposal. She seems not too well herself, and doubtless she fears to worry me. I tried to keep awake, and succeeded for a while; but when the clock struck twelve it waked me from a doze, so I must have been falling asleep. There was a sort of scratching or flapping at the window, but I did not mind it, and as I remember no more, I suppose I must then have fallen asleep. More bad dreams. I wish I could remember them. This morning I am horribly weak. My face is ghastly pale, and my throat pains me. It must be something wrong with my lungs, for I don’t seem ever to get air enough. I shall try to cheer up when Arthur comes, or else I know he will be miserable to see me so.",
+   "mood": "eerie",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.8508,
+    "sadness": 0.1011,
+    "disgust": 0.0261,
+    "neutral": 0.011,
+    "surprise": 0.0059,
+    "anger": 0.0034,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 12.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "Letter, Arthur Holmwood to Dr. Seward.",
+   "mood": "calm",
+   "intensity": 0.42,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6203,
+    "sadness": 0.2001,
+    "surprise": 0.083,
+    "joy": 0.037,
+    "disgust": 0.0269,
+    "anger": 0.0228,
+    "fear": 0.0098
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“ Albemarle Hotel, 31 August.",
+   "mood": "calm",
+   "intensity": 0.61,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7594,
+    "surprise": 0.1509,
+    "sadness": 0.0345,
+    "joy": 0.0338,
+    "fear": 0.0118,
+    "anger": 0.0069,
+    "disgust": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“My dear Jack,",
+   "mood": "calm",
+   "intensity": 0.57,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.669,
+    "sadness": 0.101,
+    "joy": 0.0952,
+    "fear": 0.0583,
+    "surprise": 0.0536,
+    "anger": 0.0128,
+    "disgust": 0.0101
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 237,
+   "text": "“I want you to do me a favour. Lucy is ill; that is, she has no special disease, but she looks awful, and is getting worse every day. I have asked her if there is any cause; I do not dare to ask her mother, for to disturb the poor lady’s mind about her daughter in her present state of health would be fatal. Mrs. Westenra has confided to me that her doom is spokendisease of the heartthough poor Lucy does not know it yet. I am sure that there is something preying on my dear girl’s mind. I am almost distracted when I think of her; to look at her gives me a pang. I told her I should ask you to see her, and though she demurred at firstI know why, old fellowshe finally consented. It will be a painful task for you, I know, old friend, but it is for  her  sake, and I must not hesitate to ask, or you to act. You are to come to lunch at Hillingham to-morrow, two o’clock, so as not to arouse any suspicion in Mrs. Westenra, and after lunch Lucy will take an opportunity of being alone with you. I shall come in for tea, and we can go away together; I am filled with anxiety, and want to consult with you alone as soon as I can after you have seen her. Do not fail!",
+   "mood": "eerie",
+   "intensity": 0.92,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9476,
+    "sadness": 0.027,
+    "anger": 0.0115,
+    "disgust": 0.0069,
+    "neutral": 0.0036,
+    "surprise": 0.0019,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 18.2,
+    "exclaimQuestionRate": 0.08,
+    "dialogueRate": 0.08
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "heading",
+   "wordCount": 1,
+   "text": "“ARTHUR.”"
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "Telegram, Arthur Holmwood to Seward.",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8877,
+    "surprise": 0.0562,
+    "sadness": 0.0201,
+    "joy": 0.017,
+    "fear": 0.0076,
+    "disgust": 0.0058,
+    "anger": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“ 1 September.",
+   "mood": "calm",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8185,
+    "sadness": 0.0698,
+    "surprise": 0.0637,
+    "anger": 0.015,
+    "joy": 0.0132,
+    "fear": 0.0109,
+    "disgust": 0.0089
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Am summoned to see my father, who is worse. Am writing. Write me fully by to-night’s post to Ring. Wire me if necessary.”",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "disgust": 0.3987,
+    "anger": 0.3531,
+    "fear": 0.1822,
+    "sadness": 0.0537,
+    "neutral": 0.0086,
+    "joy": 0.002,
+    "surprise": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 5.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Letter from Dr. Seward to Arthur Holmwood.",
+   "mood": "melancholic",
+   "intensity": 0.0,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3831,
+    "sadness": 0.3829,
+    "surprise": 0.1117,
+    "joy": 0.051,
+    "disgust": 0.0292,
+    "anger": 0.0254,
+    "fear": 0.0166
+   },
+   "stats": {
+    "avgSentenceLength": 3.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“ 2 September.",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8138,
+    "sadness": 0.0786,
+    "surprise": 0.0601,
+    "joy": 0.026,
+    "anger": 0.0092,
+    "fear": 0.0064,
+    "disgust": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“My dear old fellow,",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3628,
+    "disgust": 0.2365,
+    "sadness": 0.1184,
+    "fear": 0.1085,
+    "surprise": 0.0694,
+    "anger": 0.0602,
+    "joy": 0.0442
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 125,
+   "text": "“With regard to Miss Westenra’s health I hasten to let you know at once that in my opinion there is not any functional disturbance or any malady that I know of. At the same time, I am not by any means satisfied with her appearance; she is woefully different from what she was when I saw her last. Of course you must bear in mind that I did not have full opportunity of examination such as I should wish; our very friendship makes a little difficulty which not even medical science or custom can bridge over. I had better tell you exactly what happened, leaving you to draw, in a measure, your own conclusions. I shall then say what I have done and propose doing.",
+   "mood": "calm",
+   "intensity": 0.77,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8242,
+    "sadness": 0.0516,
+    "joy": 0.0471,
+    "disgust": 0.0386,
+    "fear": 0.0159,
+    "anger": 0.0121,
+    "surprise": 0.0105
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.2
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 175,
+   "text": "“I found Miss Westenra in seemingly gay spirits. Her mother was present, and in a few seconds I made up my mind that she was trying all she knew to mislead her mother and prevent her from being anxious. I have no doubt she guesses, if she does not know, what need of caution there is. We lunched alone, and as we all exerted ourselves to be cheerful, we got, as some kind of reward for our labours, some real cheerfulness amongst us. Then Mrs. Westenra went to lie down, and Lucy was left with me. We went into her boudoir, and till we got there her gaiety remained, for the servants were coming and going. As soon as the door was closed, however, the mask fell from her face, and she sank down into a chair with a great sigh, and hid her eyes with her hand. When I saw that her high spirits had failed, I at once took advantage of her reaction to make a diagnosis. She said to me very sweetly:",
+   "mood": "joyful",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.5275,
+    "neutral": 0.3232,
+    "fear": 0.0663,
+    "sadness": 0.0355,
+    "disgust": 0.0253,
+    "anger": 0.013,
+    "surprise": 0.0092
+   },
+   "stats": {
+    "avgSentenceLength": 17.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.1
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 62,
+   "text": "“‘I cannot tell you how I loathe talking about myself.’ I reminded her that a doctor’s confidence was sacred, but that you were grievously anxious about her. She caught on to my meaning at once, and settled that matter in a word. ‘Tell Arthur everything you choose. I do not care for myself, but all for him!’ So I am quite free.",
+   "mood": "eerie",
+   "intensity": 0.59,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7396,
+    "anger": 0.1531,
+    "neutral": 0.0438,
+    "disgust": 0.0341,
+    "joy": 0.0143,
+    "sadness": 0.0129,
+    "surprise": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 502,
+   "text": "“I could easily see that she is somewhat bloodless, but I could not see the usual anæmic signs, and by a chance I was actually able to test the quality of her blood, for in opening a window which was stiff a cord gave way, and she cut her hand slightly with broken glass. It was a slight matter in itself, but it gave me an evident chance, and I secured a few drops of the blood and have analysed them. The qualitative analysis gives a quite normal condition, and shows, I should infer, in itself a vigorous state of health. In other physical matters I was quite satisfied that there is no need for anxiety; but as there must be a cause somewhere, I have come to the conclusion that it must be something mental. She complains of difficulty in breathing satisfactorily at times, and of heavy, lethargic sleep, with dreams that frighten her, but regarding which she can remember nothing. She says that as a child she used to walk in her sleep, and that when in Whitby the habit came back, and that once she walked out in the night and went to East Cliff, where Miss Murray found her; but she assures me that of late the habit has not returned. I am in doubt, and so have done the best thing I know of; I have written to my old friend and master, Professor Van Helsing, of Amsterdam, who knows as much about obscure diseases as any one in the world. I have asked him to come over, and as you told me that all things were to be at your charge, I have mentioned to him who you are and your relations to Miss Westenra. This, my dear fellow, is in obedience to your wishes, for I am only too proud and happy to do anything I can for her. Van Helsing would, I know, do anything for me for a personal reason, so, no matter on what ground he comes, we must accept his wishes. He is a seemingly arbitrary man, but this is because he knows what he is talking about better than any one else. He is a philosopher and a metaphysician, and one of the most advanced scientists of his day; and he has, I believe, an absolutely open mind. This, with an iron nerve, a temper of the ice-brook, an indomitable resolution, self-command, and toleration exalted from virtues to blessings, and the kindliest and truest heart that beatsthese form his equipment for the noble work that he is doing for mankindwork both in theory and practice, for his views are as wide as his all-embracing sympathy. I tell you these facts that you may know why I have such confidence in him. I have asked him to come at once. I shall see Miss Westenra to-morrow again. She is to meet me at the Stores, so that I may not alarm her mother by too early a repetition of my call.",
+   "mood": "eerie",
+   "intensity": 0.44,
+   "pacing": "slow",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.6021,
+    "neutral": 0.1636,
+    "disgust": 0.1282,
+    "sadness": 0.0501,
+    "anger": 0.0352,
+    "surprise": 0.0149,
+    "joy": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 29.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.06
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Yours always,",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6928,
+    "joy": 0.2527,
+    "sadness": 0.0166,
+    "disgust": 0.0157,
+    "anger": 0.0102,
+    "surprise": 0.0078,
+    "fear": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "heading",
+   "wordCount": 2,
+   "text": "“JOHN SEWARD.”"
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "Letter, Abraham Van Helsing, M. D., D. Ph., D. Lit., etc., etc., to Dr. Seward.",
+   "mood": "calm",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8408,
+    "sadness": 0.0615,
+    "disgust": 0.0293,
+    "joy": 0.0253,
+    "surprise": 0.0243,
+    "anger": 0.0105,
+    "fear": 0.0082
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“ 2 September.",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8138,
+    "sadness": 0.0786,
+    "surprise": 0.0601,
+    "joy": 0.026,
+    "anger": 0.0092,
+    "fear": 0.0064,
+    "disgust": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“My good Friend,",
+   "mood": "joyful",
+   "intensity": 0.83,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.898,
+    "neutral": 0.0682,
+    "sadness": 0.0163,
+    "surprise": 0.0105,
+    "anger": 0.0027,
+    "disgust": 0.0025,
+    "fear": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "text",
+   "wordCount": 200,
+   "text": "“When I have received your letter I am already coming to you. By good fortune I can leave just at once, without wrong to any of those who have trusted me. Were fortune other, then it were bad for those who have trusted, for I come to my friend when he call me to aid those he holds dear. Tell your friend that when that time you suck from my wound so swiftly the poison of the gangrene from that knife that our other friend, too nervous, let slip, you did more for him when he wants my aids and you call for them than all his great fortune could do. But it is pleasure added to do for him, your friend; it is to you that I come. Have then rooms for me at the Great Eastern Hotel, so that I may be near to hand, and please it so arrange that we may see the young lady not too late on to-morrow, for it is likely that I may have to return here that night. But if need be I shall come again in three days, and stay longer if it must. Till then good-bye, my friend John.",
+   "mood": "eerie",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [
+    "night",
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.7694,
+    "neutral": 0.0994,
+    "anger": 0.0405,
+    "disgust": 0.0393,
+    "sadness": 0.0236,
+    "joy": 0.0206,
+    "surprise": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.12
+   }
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "heading",
+   "wordCount": 2,
+   "text": "“VAN HELSING.”"
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Letter, Dr. Seward to Hon. Arthur Holmwood.",
+   "mood": "melancholic",
+   "intensity": 0.12,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4594,
+    "sadness": 0.3433,
+    "surprise": 0.0884,
+    "joy": 0.0542,
+    "disgust": 0.029,
+    "anger": 0.02,
+    "fear": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 2.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“ 3 September.",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8167,
+    "sadness": 0.0756,
+    "surprise": 0.0646,
+    "joy": 0.0211,
+    "anger": 0.0096,
+    "fear": 0.0067,
+    "disgust": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“My dear Art,",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4421,
+    "sadness": 0.2017,
+    "surprise": 0.1997,
+    "joy": 0.0641,
+    "fear": 0.0401,
+    "disgust": 0.0305,
+    "anger": 0.0217
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 281,
+   "text": "“Van Helsing has come and gone. He came on with me to Hillingham, and found that, by Lucy’s discretion, her mother was lunching out, so that we were alone with her. Van Helsing made a very careful examination of the patient. He is to report to me, and I shall advise you, for of course I was not present all the time. He is, I fear, much concerned, but says he must think. When I told him of our friendship and how you trust to me in the matter, he said: ‘You must tell him all you think. Tell him what I think, if you can guess it, if you will. Nay, I am not jesting. This is no jest, but life and death, perhaps more.’ I asked what he meant by that, for he was very serious. This was when we had come back to town, and he was having a cup of tea before starting on his return to Amsterdam. He would not give me any further clue. You must not be angry with me, Art, because his very reticence means that all his brains are working for her good. He will speak plainly enough when the time comes, be sure. So I told him I would simply write an account of our visit, just as if I were doing a descriptive special article for The Daily Telegraph . He seemed not to notice, but remarked that the smuts in London were not quite so bad as they used to be when he was a student here. I am to get his report to-morrow if he can possibly make it. In any case I am to have a letter.",
+   "mood": "eerie",
+   "intensity": 0.82,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8824,
+    "neutral": 0.0616,
+    "anger": 0.022,
+    "disgust": 0.0143,
+    "sadness": 0.0141,
+    "surprise": 0.0035,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 16.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.06
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 141,
+   "text": "“Well, as to the visit. Lucy was more cheerful than on the day I first saw her, and certainly looked better. She had lost something of the ghastly look that so upset you, and her breathing was normal. She was very sweet to the professor (as she always is), and tried to make him feel at ease; though I could see that the poor girl was making a hard struggle for it. I believe Van Helsing saw it, too, for I saw the quick look under his bushy brows that I knew of old. Then he began to chat of all things except ourselves and diseases and with such an infinite geniality that I could see poor Lucy’s pretense of animation merge into reality. Then, without any seeming change, he brought the conversation gently round to his visit, and suavely said:",
+   "mood": "joyful",
+   "intensity": 0.36,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.5514,
+    "neutral": 0.1935,
+    "disgust": 0.0944,
+    "fear": 0.0892,
+    "sadness": 0.0591,
+    "anger": 0.0075,
+    "surprise": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 20.1,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.14
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 384,
+   "text": "“‘My dear young miss, I have the so great pleasure because you are so much beloved. That is much, my dear, ever were there that which I do not see. They told me you were down in the spirit, and that you were of a ghastly pale. To them I say: “Pouf!”’ And he snapped his fingers at me and went on: ‘But you and I shall show them how wrong they are. How can he’and he pointed at me with the same look and gesture as that with which once he pointed me out to his class, on, or rather after, a particular occasion which he never fails to remind me of‘know anything of a young ladies? He has his madmans to play with, and to bring them back to happiness, and to those that love them. It is much to do, and, oh, but there are rewards, in that we can bestow such happiness. But the young ladies! He has no wife nor daughter, and the young do not tell themselves to the young, but to the old, like me, who have known so many sorrows and the causes of them. So, my dear, we will send him away to smoke the cigarette in the garden, whiles you and I have little talk all to ourselves.’ I took the hint, and strolled about, and presently the professor came to the window and called me in. He looked grave, but said: ‘I have made careful examination, but there is no functional cause. With you I agree that there has been much blood lost; it has been, but is not. But the conditions of her are in no way anæmic. I have asked her to send me her maid, that I may ask just one or two question, that so I may not chance to miss nothing. I know well what she will say. And yet there is cause; there is always cause for everything. I must go back home and think. You must send to me the telegram every day; and if there be cause I shall come again. The diseasefor not to be all well is a diseaseinterest me, and the sweet young dear, she interest me too. She charm me, and for her, if not for you or disease, I come.’",
+   "mood": "eerie",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "fear": 0.9071,
+    "anger": 0.049,
+    "disgust": 0.0166,
+    "sadness": 0.0099,
+    "surprise": 0.0095,
+    "neutral": 0.0053,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 19.2,
+    "exclaimQuestionRate": 0.15,
+    "dialogueRate": 0.15
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 108,
+   "text": "“As I tell you, he would not say a word more, even when we were alone. And so now, Art, you know all I know. I shall keep stern watch. I trust your poor father is rallying. It must be a terrible thing to you, my dear old fellow, to be placed in such a position between two people who are both so dear to you. I know your idea of duty to your father, and you are right to stick to it; but, if need be, I shall send you word to come at once to Lucy; so do not be over-anxious unless you hear from me.”",
+   "mood": "eerie",
+   "intensity": 0.91,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9407,
+    "disgust": 0.0322,
+    "anger": 0.0099,
+    "neutral": 0.0073,
+    "sadness": 0.007,
+    "surprise": 0.002,
+    "joy": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "Dr. Seward’s Diary.",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6993,
+    "disgust": 0.1234,
+    "sadness": 0.0835,
+    "fear": 0.053,
+    "surprise": 0.0236,
+    "anger": 0.0094,
+    "joy": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 1.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 203,
+   "text": "4 September. Zoöphagous patient still keeps up our interest in him. He had only one outburst and that was yesterday at an unusual time. Just before the stroke of noon he began to grow restless. The attendant knew the symptoms, and at once summoned aid. Fortunately the men came at a run, and were just in time, for at the stroke of noon he became so violent that it took all their strength to hold him. In about five minutes, however, he began to get more and more quiet, and finally sank into a sort of melancholy, in which state he has remained up to now. The attendant tells me that his screams whilst in the paroxysm were really appalling; I found my hands full when I got in, attending to some of the other patients who were frightened by him. Indeed, I can quite understand the effect, for the sounds disturbed even me, though I was some distance away. It is now after the dinner-hour of the asylum, and as yet my patient sits in a corner brooding, with a dull, sullen, woe-begone look in his face, which seems rather to indicate than to show something directly. I cannot quite understand it.",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.3731,
+    "disgust": 0.3128,
+    "sadness": 0.1723,
+    "neutral": 0.1098,
+    "surprise": 0.0151,
+    "anger": 0.0149,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 18.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 214,
+   "text": "Later. Another change in my patient. At five o’clock I looked in on him, and found him seemingly as happy and contented as he used to be. He was catching flies and eating them, and was keeping note of his capture by making nail-marks on the edge of the door between the ridges of padding. When he saw me, he came over and apologised for his bad conduct, and asked me in a very humble, cringing way to be led back to his own room and to have his note-book again. I thought it well to humour him: so he is back in his room with the window open. He has the sugar of his tea spread out on the window-sill, and is reaping quite a harvest of flies. He is not now eating them, but putting them into a box, as of old, and is already examining the corners of his room to find a spider. I tried to get him to talk about the past few days, for any clue to his thoughts would be of immense help to me; but he would not rise. For a moment or two he looked very sad, and said in a sort of far-away voice, as though saying it rather to himself than to me:",
+   "mood": "melancholic",
+   "intensity": 0.71,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "sadness": 0.8025,
+    "neutral": 0.0931,
+    "joy": 0.0493,
+    "disgust": 0.04,
+    "surprise": 0.0101,
+    "anger": 0.0033,
+    "fear": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 21.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 54,
+   "text": "“All over! all over! He has deserted me. No hope for me now unless I do it for myself!” Then suddenly turning to me in a resolute way, he said: “Doctor, won’t you be very good to me and let me have a little more sugar? I think it would be good for me.”",
+   "mood": "tense",
+   "intensity": 0.76,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8266,
+    "fear": 0.0702,
+    "disgust": 0.0483,
+    "sadness": 0.021,
+    "surprise": 0.0169,
+    "neutral": 0.0121,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 10.8,
+    "exclaimQuestionRate": 0.8,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“And the flies?” I said.",
+   "mood": "mysterious",
+   "intensity": 0.33,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5631,
+    "neutral": 0.2343,
+    "disgust": 0.12,
+    "anger": 0.0576,
+    "fear": 0.0126,
+    "sadness": 0.0066,
+    "joy": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 58,
+   "text": "“Yes! The flies like it, too, and I like the flies; therefore I like it.” And there are people who know so little as to think that madmen do not argue. I procured him a double supply, and left him as happy a man as, I suppose, any in the world. I wish I could fathom his mind.",
+   "mood": "calm",
+   "intensity": 0.36,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5428,
+    "joy": 0.1838,
+    "disgust": 0.1026,
+    "surprise": 0.0759,
+    "anger": 0.0588,
+    "sadness": 0.0282,
+    "fear": 0.008
+   },
+   "stats": {
+    "avgSentenceLength": 14.5,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "empty",
+   "wordCount": 0,
+   "text": ""
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 274,
+   "text": "Midnight. Another change in him. I had been to see Miss Westenra, whom I found much better, and had just returned, and was standing at our own gate looking at the sunset, when once more I heard him yelling. As his room is on this side of the house, I could hear it better than in the morning. It was a shock to me to turn from the wonderful smoky beauty of a sunset over London, with its lurid lights and inky shadows and all the marvellous tints that come on foul clouds even as on foul water, and to realise all the grim sternness of my own cold stone building, with its wealth of breathing misery, and my own desolate heart to endure it all. I reached him just as the sun was going down, and from his window saw the red disc sink. As it sank he became less and less frenzied; and just as it dipped he slid from the hands that held him, an inert mass, on the floor. It is wonderful, however, what intellectual recuperative power lunatics have, for within a few minutes he stood up quite calmly and looked around him. I signalled to the attendants not to hold him, for I was anxious to see what he would do. He went straight over to the window and brushed out the crumbs of sugar; then he took his fly-box, and emptied it outside, and threw away the box; then he shut the window, and crossing over, sat down on his bed. All this surprised me, so I asked him: “Are you not going to keep flies any more?”",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "room"
+   ],
+   "emotions": {
+    "surprise": 0.3846,
+    "fear": 0.3539,
+    "sadness": 0.1244,
+    "disgust": 0.0767,
+    "neutral": 0.0417,
+    "anger": 0.013,
+    "joy": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 24.9,
+    "exclaimQuestionRate": 0.09,
+    "dialogueRate": 0.18
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 86,
+   "text": "“No,” said he; “I am sick of all that rubbish!” He certainly is a wonderfully interesting study. I wish I could get some glimpse of his mind or of the cause of his sudden passion. Stop; there may be a clue after all, if we can find why to-day his paroxysms came on at high noon and at sunset. Can it be that there is a malign influence of the sun at periods which affects certain naturesas at times the moon does others? We shall see.",
+   "mood": "calm",
+   "intensity": 0.21,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5005,
+    "neutral": 0.2938,
+    "surprise": 0.0601,
+    "sadness": 0.0582,
+    "anger": 0.0408,
+    "fear": 0.0376,
+    "joy": 0.0091
+   },
+   "stats": {
+    "avgSentenceLength": 17.2,
+    "exclaimQuestionRate": 0.4,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Telegram, Seward, London, to Van Helsing, Amsterdam.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8865,
+    "surprise": 0.0426,
+    "joy": 0.0223,
+    "sadness": 0.0218,
+    "fear": 0.0135,
+    "disgust": 0.0072,
+    "anger": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“ 4 September. Patient still better to-day.”",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8284,
+    "surprise": 0.0898,
+    "sadness": 0.0372,
+    "joy": 0.0325,
+    "disgust": 0.0048,
+    "fear": 0.0037,
+    "anger": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 3.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Telegram, Seward, London, to Van Helsing, Amsterdam.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8865,
+    "surprise": 0.0426,
+    "joy": 0.0223,
+    "sadness": 0.0218,
+    "fear": 0.0135,
+    "disgust": 0.0072,
+    "anger": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“ 5 September. Patient greatly improved. Good appetite; sleeps naturally; good spirits; colour coming back.”",
+   "mood": "joyful",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.7096,
+    "neutral": 0.2134,
+    "surprise": 0.0407,
+    "sadness": 0.028,
+    "disgust": 0.0042,
+    "anger": 0.0022,
+    "fear": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s79",
+   "index": 78,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Telegram, Seward, London, to Van Helsing, Amsterdam.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8865,
+    "surprise": 0.0426,
+    "joy": 0.0223,
+    "sadness": 0.0218,
+    "fear": 0.0135,
+    "disgust": 0.0072,
+    "anger": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s80",
+   "index": 79,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“ 6 September. Terrible change for the worse. Come at once; do not lose an hour. I hold over telegram to Holmwood till have seen you.”",
+   "mood": "eerie",
+   "intensity": 0.94,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.958,
+    "disgust": 0.0219,
+    "anger": 0.0069,
+    "sadness": 0.0068,
+    "neutral": 0.0038,
+    "surprise": 0.0017,
+    "joy": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 6.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  }
+ ]
+}

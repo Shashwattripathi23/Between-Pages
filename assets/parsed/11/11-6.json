@@ -1,0 +1,2017 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 6,
+ "source": "11-6.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:14:34+00:00"
+ },
+ "totalWords": 2594,
+ "moodCounts": {
+  "calm": 40,
+  "tense": 17,
+  "eerie": 9,
+  "joyful": 7,
+  "mysterious": 6
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 115,
+   "text": "For a minute or two she stood looking at the house, and wondering what to do next, when suddenly a footman in livery came running out of the wood—(she considered him to be a footman because he was in livery: otherwise, judging by his face only, she would have called him a fish)—and rapped loudly at the door with his knuckles. It was opened by another footman in livery, with a round face, and large eyes like a frog; and both footmen, Alice noticed, had powdered hair that curled all over their heads. She felt very curious to know what it was all about, and crept a little way out of the wood to listen.",
+   "mood": "calm",
+   "intensity": 0.12,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.4742,
+    "surprise": 0.3541,
+    "fear": 0.0849,
+    "neutral": 0.0473,
+    "anger": 0.0319,
+    "sadness": 0.004,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 38.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 69,
+   "text": "The Fish-Footman began by producing from under his arm a great letter, nearly as large as himself, and this he handed over to the other, saying, in a solemn tone, “For the Duchess. An invitation from the Queen to play croquet.” The Frog-Footman repeated, in the same solemn tone, only changing the order of the words a little, “From the Queen. An invitation for the Duchess to play croquet.”",
+   "mood": "joyful",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.4745,
+    "neutral": 0.2187,
+    "sadness": 0.1788,
+    "disgust": 0.1063,
+    "anger": 0.0086,
+    "fear": 0.0083,
+    "surprise": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "Then they both bowed low, and their curls got entangled together.",
+   "mood": "calm",
+   "intensity": 0.23,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5442,
+    "disgust": 0.318,
+    "anger": 0.0524,
+    "sadness": 0.0457,
+    "surprise": 0.0189,
+    "fear": 0.0153,
+    "joy": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 48,
+   "text": "Alice laughed so much at this, that she had to run back into the wood for fear of their hearing her; and when she next peeped out the Fish-Footman was gone, and the other was sitting on the ground near the door, staring stupidly up into the sky.",
+   "mood": "eerie",
+   "intensity": 0.49,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6408,
+    "anger": 0.1488,
+    "neutral": 0.0752,
+    "disgust": 0.0559,
+    "joy": 0.0436,
+    "sadness": 0.0222,
+    "surprise": 0.0136
+   },
+   "stats": {
+    "avgSentenceLength": 48.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "Alice went timidly up to the door, and knocked.",
+   "mood": "eerie",
+   "intensity": 0.99,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9903,
+    "surprise": 0.0033,
+    "neutral": 0.0025,
+    "sadness": 0.0012,
+    "joy": 0.0012,
+    "anger": 0.001,
+    "disgust": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 76,
+   "text": "“There’s no sort of use in knocking,” said the Footman, “and that for two reasons. First, because I’m on the same side of the door as you are; secondly, because they’re making such a noise inside, no one could possibly hear you.” And certainly there  was  a most extraordinary noise going on within—a constant howling and sneezing, and every now and then a great crash, as if a dish or kettle had been broken to pieces.",
+   "mood": "eerie",
+   "intensity": 0.29,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5098,
+    "surprise": 0.2196,
+    "disgust": 0.1133,
+    "anger": 0.0659,
+    "neutral": 0.0649,
+    "sadness": 0.0232,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 38.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Please, then,” said Alice, “how am I to get in?”",
+   "mood": "tense",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5565,
+    "neutral": 0.3025,
+    "sadness": 0.0468,
+    "disgust": 0.0355,
+    "anger": 0.0282,
+    "surprise": 0.0275,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 98,
+   "text": "“There might be some sense in your knocking,” the Footman went on without attending to her, “if we had the door between us. For instance, if you were  inside , you might knock, and I could let you out, you know.” He was looking up into the sky all the time he was speaking, and this Alice thought decidedly uncivil. “But perhaps he can’t help it,” she said to herself; “his eyes are so  very  nearly at the top of his head. But at any rate he might answer questions.—How am I to get in?” she repeated, aloud.",
+   "mood": "tense",
+   "intensity": 0.52,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6899,
+    "anger": 0.1703,
+    "neutral": 0.0728,
+    "fear": 0.0494,
+    "sadness": 0.0122,
+    "surprise": 0.0031,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 24.5,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“I shall sit here,” the Footman remarked, “till tomorrow—”",
+   "mood": "tense",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4537,
+    "neutral": 0.2158,
+    "anger": 0.1541,
+    "disgust": 0.1103,
+    "sadness": 0.0417,
+    "joy": 0.0217,
+    "surprise": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "At this moment the door of the house opened, and a large plate came skimming out, straight at the Footman’s head: it just grazed his nose, and broke to pieces against one of the trees behind him.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.3644,
+    "disgust": 0.2546,
+    "surprise": 0.1751,
+    "anger": 0.1486,
+    "neutral": 0.0381,
+    "sadness": 0.0163,
+    "joy": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 37.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“—or next day, maybe,” the Footman continued in the same tone, exactly as if nothing had happened.",
+   "mood": "calm",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.904,
+    "anger": 0.0294,
+    "surprise": 0.0199,
+    "fear": 0.0175,
+    "disgust": 0.0159,
+    "sadness": 0.0089,
+    "joy": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“How am I to get in?” asked Alice again, in a louder tone.",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3992,
+    "fear": 0.3159,
+    "surprise": 0.106,
+    "anger": 0.0859,
+    "disgust": 0.0523,
+    "sadness": 0.0367,
+    "joy": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“ Are  you to get in at all?” said the Footman. “That’s the first question, you know.”",
+   "mood": "calm",
+   "intensity": 0.1,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4926,
+    "surprise": 0.3936,
+    "anger": 0.0527,
+    "disgust": 0.0273,
+    "fear": 0.0181,
+    "joy": 0.0114,
+    "sadness": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 8.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "It was, no doubt: only Alice did not like to be told so. “It’s really dreadful,” she muttered to herself, “the way all the creatures argue. It’s enough to drive one crazy!”",
+   "mood": "tense",
+   "intensity": 0.26,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.592,
+    "disgust": 0.3342,
+    "sadness": 0.0223,
+    "anger": 0.0214,
+    "neutral": 0.0166,
+    "surprise": 0.0115,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 10.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "The Footman seemed to think this a good opportunity for repeating his remark, with variations. “I shall sit here,” he said, “on and off, for days and days.”",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8899,
+    "disgust": 0.057,
+    "sadness": 0.0136,
+    "anger": 0.0129,
+    "joy": 0.0105,
+    "fear": 0.0104,
+    "surprise": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“But what am  I  to do?” said Alice.",
+   "mood": "tense",
+   "intensity": 0.57,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7038,
+    "neutral": 0.1331,
+    "surprise": 0.0592,
+    "anger": 0.0467,
+    "sadness": 0.0416,
+    "disgust": 0.0104,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Anything you like,” said the Footman, and began whistling.",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4835,
+    "disgust": 0.261,
+    "anger": 0.1354,
+    "fear": 0.0609,
+    "joy": 0.0445,
+    "surprise": 0.0104,
+    "sadness": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Oh, there’s no use in talking to him,” said Alice desperately: “he’s perfectly idiotic!” And she opened the door and went in.",
+   "mood": "calm",
+   "intensity": 0.26,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5839,
+    "anger": 0.3208,
+    "neutral": 0.0447,
+    "sadness": 0.0204,
+    "fear": 0.0164,
+    "surprise": 0.0102,
+    "joy": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "The door led right into a large kitchen, which was full of smoke from one end to the other: the Duchess was sitting on a three-legged stool in the middle, nursing a baby; the cook was leaning over the fire, stirring a large cauldron which seemed to be full of soup.",
+   "mood": "tense",
+   "intensity": 0.89,
+   "pacing": "slow",
+   "setting": [
+    "fire"
+   ],
+   "emotions": {
+    "disgust": 0.9365,
+    "fear": 0.0418,
+    "anger": 0.0108,
+    "neutral": 0.0041,
+    "surprise": 0.0036,
+    "sadness": 0.0025,
+    "joy": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 51.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“There’s certainly too much pepper in that soup!” Alice said to herself, as well as she could for sneezing.",
+   "mood": "tense",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.757,
+    "neutral": 0.1323,
+    "surprise": 0.0547,
+    "sadness": 0.0265,
+    "anger": 0.0217,
+    "fear": 0.0057,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 59,
+   "text": "There was certainly too much of it in the air. Even the Duchess sneezed occasionally; and as for the baby, it was sneezing and howling alternately without a moment’s pause. The only things in the kitchen that did not sneeze, were the cook, and a large cat which was sitting on the hearth and grinning from ear to ear.",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5963,
+    "neutral": 0.3519,
+    "sadness": 0.0176,
+    "anger": 0.0136,
+    "surprise": 0.0083,
+    "joy": 0.007,
+    "fear": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“Please would you tell me,” said Alice, a little timidly, for she was not quite sure whether it was good manners for her to speak first, “why your cat grins like that?”",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9797,
+    "neutral": 0.0094,
+    "surprise": 0.0029,
+    "disgust": 0.0026,
+    "anger": 0.0023,
+    "sadness": 0.0019,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“It’s a Cheshire cat,” said the Duchess, “and that’s why. Pig!”",
+   "mood": "calm",
+   "intensity": 0.37,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.561,
+    "neutral": 0.1871,
+    "anger": 0.1238,
+    "surprise": 0.0794,
+    "joy": 0.0224,
+    "fear": 0.0145,
+    "sadness": 0.0117
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "She said the last word with such sudden violence that Alice quite jumped; but she saw in another moment that it was addressed to the baby, and not to her, so she took courage, and went on again:—",
+   "mood": "eerie",
+   "intensity": 0.32,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6029,
+    "surprise": 0.2831,
+    "anger": 0.0766,
+    "neutral": 0.0224,
+    "disgust": 0.0074,
+    "joy": 0.0048,
+    "sadness": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 38.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“I didn’t know that Cheshire cats always grinned; in fact, I didn’t know that cats  could  grin.”",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.366,
+    "neutral": 0.3223,
+    "joy": 0.271,
+    "anger": 0.0173,
+    "disgust": 0.0126,
+    "sadness": 0.0089,
+    "fear": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“They all can,” said the Duchess; “and most of ’em do.”",
+   "mood": "calm",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9618,
+    "disgust": 0.0131,
+    "anger": 0.0087,
+    "joy": 0.0074,
+    "sadness": 0.0045,
+    "surprise": 0.0031,
+    "fear": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“I don’t know of any that do,” Alice said very politely, feeling quite pleased to have got into a conversation.",
+   "mood": "joyful",
+   "intensity": 0.98,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9875,
+    "neutral": 0.005,
+    "disgust": 0.0025,
+    "surprise": 0.002,
+    "sadness": 0.0015,
+    "anger": 0.0012,
+    "fear": 0.0002
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“You don’t know much,” said the Duchess; “and that’s a fact.”",
+   "mood": "calm",
+   "intensity": 0.42,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6517,
+    "disgust": 0.2289,
+    "anger": 0.0803,
+    "surprise": 0.0172,
+    "fear": 0.0097,
+    "sadness": 0.0092,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 106,
+   "text": "Alice did not at all like the tone of this remark, and thought it would be as well to introduce some other subject of conversation. While she was trying to fix on one, the cook took the cauldron of soup off the fire, and at once set to work throwing everything within her reach at the Duchess and the baby—the fire-irons came first; then followed a shower of saucepans, plates, and dishes. The Duchess took no notice of them even when they hit her; and the baby was howling so much already, that it was quite impossible to say whether the blows hurt it or not.",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "slow",
+   "setting": [
+    "fire"
+   ],
+   "emotions": {
+    "disgust": 0.5668,
+    "anger": 0.3735,
+    "neutral": 0.0227,
+    "fear": 0.0169,
+    "sadness": 0.0115,
+    "surprise": 0.0073,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 35.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "“Oh,  please  mind what you’re doing!” cried Alice, jumping up and down in an agony of terror. “Oh, there goes his  precious  nose!” as an unusually large saucepan flew close by it, and very nearly carried it off.",
+   "mood": "tense",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9518,
+    "anger": 0.025,
+    "surprise": 0.0096,
+    "sadness": 0.0043,
+    "neutral": 0.0042,
+    "disgust": 0.0025,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“If everybody minded their own business,” the Duchess said in a hoarse growl, “the world would go round a deal faster than it does.”",
+   "mood": "tense",
+   "intensity": 0.66,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.785,
+    "disgust": 0.1256,
+    "neutral": 0.0595,
+    "fear": 0.0195,
+    "sadness": 0.0063,
+    "surprise": 0.0025,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "“Which would  not  be an advantage,” said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge. “Just think of what work it would make with the day and night! You see the earth takes twenty-four hours to turn round on its axis—”",
+   "mood": "joyful",
+   "intensity": 0.99,
+   "pacing": "fast",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "joy": 0.9888,
+    "neutral": 0.0035,
+    "surprise": 0.0027,
+    "sadness": 0.0021,
+    "anger": 0.0014,
+    "disgust": 0.0012,
+    "fear": 0.0003
+   },
+   "stats": {
+    "avgSentenceLength": 16.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Talking of axes,” said the Duchess, “chop off her head!”",
+   "mood": "tense",
+   "intensity": 0.23,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5411,
+    "disgust": 0.3137,
+    "fear": 0.0831,
+    "neutral": 0.0369,
+    "surprise": 0.0116,
+    "sadness": 0.0111,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "Alice glanced rather anxiously at the cook, to see if she meant to take the hint; but the cook was busily stirring the soup, and seemed not to be listening, so she went on again: “Twenty-four hours, I  think ; or is it twelve? I—”",
+   "mood": "eerie",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7713,
+    "neutral": 0.0972,
+    "surprise": 0.0433,
+    "anger": 0.0281,
+    "sadness": 0.0261,
+    "disgust": 0.0227,
+    "joy": 0.0112
+   },
+   "stats": {
+    "avgSentenceLength": 22.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "“Oh, don’t bother  me ,” said the Duchess; “I never could abide figures!” And with that she began nursing her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:",
+   "mood": "tense",
+   "intensity": 0.29,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6041,
+    "fear": 0.3173,
+    "disgust": 0.0652,
+    "neutral": 0.0046,
+    "sadness": 0.004,
+    "surprise": 0.0027,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 45.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Speak roughly to your little boy, And beat him when he sneezes: He only does it to annoy, Because he knows it teases.”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5013,
+    "anger": 0.3462,
+    "disgust": 0.1165,
+    "sadness": 0.014,
+    "fear": 0.011,
+    "joy": 0.0066,
+    "surprise": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "CHORUS. (In which the cook and the baby joined):",
+   "mood": "joyful",
+   "intensity": 0.51,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.6819,
+    "neutral": 0.1734,
+    "surprise": 0.0701,
+    "disgust": 0.052,
+    "sadness": 0.0119,
+    "anger": 0.0078,
+    "fear": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 4.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“Wow! wow! wow!”",
+   "mood": "mysterious",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9545,
+    "joy": 0.0219,
+    "neutral": 0.0068,
+    "anger": 0.0052,
+    "fear": 0.0039,
+    "disgust": 0.0038,
+    "sadness": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 1.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "While the Duchess sang the second verse of the song, she kept tossing the baby violently up and down, and the poor little thing howled so, that Alice could hardly hear the words:—",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4733,
+    "fear": 0.3967,
+    "disgust": 0.091,
+    "surprise": 0.018,
+    "neutral": 0.0099,
+    "sadness": 0.0078,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 33.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“I speak severely to my boy, I beat him when he sneezes; For he can thoroughly enjoy The pepper when he pleases!”",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3295,
+    "joy": 0.2864,
+    "neutral": 0.2475,
+    "anger": 0.0753,
+    "sadness": 0.0482,
+    "fear": 0.0102,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "heading",
+   "wordCount": 1,
+   "text": "CHORUS."
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“Wow! wow! wow!”",
+   "mood": "mysterious",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9545,
+    "joy": 0.0219,
+    "neutral": 0.0068,
+    "anger": 0.0052,
+    "fear": 0.0039,
+    "disgust": 0.0038,
+    "sadness": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 1.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 58,
+   "text": "“Here! you may nurse it a bit, if you like!” the Duchess said to Alice, flinging the baby at her as she spoke. “I must go and get ready to play croquet with the Queen,” and she hurried out of the room. The cook threw a frying-pan after her as she went out, but it just missed her.",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "neutral": 0.3319,
+    "anger": 0.257,
+    "disgust": 0.1985,
+    "fear": 0.0656,
+    "joy": 0.0626,
+    "surprise": 0.0422,
+    "sadness": 0.0421
+   },
+   "stats": {
+    "avgSentenceLength": 14.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 73,
+   "text": "Alice caught the baby with some difficulty, as it was a queer-shaped little creature, and held out its arms and legs in all directions, “just like a star-fish,” thought Alice. The poor little thing was snorting like a steam-engine when she caught it, and kept doubling itself up and straightening itself out again, so that altogether, for the first minute or two, it was as much as she could do to hold it.",
+   "mood": "tense",
+   "intensity": 0.49,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7183,
+    "neutral": 0.2285,
+    "anger": 0.0184,
+    "surprise": 0.0129,
+    "fear": 0.0112,
+    "sadness": 0.008,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 36.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 116,
+   "text": "As soon as she had made out the proper way of nursing it, (which was to twist it up into a sort of knot, and then keep tight hold of its right ear and left foot, so as to prevent its undoing itself,) she carried it out into the open air. “If I don’t take this child away with me,” thought Alice, “they’re sure to kill it in a day or two: wouldn’t it be murder to leave it behind?” She said the last words out loud, and the little thing grunted in reply (it had left off sneezing by this time). “Don’t grunt,” said Alice; “that’s not at all a proper way of expressing yourself.”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4558,
+    "anger": 0.2955,
+    "neutral": 0.1136,
+    "fear": 0.108,
+    "sadness": 0.0185,
+    "surprise": 0.0071,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 38.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 2.67
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 84,
+   "text": "The baby grunted again, and Alice looked very anxiously into its face to see what was the matter with it. There could be no doubt that it had a  very  turn-up nose, much more like a snout than a real nose; also its eyes were getting extremely small for a baby: altogether Alice did not like the look of the thing at all. “But perhaps it was only sobbing,” she thought, and looked into its eyes again, to see if there were any tears.",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3873,
+    "sadness": 0.2238,
+    "fear": 0.199,
+    "disgust": 0.1453,
+    "surprise": 0.0289,
+    "anger": 0.0104,
+    "joy": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 28.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "No, there were no tears. “If you’re going to turn into a pig, my dear,” said Alice, seriously, “I’ll have nothing more to do with you. Mind now!” The poor little thing sobbed again (or grunted, it was impossible to say which), and they went on for some while in silence.",
+   "mood": "calm",
+   "intensity": 0.14,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4646,
+    "anger": 0.3213,
+    "neutral": 0.0779,
+    "sadness": 0.0689,
+    "fear": 0.0519,
+    "surprise": 0.0114,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 71,
+   "text": "Alice was just beginning to think to herself, “Now, what am I to do with this creature when I get it home?” when it grunted again, so violently, that she looked down into its face in some alarm. This time there could be  no  mistake about it: it was neither more nor less than a pig, and she felt that it would be quite absurd for her to carry it further.",
+   "mood": "eerie",
+   "intensity": 0.59,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7628,
+    "anger": 0.1719,
+    "disgust": 0.0375,
+    "surprise": 0.0122,
+    "neutral": 0.0102,
+    "sadness": 0.0041,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 35.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 100,
+   "text": "So she set the little creature down, and felt quite relieved to see it trot away quietly into the wood. “If it had grown up,” she said to herself, “it would have made a dreadfully ugly child: but it makes rather a handsome pig, I think.” And she began thinking over other children she knew, who might do very well as pigs, and was just saying to herself, “if one only knew the right way to change them—” when she was a little startled by seeing the Cheshire Cat sitting on a bough of a tree a few yards off.",
+   "mood": "eerie",
+   "intensity": 0.91,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9434,
+    "disgust": 0.0304,
+    "neutral": 0.0117,
+    "joy": 0.0043,
+    "surprise": 0.0035,
+    "anger": 0.0035,
+    "sadness": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 50.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 3.0
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "The Cat only grinned when it saw Alice. It looked good-natured, she thought: still it had  very  long claws and a great many teeth, so she felt that it ought to be treated with respect.",
+   "mood": "joyful",
+   "intensity": 0.7,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.7897,
+    "neutral": 0.0922,
+    "disgust": 0.0777,
+    "anger": 0.0241,
+    "sadness": 0.0128,
+    "surprise": 0.0028,
+    "fear": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 17.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "“Cheshire Puss,” she began, rather timidly, as she did not at all know whether it would like the name: however, it only grinned a little wider. “Come, it’s pleased so far,” thought Alice, and she went on. “Would you tell me, please, which way I ought to go from here?”",
+   "mood": "tense",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7633,
+    "neutral": 0.142,
+    "joy": 0.0617,
+    "disgust": 0.0139,
+    "surprise": 0.0084,
+    "anger": 0.0059,
+    "sadness": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 16.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“That depends a good deal on where you want to get to,” said the Cat.",
+   "mood": "calm",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9696,
+    "disgust": 0.0112,
+    "anger": 0.0057,
+    "sadness": 0.0041,
+    "surprise": 0.0037,
+    "joy": 0.0034,
+    "fear": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“I don’t much care where—” said Alice.",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3608,
+    "disgust": 0.3162,
+    "neutral": 0.2741,
+    "sadness": 0.0179,
+    "fear": 0.0157,
+    "surprise": 0.0095,
+    "joy": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“Then it doesn’t matter which way you go,” said the Cat.",
+   "mood": "calm",
+   "intensity": 0.84,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8897,
+    "disgust": 0.0508,
+    "anger": 0.0407,
+    "fear": 0.0075,
+    "sadness": 0.0053,
+    "surprise": 0.0034,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“—so long as I get  somewhere ,” Alice added as an explanation.",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8364,
+    "anger": 0.0508,
+    "joy": 0.0468,
+    "disgust": 0.033,
+    "sadness": 0.0151,
+    "fear": 0.0121,
+    "surprise": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Oh, you’re sure to do that,” said the Cat, “if you only walk long enough.”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9444,
+    "disgust": 0.0159,
+    "anger": 0.01,
+    "fear": 0.0097,
+    "surprise": 0.0086,
+    "sadness": 0.0062,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "Alice felt that this could not be denied, so she tried another question. “What sort of people live about here?”",
+   "mood": "calm",
+   "intensity": 0.04,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3518,
+    "disgust": 0.3128,
+    "anger": 0.2881,
+    "sadness": 0.028,
+    "surprise": 0.0105,
+    "fear": 0.0067,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“In  that  direction,” the Cat said, waving its right paw round, “lives a Hatter: and in  that  direction,” waving the other paw, “lives a March Hare. Visit either you like: they’re both mad.”",
+   "mood": "tense",
+   "intensity": 0.53,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.676,
+    "neutral": 0.1453,
+    "disgust": 0.0904,
+    "sadness": 0.0535,
+    "joy": 0.0144,
+    "fear": 0.0122,
+    "surprise": 0.0082
+   },
+   "stats": {
+    "avgSentenceLength": 16.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 3.0
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“But I don’t want to go among mad people,” Alice remarked.",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4568,
+    "disgust": 0.2388,
+    "neutral": 0.2053,
+    "sadness": 0.0446,
+    "fear": 0.0428,
+    "joy": 0.0076,
+    "surprise": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Oh, you can’t help that,” said the Cat: “we’re all mad here. I’m mad. You’re mad.”",
+   "mood": "tense",
+   "intensity": 0.77,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8306,
+    "disgust": 0.0649,
+    "neutral": 0.0336,
+    "fear": 0.0245,
+    "sadness": 0.0225,
+    "surprise": 0.0189,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 5.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“How do you know I’m mad?” said Alice.",
+   "mood": "tense",
+   "intensity": 0.51,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6383,
+    "surprise": 0.1328,
+    "disgust": 0.1009,
+    "neutral": 0.0504,
+    "fear": 0.0335,
+    "sadness": 0.0333,
+    "joy": 0.0109
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“You must be,” said the Cat, “or you wouldn’t have come here.”",
+   "mood": "calm",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5883,
+    "anger": 0.1836,
+    "disgust": 0.0911,
+    "fear": 0.0808,
+    "surprise": 0.0268,
+    "sadness": 0.0246,
+    "joy": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "Alice didn’t think that proved it at all; however, she went on “And how do you know that you’re mad?”",
+   "mood": "mysterious",
+   "intensity": 0.77,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8374,
+    "anger": 0.0638,
+    "neutral": 0.0527,
+    "disgust": 0.0283,
+    "joy": 0.0064,
+    "sadness": 0.006,
+    "fear": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“To begin with,” said the Cat, “a dog’s not mad. You grant that?”",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4232,
+    "anger": 0.2936,
+    "disgust": 0.2185,
+    "surprise": 0.0498,
+    "fear": 0.0067,
+    "sadness": 0.0053,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 6.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“I suppose so,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8998,
+    "disgust": 0.0539,
+    "anger": 0.0157,
+    "joy": 0.0138,
+    "fear": 0.007,
+    "sadness": 0.0053,
+    "surprise": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "“Well, then,” the Cat went on, “you see, a dog growls when it’s angry, and wags its tail when it’s pleased. Now  I  growl when I’m pleased, and wag my tail when I’m angry. Therefore I’m mad.”",
+   "mood": "tense",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9778,
+    "disgust": 0.0071,
+    "neutral": 0.0054,
+    "fear": 0.0039,
+    "sadness": 0.0037,
+    "surprise": 0.0011,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 12.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“ I  call it purring, not growling,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.0,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4703,
+    "neutral": 0.4686,
+    "anger": 0.0196,
+    "fear": 0.0153,
+    "sadness": 0.015,
+    "surprise": 0.0058,
+    "joy": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Call it what you like,” said the Cat. “Do you play croquet with the Queen to-day?”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9475,
+    "disgust": 0.0216,
+    "surprise": 0.011,
+    "anger": 0.0102,
+    "fear": 0.0037,
+    "sadness": 0.0032,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“I should like it very much,” said Alice, “but I haven’t been invited yet.”",
+   "mood": "joyful",
+   "intensity": 0.52,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.6688,
+    "neutral": 0.1493,
+    "sadness": 0.0975,
+    "disgust": 0.0567,
+    "anger": 0.0193,
+    "fear": 0.0048,
+    "surprise": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“You’ll see me there,” said the Cat, and vanished.",
+   "mood": "calm",
+   "intensity": 0.75,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.825,
+    "fear": 0.0734,
+    "anger": 0.039,
+    "sadness": 0.0217,
+    "disgust": 0.0171,
+    "surprise": 0.0138,
+    "joy": 0.01
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "Alice was not much surprised at this, she was getting so used to queer things happening. While she was looking at the place where it had been, it suddenly appeared again.",
+   "mood": "mysterious",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9798,
+    "neutral": 0.0095,
+    "anger": 0.0041,
+    "joy": 0.002,
+    "disgust": 0.002,
+    "fear": 0.0017,
+    "sadness": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“By-the-bye, what became of the baby?” said the Cat. “I’d nearly forgotten to ask.”",
+   "mood": "calm",
+   "intensity": 0.56,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6995,
+    "surprise": 0.1387,
+    "sadness": 0.0865,
+    "fear": 0.0361,
+    "disgust": 0.0256,
+    "anger": 0.0097,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“It turned into a pig,” Alice quietly said, just as if it had come back in a natural way.",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5327,
+    "neutral": 0.2944,
+    "anger": 0.0714,
+    "surprise": 0.0549,
+    "sadness": 0.0242,
+    "fear": 0.0205,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“I thought it would,” said the Cat, and vanished again.",
+   "mood": "calm",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6433,
+    "fear": 0.1168,
+    "sadness": 0.0807,
+    "disgust": 0.0618,
+    "surprise": 0.0502,
+    "anger": 0.0414,
+    "joy": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 93,
+   "text": "Alice waited a little, half expecting to see it again, but it did not appear, and after a minute or two she walked on in the direction in which the March Hare was said to live. “I’ve seen hatters before,” she said to herself; “the March Hare will be much the most interesting, and perhaps as this is May it won’t be raving mad—at least not so mad as it was in March.” As she said this, she looked up, and there was the Cat again, sitting on a branch of a tree.",
+   "mood": "mysterious",
+   "intensity": 0.38,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6047,
+    "neutral": 0.2243,
+    "anger": 0.0682,
+    "sadness": 0.0334,
+    "disgust": 0.0333,
+    "fear": 0.0321,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 46.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Did you say pig, or fig?” said the Cat.",
+   "mood": "calm",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7473,
+    "disgust": 0.1238,
+    "surprise": 0.0909,
+    "anger": 0.0264,
+    "fear": 0.0053,
+    "sadness": 0.0035,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I said pig,” replied Alice; “and I wish you wouldn’t keep appearing and vanishing so suddenly: you make one quite giddy.”",
+   "mood": "joyful",
+   "intensity": 0.84,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8898,
+    "surprise": 0.048,
+    "neutral": 0.0432,
+    "disgust": 0.0067,
+    "anger": 0.0048,
+    "sadness": 0.0045,
+    "fear": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“All right,” said the Cat; and this time it vanished quite slowly, beginning with the end of the tail, and ending with the grin, which remained some time after the rest of it had gone.",
+   "mood": "calm",
+   "intensity": 0.81,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8797,
+    "joy": 0.0735,
+    "disgust": 0.0204,
+    "anger": 0.0092,
+    "sadness": 0.0089,
+    "surprise": 0.0066,
+    "fear": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s79",
+   "index": 78,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“Well! I’ve often seen a cat without a grin,” thought Alice; “but a grin without a cat! It’s the most curious thing I ever saw in my life!”",
+   "mood": "mysterious",
+   "intensity": 0.88,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9243,
+    "neutral": 0.0413,
+    "disgust": 0.0198,
+    "joy": 0.0053,
+    "anger": 0.0041,
+    "fear": 0.004,
+    "sadness": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 9.3,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s80",
+   "index": 79,
+   "kind": "text",
+   "wordCount": 104,
+   "text": "She had not gone much farther before she came in sight of the house of the March Hare: she thought it must be the right house, because the chimneys were shaped like ears and the roof was thatched with fur. It was so large a house, that she did not like to go nearer till she had nibbled some more of the lefthand bit of mushroom, and raised herself to about two feet high: even then she walked up towards it rather timidly, saying to herself “Suppose it should be raving mad after all! I almost wish I’d gone to see the Hatter instead!”",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.9764,
+    "anger": 0.0065,
+    "surprise": 0.0054,
+    "neutral": 0.0046,
+    "disgust": 0.004,
+    "sadness": 0.0017,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 34.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  }
+ ]
+}

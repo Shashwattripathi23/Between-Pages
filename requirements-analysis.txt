@@ -1,0 +1,4 @@
+# Only for (re)building assets/parsed/ with:  python -m backend.analyze_library
+#   pip install -r requirements.txt -r requirements-analysis.txt
+torch==2.15.0
+transformers==5.27.0

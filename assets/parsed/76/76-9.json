@@ -1,0 +1,563 @@
+{
+ "bookId": 76,
+ "title": "Adventures of Huckleberry Finn",
+ "chapter": 9,
+ "source": "76-9.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:09:25+00:00"
+ },
+ "totalWords": 1602,
+ "moodCounts": {
+  "calm": 15,
+  "tense": 4,
+  "joyful": 1,
+  "eerie": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "I wanted to go and look at a place right about the middle of the island that I’d found when I was exploring; so we started and soon got to it, because the island was only three miles long and a quarter of a mile wide.",
+   "mood": "calm",
+   "intensity": 0.53,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6748,
+    "fear": 0.1467,
+    "surprise": 0.1203,
+    "joy": 0.0189,
+    "disgust": 0.0171,
+    "anger": 0.0137,
+    "sadness": 0.0085
+   },
+   "stats": {
+    "avgSentenceLength": 46.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 112,
+   "text": "This place was a tolerable long, steep hill or ridge about forty foot high. We had a rough time getting to the top, the sides was so steep and the bushes so thick. We tramped and clumb around all over it, and by-and-by found a good big cavern in the rock, most up to the top on the side towards Illinois. The cavern was as big as two or three rooms bunched together, and Jim could stand up straight in it. It was cool in there. Jim was for putting our traps in there right away, but I said we didn’t want to be climbing up and down there all the time.",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "neutral": 0.4482,
+    "disgust": 0.3166,
+    "fear": 0.1342,
+    "surprise": 0.0427,
+    "sadness": 0.0237,
+    "anger": 0.0202,
+    "joy": 0.0146
+   },
+   "stats": {
+    "avgSentenceLength": 18.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 63,
+   "text": "Jim said if we had the canoe hid in a good place, and had all the traps in the cavern, we could rush there if anybody was to come to the island, and they would never find us without dogs. And, besides, he said them little birds had said it was going to rain, and did I want the things to get wet?",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "slow",
+   "setting": [
+    "rain"
+   ],
+   "emotions": {
+    "neutral": 0.4429,
+    "fear": 0.3299,
+    "anger": 0.117,
+    "disgust": 0.0581,
+    "surprise": 0.0308,
+    "sadness": 0.0133,
+    "joy": 0.0079
+   },
+   "stats": {
+    "avgSentenceLength": 31.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "So we went back and got the canoe, and paddled up abreast the cavern, and lugged all the traps up there. Then we hunted up a place close by to hide the canoe in, amongst the thick willows. We took some fish off of the lines and set them again, and begun to get ready for dinner.",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.3649,
+    "neutral": 0.2984,
+    "disgust": 0.23,
+    "anger": 0.0678,
+    "sadness": 0.0188,
+    "surprise": 0.0108,
+    "joy": 0.0093
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 47,
+   "text": "The door of the cavern was big enough to roll a hogshead in, and on one side of the door the floor stuck out a little bit, and was flat and a good place to build a fire on. So we built it there and cooked dinner.",
+   "mood": "calm",
+   "intensity": 0.51,
+   "pacing": "medium",
+   "setting": [
+    "fire"
+   ],
+   "emotions": {
+    "neutral": 0.6948,
+    "disgust": 0.1814,
+    "surprise": 0.0633,
+    "anger": 0.0184,
+    "joy": 0.0163,
+    "sadness": 0.013,
+    "fear": 0.0127
+   },
+   "stats": {
+    "avgSentenceLength": 23.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 249,
+   "text": "We spread the blankets inside for a carpet, and eat our dinner in there. We put all the other things handy at the back of the cavern. Pretty soon it darkened up, and begun to thunder and lighten; so the birds was right about it. Directly it begun to rain, and it rained like all fury, too, and I never see the wind blow so. It was one of these regular summer storms. It would get so dark that it looked all blue-black outside, and lovely; and the rain would thrash along by so thick that the trees off a little ways looked dim and spider-webby; and here would come a blast of wind that would bend the trees down and turn up the pale underside of the leaves; and then a perfect ripper of a gust would follow along and set the branches to tossing their arms as if they was just wild; and next, when it was just about the bluest and blackest— fst!  it was as bright as glory, and you’d have a little glimpse of tree-tops a-plunging about away off yonder in the storm, hundreds of yards further than you could see before; dark as sin again in a second, and now you’d hear the thunder let go with an awful crash, and then go rumbling, grumbling, tumbling, down the sky towards the under side of the world, like rolling empty barrels down stairs—where it’s long stairs and they bounce a good deal, you know.",
+   "mood": "tense",
+   "intensity": 0.42,
+   "pacing": "slow",
+   "setting": [
+    "rain",
+    "storm"
+   ],
+   "emotions": {
+    "anger": 0.579,
+    "fear": 0.159,
+    "disgust": 0.0935,
+    "sadness": 0.0724,
+    "surprise": 0.0461,
+    "neutral": 0.043,
+    "joy": 0.0071
+   },
+   "stats": {
+    "avgSentenceLength": 35.6,
+    "exclaimQuestionRate": 0.14,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“Jim, this is nice,” I says. “I wouldn’t want to be nowhere else but here. Pass me along another hunk of fish and some hot corn-bread.”",
+   "mood": "joyful",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.467,
+    "joy": 0.3416,
+    "disgust": 0.1576,
+    "sadness": 0.0123,
+    "anger": 0.0101,
+    "surprise": 0.0065,
+    "fear": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 8.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "“Well, you wouldn’t a ben here ’f it hadn’t a ben for Jim. You’d a ben down dah in de woods widout any dinner, en gittn’ mos’ drownded, too; dat you would, honey. Chickens knows when it’s gwyne to rain, en so do de birds, chile.”",
+   "mood": "calm",
+   "intensity": 0.88,
+   "pacing": "medium",
+   "setting": [
+    "rain"
+   ],
+   "emotions": {
+    "neutral": 0.9129,
+    "disgust": 0.0368,
+    "sadness": 0.0174,
+    "joy": 0.0128,
+    "anger": 0.0126,
+    "surprise": 0.0045,
+    "fear": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 15.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 75,
+   "text": "The river went on raising and raising for ten or twelve days, till at last it was over the banks. The water was three or four foot deep on the island in the low places and on the Illinois bottom. On that side it was a good many miles wide, but on the Missouri side it was the same old distance across—a half a mile—because the Missouri shore was just a wall of high bluffs.",
+   "mood": "calm",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "neutral": 0.4306,
+    "fear": 0.2289,
+    "disgust": 0.1346,
+    "surprise": 0.1091,
+    "anger": 0.0454,
+    "sadness": 0.0445,
+    "joy": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 136,
+   "text": "Daytimes we paddled all over the island in the canoe, It was mighty cool and shady in the deep woods, even if the sun was blazing outside. We went winding in and out amongst the trees, and sometimes the vines hung so thick we had to back away and go some other way. Well, on every old broken-down tree you could see rabbits and snakes and such things; and when the island had been overflowed a day or two they got so tame, on account of being hungry, that you could paddle right up and put your hand on them if you wanted to; but not the snakes and turtles—they would slide off in the water. The ridge our cavern was in was full of them. We could a had pets enough if we’d wanted them.",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6394,
+    "disgust": 0.2057,
+    "fear": 0.0535,
+    "anger": 0.0347,
+    "sadness": 0.03,
+    "joy": 0.0238,
+    "surprise": 0.0129
+   },
+   "stats": {
+    "avgSentenceLength": 27.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 59,
+   "text": "One night we catched a little section of a lumber raft—nice pine planks. It was twelve foot wide and about fifteen or sixteen foot long, and the top stood above water six or seven inches—a solid, level floor. We could see saw-logs go by in the daylight sometimes, but we let them go; we didn’t show ourselves in daylight.",
+   "mood": "calm",
+   "intensity": 0.12,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "disgust": 0.4545,
+    "fear": 0.3315,
+    "neutral": 0.1129,
+    "anger": 0.0546,
+    "surprise": 0.0261,
+    "sadness": 0.0157,
+    "joy": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 19.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "Another night when we was up at the head of the island, just before daylight, here comes a frame-house down, on the west side. She was a two-story, and tilted over considerable. We paddled out and got aboard—clumb in at an upstairs window. But it was too dark to see yet, so we made the canoe fast and set in her to wait for daylight.",
+   "mood": "eerie",
+   "intensity": 0.61,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.7446,
+    "surprise": 0.132,
+    "neutral": 0.0711,
+    "disgust": 0.021,
+    "sadness": 0.015,
+    "anger": 0.0139,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 16.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 70,
+   "text": "The light begun to come before we got to the foot of the island. Then we looked in at the window. We could make out a bed, and a table, and two old chairs, and lots of things around about on the floor, and there was clothes hanging against the wall. There was something laying on the floor in the far corner that looked like a man. So Jim says:",
+   "mood": "tense",
+   "intensity": 0.53,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6678,
+    "surprise": 0.137,
+    "fear": 0.0854,
+    "neutral": 0.0796,
+    "anger": 0.0196,
+    "sadness": 0.008,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Hello, you!”",
+   "mood": "calm",
+   "intensity": 0.34,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5668,
+    "joy": 0.2272,
+    "surprise": 0.1124,
+    "anger": 0.0493,
+    "fear": 0.0284,
+    "disgust": 0.0084,
+    "sadness": 0.0076
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "But it didn’t budge. So I hollered again, and then Jim says:",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.352,
+    "neutral": 0.3396,
+    "anger": 0.204,
+    "sadness": 0.0633,
+    "fear": 0.0193,
+    "surprise": 0.0184,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“De man ain’t asleep—he’s dead. You hold still—I’ll go en see.”",
+   "mood": "calm",
+   "intensity": 0.15,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3593,
+    "anger": 0.2122,
+    "fear": 0.1858,
+    "disgust": 0.1638,
+    "sadness": 0.0598,
+    "surprise": 0.0125,
+    "joy": 0.0065
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "He went, and bent down and looked, and says:",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3575,
+    "surprise": 0.1693,
+    "anger": 0.1617,
+    "disgust": 0.1512,
+    "fear": 0.1303,
+    "sadness": 0.02,
+    "joy": 0.01
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“It’s a dead man. Yes, indeedy; naked, too. He’s ben shot in de back. I reck’n he’s ben dead two er three days. Come in, Huck, but doan’ look at his face—it’s too gashly.”",
+   "mood": "calm",
+   "intensity": 0.41,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6123,
+    "sadness": 0.1992,
+    "fear": 0.0805,
+    "neutral": 0.0527,
+    "anger": 0.0289,
+    "surprise": 0.0243,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 6.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 202,
+   "text": "I didn’t look at him at all. Jim throwed some old rags over him, but he needn’t done it; I didn’t want to see him. There was heaps of old greasy cards scattered around over the floor, and old whisky bottles, and a couple of masks made out of black cloth; and all over the walls was the ignorantest kind of words and pictures made with charcoal. There was two old dirty calico dresses, and a sun-bonnet, and some women’s underclothes hanging against the wall, and some men’s clothing, too. We put the lot into the canoe—it might come good. There was a boy’s old speckled straw hat on the floor; I took that, too. And there was a bottle that had had milk in it, and it had a rag stopper for a baby to suck. We would a took the bottle, but it was broke. There was a seedy old chest, and an old hair trunk with the hinges broke. They stood open, but there warn’t nothing left in them that was any account. The way things was scattered about we reckoned the people left in a hurry, and warn’t fixed so as to carry off most of their stuff.",
+   "mood": "tense",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9518,
+    "neutral": 0.0188,
+    "anger": 0.0137,
+    "fear": 0.006,
+    "sadness": 0.0049,
+    "surprise": 0.0043,
+    "joy": 0.0006
+   },
+   "stats": {
+    "avgSentenceLength": 18.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 177,
+   "text": "We got an old tin lantern, and a butcher-knife without any handle, and a bran-new Barlow knife worth two bits in any store, and a lot of tallow candles, and a tin candlestick, and a gourd, and a tin cup, and a ratty old bedquilt off the bed, and a reticule with needles and pins and beeswax and buttons and thread and all such truck in it, and a hatchet and some nails, and a fishline as thick as my little finger with some monstrous hooks on it, and a roll of buckskin, and a leather dog-collar, and a horseshoe, and some vials of medicine that didn’t have no label on them; and just as we was leaving I found a tolerable good curry-comb, and Jim he found a ratty old fiddle-bow, and a wooden leg. The straps was broke off of it, but, barring that, it was a good enough leg, though it was too long for me and not long enough for Jim, and we couldn’t find the other one, though we hunted all around.",
+   "mood": "tense",
+   "intensity": 0.77,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.8516,
+    "neutral": 0.0836,
+    "anger": 0.0259,
+    "fear": 0.0187,
+    "surprise": 0.0118,
+    "sadness": 0.0059,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 88.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 104,
+   "text": "And so, take it all around, we made a good haul. When we was ready to shove off we was a quarter of a mile below the island, and it was pretty broad day; so I made Jim lay down in the canoe and cover up with the quilt, because if he set up people could tell he was a nigger a good ways off. I paddled over to the Illinois shore, and drifted down most a half a mile doing it. I crept up the dead water under the bank, and hadn’t no accidents and didn’t see nobody. We got home all safe.",
+   "mood": "calm",
+   "intensity": 0.46,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6193,
+    "disgust": 0.1594,
+    "fear": 0.1171,
+    "anger": 0.0463,
+    "surprise": 0.0237,
+    "sadness": 0.0181,
+    "joy": 0.0161
+   },
+   "stats": {
+    "avgSentenceLength": 20.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

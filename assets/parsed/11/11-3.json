@@ -1,0 +1,1226 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 3,
+ "source": "11-3.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:14:12+00:00"
+ },
+ "totalWords": 1700,
+ "moodCounts": {
+  "calm": 16,
+  "tense": 15,
+  "melancholic": 7,
+  "eerie": 5,
+  "mysterious": 4,
+  "joyful": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "They were indeed a queer-looking party that assembled on the bank—the birds with draggled feathers, the animals with their fur clinging close to them, and all dripping wet, cross, and uncomfortable.",
+   "mood": "tense",
+   "intensity": 0.84,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9085,
+    "neutral": 0.0677,
+    "fear": 0.0065,
+    "anger": 0.006,
+    "sadness": 0.005,
+    "surprise": 0.0036,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 101,
+   "text": "The first question of course was, how to get dry again: they had a consultation about this, and after a few minutes it seemed quite natural to Alice to find herself talking familiarly with them, as if she had known them all her life. Indeed, she had quite a long argument with the Lory, who at last turned sulky, and would only say, “I am older than you, and must know better;” and this Alice would not allow without knowing how old it was, and, as the Lory positively refused to tell its age, there was no more to be said.",
+   "mood": "calm",
+   "intensity": 0.39,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5698,
+    "disgust": 0.1823,
+    "anger": 0.1544,
+    "sadness": 0.0643,
+    "fear": 0.013,
+    "joy": 0.0098,
+    "surprise": 0.0064
+   },
+   "stats": {
+    "avgSentenceLength": 50.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 73,
+   "text": "At last the Mouse, who seemed to be a person of authority among them, called out, “Sit down, all of you, and listen to me!  I’ll  soon make you dry enough!” They all sat down at once, in a large ring, with the Mouse in the middle. Alice kept her eyes anxiously fixed on it, for she felt sure she would catch a bad cold if she did not get dry very soon.",
+   "mood": "eerie",
+   "intensity": 0.31,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4829,
+    "neutral": 0.1722,
+    "anger": 0.146,
+    "surprise": 0.0703,
+    "sadness": 0.0506,
+    "joy": 0.0486,
+    "disgust": 0.0295
+   },
+   "stats": {
+    "avgSentenceLength": 24.3,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "“Ahem!” said the Mouse with an important air, “are you all ready? This is the driest thing I know. Silence all round, if you please! ‘William the Conqueror, whose cause was favoured by the pope, was soon submitted to by the English, who wanted leaders, and had been of late much accustomed to usurpation and conquest. Edwin and Morcar, the earls of Mercia and Northumbria—’”",
+   "mood": "tense",
+   "intensity": 0.87,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9108,
+    "neutral": 0.0454,
+    "anger": 0.0171,
+    "sadness": 0.0147,
+    "fear": 0.0071,
+    "surprise": 0.0033,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.6,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Ugh!” said the Lory, with a shiver.",
+   "mood": "tense",
+   "intensity": 0.91,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.9335,
+    "sadness": 0.0251,
+    "fear": 0.0221,
+    "neutral": 0.0091,
+    "anger": 0.0077,
+    "surprise": 0.002,
+    "joy": 0.0005
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“I beg your pardon!” said the Mouse, frowning, but very politely: “Did you speak?”",
+   "mood": "tense",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9198,
+    "disgust": 0.034,
+    "fear": 0.0219,
+    "neutral": 0.0115,
+    "sadness": 0.0102,
+    "surprise": 0.0014,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Not I!” said the Lory hastily.",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.364,
+    "anger": 0.3545,
+    "neutral": 0.1099,
+    "surprise": 0.0817,
+    "disgust": 0.0445,
+    "sadness": 0.0336,
+    "joy": 0.0117
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“I thought you did,” said the Mouse. “—I proceed. ‘Edwin and Morcar, the earls of Mercia and Northumbria, declared for him: and even Stigand, the patriotic archbishop of Canterbury, found it advisable—’”",
+   "mood": "calm",
+   "intensity": 0.5,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6694,
+    "joy": 0.1733,
+    "anger": 0.0503,
+    "disgust": 0.0423,
+    "surprise": 0.0339,
+    "fear": 0.0176,
+    "sadness": 0.013
+   },
+   "stats": {
+    "avgSentenceLength": 10.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Found  what ?” said the Duck.",
+   "mood": "mysterious",
+   "intensity": 0.39,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6733,
+    "neutral": 0.2876,
+    "anger": 0.0139,
+    "joy": 0.0113,
+    "sadness": 0.0082,
+    "fear": 0.0037,
+    "disgust": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Found  it ,” the Mouse replied rather crossly: “of course you know what ‘it’ means.”",
+   "mood": "calm",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.966,
+    "anger": 0.0089,
+    "disgust": 0.0069,
+    "surprise": 0.0065,
+    "fear": 0.0047,
+    "sadness": 0.0039,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“I know what ‘it’ means well enough, when  I  find a thing,” said the Duck: “it’s generally a frog or a worm. The question is, what did the archbishop find?”",
+   "mood": "calm",
+   "intensity": 0.72,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8046,
+    "disgust": 0.0881,
+    "surprise": 0.0599,
+    "fear": 0.0245,
+    "anger": 0.0123,
+    "sadness": 0.006,
+    "joy": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 55,
+   "text": "The Mouse did not notice this question, but hurriedly went on, “‘—found it advisable to go with Edgar Atheling to meet William and offer him the crown. William’s conduct at first was moderate. But the insolence of his Normans—’ How are you getting on now, my dear?” it continued, turning to Alice as it spoke.",
+   "mood": "tense",
+   "intensity": 0.53,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6499,
+    "sadness": 0.1226,
+    "fear": 0.0744,
+    "disgust": 0.0679,
+    "neutral": 0.0475,
+    "surprise": 0.0325,
+    "joy": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 18.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“As wet as ever,” said Alice in a melancholy tone: “it doesn’t seem to dry me at all.”",
+   "mood": "melancholic",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9752,
+    "neutral": 0.0147,
+    "disgust": 0.004,
+    "surprise": 0.0022,
+    "joy": 0.0017,
+    "fear": 0.0014,
+    "anger": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 25,
+   "text": "“In that case,” said the Dodo solemnly, rising to its feet, “I move that the meeting adjourn, for the immediate adoption of more energetic remedies—”",
+   "mood": "eerie",
+   "intensity": 0.14,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4182,
+    "neutral": 0.2776,
+    "sadness": 0.1794,
+    "joy": 0.0604,
+    "disgust": 0.0468,
+    "anger": 0.0131,
+    "surprise": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 25.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 42,
+   "text": "“Speak English!” said the Eaglet. “I don’t know the meaning of half those long words, and, what’s more, I don’t believe you do either!” And the Eaglet bent down its head to hide a smile: some of the other birds tittered audibly.",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3914,
+    "disgust": 0.3104,
+    "neutral": 0.1645,
+    "joy": 0.0492,
+    "surprise": 0.0394,
+    "fear": 0.0333,
+    "sadness": 0.0117
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“What I was going to say,” said the Dodo in an offended tone, “was, that the best thing to get us dry would be a Caucus-race.”",
+   "mood": "tense",
+   "intensity": 0.21,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.528,
+    "disgust": 0.3176,
+    "neutral": 0.1377,
+    "sadness": 0.0083,
+    "fear": 0.0041,
+    "surprise": 0.0024,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“What  is  a Caucus-race?” said Alice; not that she wanted much to know, but the Dodo had paused as if it thought that  somebody  ought to speak, and no one else seemed inclined to say anything.",
+   "mood": "calm",
+   "intensity": 0.63,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7215,
+    "surprise": 0.0951,
+    "sadness": 0.0757,
+    "fear": 0.0516,
+    "disgust": 0.033,
+    "anger": 0.0159,
+    "joy": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 36.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“Why,” said the Dodo, “the best way to explain it is to do it.” (And, as you might like to try the thing yourself, some winter day, I will tell you how the Dodo managed it.)",
+   "mood": "calm",
+   "intensity": 0.91,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9338,
+    "surprise": 0.0226,
+    "anger": 0.0165,
+    "joy": 0.0103,
+    "disgust": 0.0103,
+    "fear": 0.0037,
+    "sadness": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 36.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 103,
+   "text": "First it marked out a race-course, in a sort of circle, (“the exact shape doesn’t matter,” it said,) and then all the party were placed along the course, here and there. There was no “One, two, three, and away,” but they began running when they liked, and left off when they liked, so that it was not easy to know when the race was over. However, when they had been running half an hour or so, and were quite dry again, the Dodo suddenly called out “The race is over!” and they all crowded round it, panting, and asking, “But who has won?”",
+   "mood": "calm",
+   "intensity": 0.45,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5985,
+    "surprise": 0.1442,
+    "disgust": 0.1051,
+    "anger": 0.0942,
+    "fear": 0.0246,
+    "sadness": 0.0174,
+    "joy": 0.0159
+   },
+   "stats": {
+    "avgSentenceLength": 34.3,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 2.67
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 60,
+   "text": "This question the Dodo could not answer without a great deal of thought, and it sat for a long time with one finger pressed upon its forehead (the position in which you usually see Shakespeare, in the pictures of him), while the rest waited in silence. At last the Dodo said, “ Everybody  has won, and all must have prizes.”",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8938,
+    "disgust": 0.0402,
+    "sadness": 0.021,
+    "anger": 0.0199,
+    "joy": 0.0137,
+    "fear": 0.0066,
+    "surprise": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“But who is to give the prizes?” quite a chorus of voices asked.",
+   "mood": "calm",
+   "intensity": 0.68,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.788,
+    "surprise": 0.1112,
+    "disgust": 0.0371,
+    "anger": 0.0326,
+    "fear": 0.0173,
+    "sadness": 0.0099,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“Why,  she , of course,” said the Dodo, pointing to Alice with one finger; and the whole party at once crowded round her, calling out in a confused way, “Prizes! Prizes!”",
+   "mood": "mysterious",
+   "intensity": 0.65,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7345,
+    "fear": 0.0887,
+    "anger": 0.0773,
+    "neutral": 0.0571,
+    "sadness": 0.0191,
+    "disgust": 0.0158,
+    "joy": 0.0076
+   },
+   "stats": {
+    "avgSentenceLength": 15.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "Alice had no idea what to do, and in despair she put her hand in her pocket, and pulled out a box of comfits, (luckily the salt water had not got into it), and handed them round as prizes. There was exactly one a-piece, all round.",
+   "mood": "eerie",
+   "intensity": 0.62,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7873,
+    "sadness": 0.1708,
+    "neutral": 0.0219,
+    "surprise": 0.0097,
+    "anger": 0.0038,
+    "disgust": 0.0037,
+    "joy": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“But she must have a prize herself, you know,” said the Mouse.",
+   "mood": "calm",
+   "intensity": 0.76,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8378,
+    "disgust": 0.08,
+    "surprise": 0.0284,
+    "anger": 0.0191,
+    "sadness": 0.0185,
+    "joy": 0.0121,
+    "fear": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“Of course,” the Dodo replied very gravely. “What else have you got in your pocket?” he went on, turning to Alice.",
+   "mood": "melancholic",
+   "intensity": 0.71,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7937,
+    "fear": 0.0864,
+    "disgust": 0.0457,
+    "neutral": 0.0418,
+    "anger": 0.0263,
+    "surprise": 0.0043,
+    "joy": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Only a thimble,” said Alice sadly.",
+   "mood": "melancholic",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9273,
+    "neutral": 0.0331,
+    "fear": 0.0175,
+    "surprise": 0.014,
+    "disgust": 0.0052,
+    "joy": 0.0018,
+    "anger": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Hand it over here,” said the Dodo.",
+   "mood": "calm",
+   "intensity": 0.49,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6401,
+    "anger": 0.1544,
+    "disgust": 0.0938,
+    "fear": 0.073,
+    "sadness": 0.0296,
+    "surprise": 0.0046,
+    "joy": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "Then they all crowded round her once more, while the Dodo solemnly presented the thimble, saying “We beg your acceptance of this elegant thimble;” and, when it had finished this short speech, they all cheered.",
+   "mood": "joyful",
+   "intensity": 0.9,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9359,
+    "neutral": 0.0367,
+    "sadness": 0.0124,
+    "disgust": 0.0067,
+    "surprise": 0.0033,
+    "anger": 0.0032,
+    "fear": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "Alice thought the whole thing very absurd, but they all looked so grave that she did not dare to laugh; and, as she could not think of anything to say, she simply bowed, and took the thimble, looking as solemn as she could.",
+   "mood": "melancholic",
+   "intensity": 0.63,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7362,
+    "neutral": 0.1103,
+    "disgust": 0.0958,
+    "joy": 0.0404,
+    "anger": 0.0077,
+    "fear": 0.0069,
+    "surprise": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 43.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "The next thing was to eat the comfits: this caused some noise and confusion, as the large birds complained that they could not taste theirs, and the small ones choked and had to be patted on the back. However, it was over at last, and they sat down again in a ring, and begged the Mouse to tell them something more.",
+   "mood": "tense",
+   "intensity": 0.6,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.754,
+    "neutral": 0.1501,
+    "anger": 0.046,
+    "fear": 0.027,
+    "sadness": 0.013,
+    "surprise": 0.0064,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 30.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 32,
+   "text": "“You promised to tell me your history, you know,” said Alice, “and why it is you hate—C and D,” she added in a whisper, half afraid that it would be offended again.",
+   "mood": "eerie",
+   "intensity": 0.43,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6739,
+    "anger": 0.2421,
+    "neutral": 0.0443,
+    "disgust": 0.0266,
+    "sadness": 0.0074,
+    "surprise": 0.0037,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Mine is a long and a sad tale!” said the Mouse, turning to Alice, and sighing.",
+   "mood": "melancholic",
+   "intensity": 0.96,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9754,
+    "neutral": 0.0126,
+    "surprise": 0.0047,
+    "disgust": 0.0027,
+    "joy": 0.0026,
+    "fear": 0.0012,
+    "anger": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "“It  is  a long tail, certainly,” said Alice, looking down with wonder at the Mouse’s tail; “but why do you call it sad?” And she kept on puzzling about it while the Mouse was speaking, so that her idea of the tale was something like this:—",
+   "mood": "melancholic",
+   "intensity": 0.02,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.4041,
+    "surprise": 0.3804,
+    "neutral": 0.1171,
+    "fear": 0.0555,
+    "disgust": 0.0192,
+    "anger": 0.015,
+    "joy": 0.0087
+   },
+   "stats": {
+    "avgSentenceLength": 46.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 80,
+   "text": "“Fury said to a mouse, That he met in the house, ‘Let us both go to law:  I  will prosecute  you .—Come, I’ll take no denial; We must have a trial: For really this morning I’ve nothing to do.’ Said the mouse to the cur, ‘Such a trial, dear sir, With no jury or judge, would be wasting our breath.’ ‘I’ll be judge, I’ll be jury,’ Said cunning old Fury: ‘I’ll try the whole cause, and condemn you to death.’”",
+   "mood": "tense",
+   "intensity": 0.4,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "anger": 0.635,
+    "fear": 0.2394,
+    "disgust": 0.073,
+    "sadness": 0.0264,
+    "neutral": 0.0228,
+    "joy": 0.0021,
+    "surprise": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 80.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“You are not attending!” said the Mouse to Alice severely. “What are you thinking of?”",
+   "mood": "tense",
+   "intensity": 0.44,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6533,
+    "disgust": 0.2095,
+    "surprise": 0.0469,
+    "sadness": 0.0395,
+    "neutral": 0.03,
+    "fear": 0.0188,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 7.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“I beg your pardon,” said Alice very humbly: “you had got to the fifth bend, I think?”",
+   "mood": "calm",
+   "intensity": 0.5,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6549,
+    "joy": 0.1576,
+    "disgust": 0.0664,
+    "sadness": 0.0525,
+    "anger": 0.038,
+    "fear": 0.0193,
+    "surprise": 0.0114
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“I had  not! ” cried the Mouse, sharply and very angrily.",
+   "mood": "tense",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9639,
+    "fear": 0.0148,
+    "disgust": 0.0065,
+    "neutral": 0.0056,
+    "surprise": 0.0045,
+    "sadness": 0.0034,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 5.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“A knot!” said Alice, always ready to make herself useful, and looking anxiously about her. “Oh, do let me help to undo it!”",
+   "mood": "tense",
+   "intensity": 0.68,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7936,
+    "anger": 0.1104,
+    "neutral": 0.0352,
+    "sadness": 0.0207,
+    "disgust": 0.0157,
+    "surprise": 0.0155,
+    "joy": 0.0089
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“I shall do nothing of the sort,” said the Mouse, getting up and walking away. “You insult me by talking such nonsense!”",
+   "mood": "tense",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9374,
+    "disgust": 0.0429,
+    "fear": 0.0084,
+    "neutral": 0.0052,
+    "sadness": 0.0042,
+    "surprise": 0.001,
+    "joy": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“I didn’t mean it!” pleaded poor Alice. “But you’re so easily offended, you know!”",
+   "mood": "tense",
+   "intensity": 0.52,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7263,
+    "disgust": 0.2016,
+    "neutral": 0.0242,
+    "surprise": 0.0242,
+    "fear": 0.0125,
+    "sadness": 0.0074,
+    "joy": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "The Mouse only growled in reply.",
+   "mood": "tense",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7143,
+    "disgust": 0.214,
+    "neutral": 0.0454,
+    "sadness": 0.0116,
+    "fear": 0.0095,
+    "surprise": 0.0037,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“Please come back and finish your story!” Alice called after it; and the others all joined in chorus, “Yes, please do!” but the Mouse only shook its head impatiently, and walked a little quicker.",
+   "mood": "tense",
+   "intensity": 0.58,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7474,
+    "fear": 0.1707,
+    "neutral": 0.0349,
+    "surprise": 0.0277,
+    "disgust": 0.0109,
+    "sadness": 0.0046,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 34.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "“What a pity it wouldn’t stay!” sighed the Lory, as soon as it was quite out of sight; and an old Crab took the opportunity of saying to her daughter “Ah, my dear! Let this be a lesson to you never to lose your  temper!” “Hold your tongue, Ma!” said the young Crab, a little snappishly. “You’re enough to try the patience of an oyster!”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3896,
+    "anger": 0.3051,
+    "neutral": 0.1295,
+    "surprise": 0.0693,
+    "sadness": 0.0469,
+    "joy": 0.0377,
+    "fear": 0.022
+   },
+   "stats": {
+    "avgSentenceLength": 21.7,
+    "exclaimQuestionRate": 1.67,
+    "dialogueRate": 2.67
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“I wish I had our Dinah here, I know I do!” said Alice aloud, addressing nobody in particular. “She’d soon fetch it back!”",
+   "mood": "mysterious",
+   "intensity": 0.3,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4952,
+    "neutral": 0.1973,
+    "sadness": 0.1203,
+    "joy": 0.0564,
+    "anger": 0.0532,
+    "disgust": 0.048,
+    "fear": 0.0295
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“And who is Dinah, if I might venture to ask the question?” said the Lory.",
+   "mood": "calm",
+   "intensity": 0.65,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.775,
+    "fear": 0.1275,
+    "surprise": 0.0499,
+    "disgust": 0.0174,
+    "anger": 0.0162,
+    "sadness": 0.0074,
+    "joy": 0.0067
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "Alice replied eagerly, for she was always ready to talk about her pet: “Dinah’s our cat. And she’s such a capital one for catching mice you can’t think! And oh, I wish you could see her after the birds! Why, she’ll eat a little bird as soon as look at it!”",
+   "mood": "mysterious",
+   "intensity": 0.47,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6272,
+    "anger": 0.1544,
+    "disgust": 0.0892,
+    "neutral": 0.0662,
+    "joy": 0.0399,
+    "fear": 0.0118,
+    "sadness": 0.0113
+   },
+   "stats": {
+    "avgSentenceLength": 12.8,
+    "exclaimQuestionRate": 0.75,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 76,
+   "text": "This speech caused a remarkable sensation among the party. Some of the birds hurried off at once: one old Magpie began wrapping itself up very carefully, remarking, “I really must be getting home; the night-air doesn’t suit my throat!” and a Canary called out in a trembling voice to its children, “Come away, my dears! It’s high time you were all in bed!” On various pretexts they all moved off, and Alice was soon left alone.",
+   "mood": "eerie",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "fear": 0.9617,
+    "disgust": 0.01,
+    "anger": 0.0091,
+    "neutral": 0.0075,
+    "surprise": 0.0068,
+    "sadness": 0.0037,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 25.3,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 98,
+   "text": "“I wish I hadn’t mentioned Dinah!” she said to herself in a melancholy tone. “Nobody seems to like her, down here, and I’m sure she’s the best cat in the world! Oh, my dear Dinah! I wonder if I shall ever see you any more!” And here poor Alice began to cry again, for she felt very lonely and low-spirited. In a little while, however, she again heard a little pattering of footsteps in the distance, and she looked up eagerly, half hoping that the Mouse had changed his mind, and was coming back to finish his story.",
+   "mood": "melancholic",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9692,
+    "neutral": 0.0121,
+    "surprise": 0.0091,
+    "disgust": 0.004,
+    "fear": 0.0026,
+    "joy": 0.0021,
+    "anger": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 19.6,
+    "exclaimQuestionRate": 0.8,
+    "dialogueRate": 0.8
+   }
+  }
+ ]
+}

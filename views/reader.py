@@ -39,16 +39,21 @@ def _player(blocks):
 
 
 def _page(doc, blocks):
-    segments = {s["segmentId"]: s for s in doc["segments"][st.session_state.selected_section-1]} if st.session_state.selected_section != 0 else {s["segmentId"]: s for s in [chapter for chapter in doc["segments"]]}
-    body, first = "", True
+    # segmentIds restart in every chapter, so passages are looked up per chapter
+    by_chapter = [{s["segmentId"]: s for s in chapter} for chapter in doc["segments"]]
+    body, first, chapter = "", True, None
     for i, block in enumerate(blocks):
+        if block["chapter"] != chapter:
+            chapter, first = block["chapter"], True
+            body += f'<div class="bp-chapter">Chapter {ui.roman(chapter)}</div>'
+        elif i > 0:
+            body += f'<div class="bp-mvt"><b>{ui.roman(i + 1)}</b>{block["mood"]}</div>'
         paras = ""
         for sid in block["segmentIds"]:
-            paras += f'<p class="{"first" if first else ""}">{escape(" ".join(segments[sid]["text"]))}</p>'
+            paras += f'<p class="{"first" if first else ""}">{escape(" ".join(by_chapter[chapter - 1][sid]["text"]))}</p>'
             first = False
-        marker = "" if i == 0 else f'<div class="bp-mvt"><b>{ui.roman(i + 1)}</b>{block["mood"]}</div>'
         current = "current" if i == st.session_state.now_playing else ""
-        body += f'{marker}<section class="bp-movement {current}">{paras}</section>'
+        body += f'<section class="bp-movement {current}">{paras}</section>'
 
     ui.html(f"""
         <article class="bp-paper">

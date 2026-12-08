@@ -1,0 +1,1086 @@
+{
+ "bookId": 76,
+ "title": "Adventures of Huckleberry Finn",
+ "chapter": 2,
+ "source": "76-2.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:08:28+00:00"
+ },
+ "totalWords": 2372,
+ "moodCounts": {
+  "calm": 30,
+  "tense": 8,
+  "mysterious": 2,
+  "eerie": 2
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 89,
+   "text": "We went tiptoeing along a path amongst the trees back towards the end of the widow’s garden, stooping down so as the branches wouldn’t scrape our heads. When we was passing by the kitchen I fell over a root and made a noise. We scrouched down and laid still. Miss Watson’s big nigger, named Jim, was setting in the kitchen door; we could see him pretty clear, because there was a light behind him. He got up and stretched his neck out about a minute, listening. Then he says:",
+   "mood": "calm",
+   "intensity": 0.38,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "disgust": 0.6188,
+    "fear": 0.2398,
+    "neutral": 0.0785,
+    "anger": 0.0287,
+    "surprise": 0.0207,
+    "sadness": 0.0105,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 14.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Who dah?”",
+   "mood": "mysterious",
+   "intensity": 0.56,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6844,
+    "disgust": 0.1288,
+    "anger": 0.1243,
+    "neutral": 0.0272,
+    "fear": 0.0161,
+    "sadness": 0.0121,
+    "joy": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 133,
+   "text": "He listened some more; then he come tiptoeing down and stood right between us; we could a touched him, nearly. Well, likely it was minutes and minutes that there warn’t a sound, and we all there so close together. There was a place on my ankle that got to itching, but I dasn’t scratch it; and then my ear begun to itch; and next my back, right between my shoulders. Seemed like I’d die if I couldn’t scratch. Well, I’ve noticed that thing plenty times since. If you are with the quality, or at a funeral, or trying to go to sleep when you ain’t sleepy—if you are anywheres where it won’t do for you to scratch, why you will itch all over in upwards of a thousand places. Pretty soon Jim says:",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.2899,
+    "surprise": 0.2235,
+    "fear": 0.201,
+    "disgust": 0.1531,
+    "sadness": 0.08,
+    "anger": 0.0457,
+    "joy": 0.0067
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“Say, who is you? Whar is you? Dog my cats ef I didn’ hear sumf’n. Well, I know what I’s gwyne to do: I’s gwyne to set down here and listen tell I hears it agin.”",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4121,
+    "fear": 0.2233,
+    "surprise": 0.1713,
+    "anger": 0.1173,
+    "disgust": 0.0338,
+    "sadness": 0.0249,
+    "joy": 0.0173
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 142,
+   "text": "So he set down on the ground betwixt me and Tom. He leaned his back up against a tree, and stretched his legs out till one of them most touched one of mine. My nose begun to itch. It itched till the tears come into my eyes. But I dasn’t scratch. Then it begun to itch on the inside. Next I got to itching underneath. I didn’t know how I was going to set still. This miserableness went on as much as six or seven minutes; but it seemed a sight longer than that. I was itching in eleven different places now. I reckoned I couldn’t stand it more’n a minute longer, but I set my teeth hard and got ready to try. Just then Jim begun to breathe heavy; next he begun to snore—and then I was pretty soon comfortable again.",
+   "mood": "calm",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.518,
+    "fear": 0.1324,
+    "sadness": 0.129,
+    "neutral": 0.1276,
+    "surprise": 0.0604,
+    "anger": 0.0287,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 11.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 170,
+   "text": "Tom he made a sign to me—kind of a little noise with his mouth—and we went creeping away on our hands and knees. When we was ten foot off Tom whispered to me, and wanted to tie Jim to the tree for fun. But I said no; he might wake and make a disturbance, and then they’d find out I warn’t in. Then Tom said he hadn’t got candles enough, and he would slip in the kitchen and get some more. I didn’t want him to try. I said Jim might wake up and come. But Tom wanted to resk it; so we slid in there and got three candles, and Tom laid five cents on the table for pay. Then we got out, and I was in a sweat to get away; but nothing would do Tom but he must crawl to where Jim was, on his hands and knees, and play something on him. I waited, and it seemed a good while, everything was so still and lonesome.",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.3207,
+    "neutral": 0.2616,
+    "disgust": 0.1735,
+    "anger": 0.1613,
+    "sadness": 0.0654,
+    "joy": 0.0097,
+    "surprise": 0.0076
+   },
+   "stats": {
+    "avgSentenceLength": 18.9,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 384,
+   "text": "As soon as Tom was back we cut along the path, around the garden fence, and by-and-by fetched up on the steep top of the hill the other side of the house. Tom said he slipped Jim’s hat off of his head and hung it on a limb right over him, and Jim stirred a little, but he didn’t wake. Afterwards Jim said the witches bewitched him and put him in a trance, and rode him all over the State, and then set him under the trees again, and hung his hat on a limb to show who done it. And next time Jim told it he said they rode him down to New Orleans; and, after that, every time he told it he spread it more and more, till by-and-by he said they rode him all over the world, and tired him most to death, and his back was all over saddle-boils. Jim was monstrous proud about it, and he got so he wouldn’t hardly notice the other niggers. Niggers would come miles to hear Jim tell about it, and he was more looked up to than any nigger in that country. Strange niggers would stand with their mouths open and look him all over, same as if he was a wonder. Niggers is always talking about witches in the dark by the kitchen fire; but whenever one was talking and letting on to know all about such things, Jim would happen in and say, “Hm! What you know ’bout witches?” and that nigger was corked up and had to take a back seat. Jim always kept that five-center piece round his neck with a string, and said it was a charm the devil give to him with his own hands, and told him he could cure anybody with it and fetch witches whenever he wanted to just by saying something to it; but he never told what it was he said to it. Niggers would come from all around there and give Jim anything they had, just for a sight of that five-center piece; but they wouldn’t touch it, because the devil had had his hands on it. Jim was most ruined for a servant, because he got stuck up on account of having seen the devil and been rode by witches.",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "slow",
+   "setting": [
+    "fire",
+    "garden",
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.6031,
+    "anger": 0.1731,
+    "neutral": 0.1132,
+    "fear": 0.0492,
+    "surprise": 0.0324,
+    "sadness": 0.0261,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.17
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 110,
+   "text": "Well, when Tom and me got to the edge of the hilltop we looked away down into the village and could see three or four lights twinkling, where there was sick folks, maybe; and the stars over us was sparkling ever so fine; and down by the village was the river, a whole mile broad, and awful still and grand. We went down the hill and found Jo Harper and Ben Rogers, and two or three more of the boys, hid in the old tanyard. So we unhitched a skiff and pulled down the river two mile and a half, to the big scar on the hillside, and went ashore.",
+   "mood": "eerie",
+   "intensity": 0.16,
+   "pacing": "slow",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "fear": 0.5384,
+    "disgust": 0.3784,
+    "surprise": 0.0313,
+    "neutral": 0.0224,
+    "anger": 0.0138,
+    "sadness": 0.0118,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 36.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 106,
+   "text": "We went to a clump of bushes, and Tom made everybody swear to keep the secret, and then showed them a hole in the hill, right in the thickest part of the bushes. Then we lit the candles, and crawled in on our hands and knees. We went about two hundred yards, and then the cave opened up. Tom poked about amongst the passages, and pretty soon ducked under a wall where you wouldn’t a noticed that there was a hole. We went along a narrow place and got into a kind of room, all damp and sweaty and cold, and there we stopped. Tom says:",
+   "mood": "calm",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "disgust": 0.5825,
+    "neutral": 0.1889,
+    "fear": 0.1293,
+    "surprise": 0.0507,
+    "anger": 0.0361,
+    "sadness": 0.0093,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 17.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“Now, we’ll start this band of robbers and call it Tom Sawyer’s Gang. Everybody that wants to join has got to take an oath, and write his name in blood.”",
+   "mood": "calm",
+   "intensity": 0.8,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.863,
+    "disgust": 0.0623,
+    "anger": 0.0476,
+    "fear": 0.0167,
+    "sadness": 0.0043,
+    "surprise": 0.0031,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 177,
+   "text": "Everybody was willing. So Tom got out a sheet of paper that he had wrote the oath on, and read it. It swore every boy to stick to the band, and never tell any of the secrets; and if anybody done anything to any boy in the band, whichever boy was ordered to kill that person and his family must do it, and he mustn’t eat and he mustn’t sleep till he had killed them and hacked a cross in their breasts, which was the sign of the band. And nobody that didn’t belong to the band could use that mark, and if he did he must be sued; and if he done it again he must be killed. And if anybody that belonged to the band told the secrets, he must have his throat cut, and then have his carcass burnt up and the ashes scattered all around, and his name blotted off of the list with blood and never mentioned again by the gang, but have a curse put on it and be forgot forever.",
+   "mood": "tense",
+   "intensity": 0.56,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.716,
+    "disgust": 0.1528,
+    "neutral": 0.0933,
+    "fear": 0.0169,
+    "sadness": 0.0164,
+    "surprise": 0.0028,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 35.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 42,
+   "text": "Everybody said it was a real beautiful oath, and asked Tom if he got it out of his own head. He said, some of it, but the rest was out of pirate-books and robber-books, and every gang that was high-toned had it.",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9022,
+    "disgust": 0.0468,
+    "anger": 0.024,
+    "surprise": 0.0137,
+    "joy": 0.0076,
+    "sadness": 0.0035,
+    "fear": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "Some thought it would be good to kill the  families  of boys that told the secrets. Tom said it was a good idea, so he took a pencil and wrote it in. Then Ben Rogers says:",
+   "mood": "calm",
+   "intensity": 0.36,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5767,
+    "anger": 0.2191,
+    "disgust": 0.0872,
+    "surprise": 0.0499,
+    "fear": 0.0309,
+    "sadness": 0.0214,
+    "joy": 0.0147
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Here’s Huck Finn, he hain’t got no family; what you going to do ’bout him?”",
+   "mood": "tense",
+   "intensity": 0.46,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.611,
+    "disgust": 0.1528,
+    "neutral": 0.1099,
+    "fear": 0.0627,
+    "surprise": 0.033,
+    "sadness": 0.0191,
+    "joy": 0.0115
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Well, hain’t he got a father?” says Tom Sawyer.",
+   "mood": "calm",
+   "intensity": 0.0,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3359,
+    "disgust": 0.3349,
+    "surprise": 0.1491,
+    "anger": 0.096,
+    "sadness": 0.0452,
+    "fear": 0.0242,
+    "joy": 0.0146
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "“Yes, he’s got a father, but you can’t never find him these days. He used to lay drunk with the hogs in the tanyard, but he hain’t been seen in these parts for a year or more.”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5013,
+    "disgust": 0.4244,
+    "surprise": 0.0237,
+    "sadness": 0.0191,
+    "anger": 0.0176,
+    "fear": 0.0114,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 18.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 76,
+   "text": "They talked it over, and they was going to rule me out, because they said every boy must have a family or somebody to kill, or else it wouldn’t be fair and square for the others. Well, nobody could think of anything to do—everybody was stumped, and set still. I was most ready to cry; but all at once I thought of a way, and so I offered them Miss Watson—they could kill her. Everybody said:",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.312,
+    "neutral": 0.2637,
+    "fear": 0.213,
+    "disgust": 0.1515,
+    "sadness": 0.0328,
+    "surprise": 0.0182,
+    "joy": 0.0088
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“Oh, she’ll do. That’s all right. Huck can come in.”",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8992,
+    "anger": 0.0371,
+    "disgust": 0.0308,
+    "fear": 0.0127,
+    "joy": 0.0122,
+    "sadness": 0.0061,
+    "surprise": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 3.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "Then they all stuck a pin in their fingers to get blood to sign with, and I made my mark on the paper.",
+   "mood": "calm",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4765,
+    "disgust": 0.3109,
+    "anger": 0.1572,
+    "surprise": 0.0284,
+    "sadness": 0.0142,
+    "fear": 0.0087,
+    "joy": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“Now,” says Ben Rogers, “what’s the line of business of this Gang?”",
+   "mood": "calm",
+   "intensity": 0.78,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8375,
+    "anger": 0.0562,
+    "disgust": 0.0477,
+    "surprise": 0.0286,
+    "fear": 0.0243,
+    "sadness": 0.0042,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Nothing only robbery and murder,” Tom said.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4581,
+    "fear": 0.3506,
+    "disgust": 0.1132,
+    "neutral": 0.0515,
+    "sadness": 0.0209,
+    "surprise": 0.0041,
+    "joy": 0.0016
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“But who are we going to rob?—houses, or cattle, or—”",
+   "mood": "tense",
+   "intensity": 0.24,
+   "pacing": "fast",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "fear": 0.5343,
+    "neutral": 0.2943,
+    "anger": 0.0991,
+    "surprise": 0.0316,
+    "disgust": 0.0278,
+    "sadness": 0.0094,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "“Stuff! stealing cattle and such things ain’t robbery; it’s burglary,” says Tom Sawyer. “We ain’t burglars. That ain’t no sort of style. We are highwaymen. We stop stages and carriages on the road, with masks on, and kill the people and take their watches and money.”",
+   "mood": "tense",
+   "intensity": 0.41,
+   "pacing": "medium",
+   "setting": [
+    "road"
+   ],
+   "emotions": {
+    "anger": 0.5758,
+    "fear": 0.1644,
+    "disgust": 0.1357,
+    "neutral": 0.1063,
+    "sadness": 0.008,
+    "surprise": 0.0067,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 7.7,
+    "exclaimQuestionRate": 0.17,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Must we always kill the people?”",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4635,
+    "fear": 0.2873,
+    "disgust": 0.1395,
+    "neutral": 0.0845,
+    "sadness": 0.0177,
+    "surprise": 0.006,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“Oh, certainly. It’s best. Some authorities think different, but mostly it’s considered best to kill them—except some that you bring to the cave here, and keep them till they’re ransomed.”",
+   "mood": "calm",
+   "intensity": 0.28,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5512,
+    "disgust": 0.2745,
+    "anger": 0.0992,
+    "fear": 0.0477,
+    "sadness": 0.0123,
+    "joy": 0.0106,
+    "surprise": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“Ransomed? What’s that?”",
+   "mood": "mysterious",
+   "intensity": 0.61,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7591,
+    "neutral": 0.1457,
+    "anger": 0.0412,
+    "disgust": 0.0223,
+    "fear": 0.0219,
+    "sadness": 0.0068,
+    "joy": 0.0031
+   },
+   "stats": {
+    "avgSentenceLength": 1.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“I don’t know. But that’s what they do. I’ve seen it in books; and so of course that’s what we’ve got to do.”",
+   "mood": "calm",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9334,
+    "disgust": 0.0299,
+    "anger": 0.0135,
+    "surprise": 0.0115,
+    "fear": 0.0045,
+    "sadness": 0.0039,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 7.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“But how can we do it if we don’t know what it is?”",
+   "mood": "calm",
+   "intensity": 0.59,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6804,
+    "anger": 0.0907,
+    "surprise": 0.0877,
+    "fear": 0.0684,
+    "disgust": 0.051,
+    "sadness": 0.0196,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“Why, blame it all, we’ve  got  to do it. Don’t I tell you it’s in the books? Do you want to go to doing different from what’s in the books, and get things all muddled up?”",
+   "mood": "tense",
+   "intensity": 0.72,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7857,
+    "disgust": 0.0613,
+    "neutral": 0.0466,
+    "sadness": 0.0439,
+    "surprise": 0.0315,
+    "fear": 0.0266,
+    "joy": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "“Oh, that’s all very fine to  say , Tom Sawyer, but how in the nation are these fellows going to be ransomed if we don’t know how to do it to them?—that’s the thing  I  want to get at. Now, what do you  reckon  it is?”",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.2851,
+    "fear": 0.2323,
+    "anger": 0.1777,
+    "surprise": 0.1559,
+    "disgust": 0.0935,
+    "sadness": 0.0421,
+    "joy": 0.0135
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Well, I don’t know. But per’aps if we keep them till they’re ransomed, it means that we keep them till they’re dead.”",
+   "mood": "calm",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8328,
+    "disgust": 0.0838,
+    "anger": 0.045,
+    "sadness": 0.0172,
+    "fear": 0.0115,
+    "surprise": 0.0066,
+    "joy": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“Now, that’s something  like . That’ll answer. Why couldn’t you said that before? We’ll keep them till they’re ransomed to death; and a bothersome lot they’ll be, too—eating up everything, and always trying to get loose.”",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3837,
+    "neutral": 0.2931,
+    "disgust": 0.2079,
+    "fear": 0.0562,
+    "sadness": 0.0324,
+    "surprise": 0.0186,
+    "joy": 0.0081
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“How you talk, Ben Rogers. How can they get loose when there’s a guard over them, ready to shoot them down if they move a peg?”",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.328,
+    "neutral": 0.2702,
+    "fear": 0.2122,
+    "disgust": 0.1102,
+    "surprise": 0.0648,
+    "sadness": 0.0108,
+    "joy": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "“A guard! Well, that  is  good. So somebody’s got to set up all night and never get any sleep, just so as to watch them. I think that’s foolishness. Why can’t a body take a club and ransom them as soon as they get here?”",
+   "mood": "tense",
+   "intensity": 0.56,
+   "pacing": "fast",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "disgust": 0.7125,
+    "anger": 0.1573,
+    "neutral": 0.0694,
+    "fear": 0.0224,
+    "surprise": 0.0196,
+    "sadness": 0.0152,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.4,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 66,
+   "text": "“Because it ain’t in the books so—that’s why. Now, Ben Rogers, do you want to do things regular, or don’t you?—that’s the idea. Don’t you reckon that the people that made the books knows what’s the correct thing to do? Do you reckon  you  can learn ’em anything? Not by a good deal. No, sir, we’ll just go on and ransom them in the regular way.”",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3964,
+    "disgust": 0.271,
+    "anger": 0.2658,
+    "fear": 0.0284,
+    "surprise": 0.021,
+    "sadness": 0.0137,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“All right. I don’t mind; but I say it’s a fool way, anyhow. Say, do we kill the women, too?”",
+   "mood": "tense",
+   "intensity": 0.56,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.7383,
+    "disgust": 0.1736,
+    "fear": 0.0369,
+    "neutral": 0.0344,
+    "sadness": 0.0089,
+    "joy": 0.0044,
+    "surprise": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 6.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 58,
+   "text": "“Well, Ben Rogers, if I was as ignorant as you I wouldn’t let on. Kill the women? No; nobody ever saw anything in the books like that. You fetch them to the cave, and you’re always as polite as pie to them; and by-and-by they fall in love with you, and never want to go home any more.”",
+   "mood": "calm",
+   "intensity": 0.29,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5198,
+    "disgust": 0.2261,
+    "anger": 0.1782,
+    "joy": 0.0319,
+    "sadness": 0.0201,
+    "fear": 0.0195,
+    "surprise": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 14.5,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "“Well, if that’s the way I’m agreed, but I don’t take no stock in it. Mighty soon we’ll have the cave so cluttered up with women, and fellows waiting to be ransomed, that there won’t be no place for the robbers. But go ahead, I ain’t got nothing to say.”",
+   "mood": "calm",
+   "intensity": 0.41,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6074,
+    "disgust": 0.2024,
+    "anger": 0.0778,
+    "fear": 0.0667,
+    "sadness": 0.0352,
+    "joy": 0.0062,
+    "surprise": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 16.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "Little Tommy Barnes was asleep now, and when they waked him up he was scared, and cried, and said he wanted to go home to his ma, and didn’t want to be a robber any more.",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9776,
+    "neutral": 0.0085,
+    "sadness": 0.0051,
+    "anger": 0.0038,
+    "surprise": 0.0019,
+    "disgust": 0.0018,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 36.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 55,
+   "text": "So they all made fun of him, and called him cry-baby, and that made him mad, and he said he would go straight and tell all the secrets. But Tom give him five cents to keep quiet, and said we would all go home and meet next week, and rob somebody and kill some people.",
+   "mood": "tense",
+   "intensity": 0.51,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6611,
+    "neutral": 0.1487,
+    "disgust": 0.1233,
+    "sadness": 0.0192,
+    "fear": 0.019,
+    "joy": 0.0176,
+    "surprise": 0.011
+   },
+   "stats": {
+    "avgSentenceLength": 27.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 71,
+   "text": "Ben Rogers said he couldn’t get out much, only Sundays, and so he wanted to begin next Sunday; but all the boys said it would be wicked to do it on Sunday, and that settled the thing. They agreed to get together and fix a day as soon as they could, and then we elected Tom Sawyer first captain and Jo Harper second captain of the Gang, and so started home.",
+   "mood": "calm",
+   "intensity": 0.54,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6381,
+    "disgust": 0.1014,
+    "sadness": 0.0978,
+    "anger": 0.076,
+    "joy": 0.066,
+    "surprise": 0.0152,
+    "fear": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 35.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "I clumb up the shed and crept into my window just before day was breaking. My new clothes was all greased up and clayey, and I was dog-tired.",
+   "mood": "calm",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4373,
+    "sadness": 0.1813,
+    "neutral": 0.168,
+    "fear": 0.0823,
+    "anger": 0.076,
+    "surprise": 0.051,
+    "joy": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

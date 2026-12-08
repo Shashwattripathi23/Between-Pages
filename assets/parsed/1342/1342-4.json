@@ -1,0 +1,432 @@
+{
+ "bookId": 1342,
+ "title": "Pride and Prejudice",
+ "chapter": 4,
+ "source": "1342-4.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:12:26+00:00"
+ },
+ "totalWords": 1060,
+ "moodCounts": {
+  "calm": 9,
+  "joyful": 3,
+  "mysterious": 2,
+  "eerie": 1,
+  "tense": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "When Jane and Elizabeth were alone, the former, who had been cautious in her praise of Mr. Bingley before, expressed to her sister how very much she admired him.",
+   "mood": "joyful",
+   "intensity": 0.38,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.602,
+    "disgust": 0.2189,
+    "neutral": 0.1154,
+    "fear": 0.0233,
+    "sadness": 0.0206,
+    "anger": 0.0146,
+    "surprise": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 14.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“He is just what a young man ought to be,” said she, “sensible, good-humoured, lively; and I never saw such happy manners! so much ease, with such perfect good breeding!”",
+   "mood": "joyful",
+   "intensity": 0.86,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9049,
+    "neutral": 0.0434,
+    "disgust": 0.0317,
+    "anger": 0.0083,
+    "sadness": 0.0056,
+    "surprise": 0.0053,
+    "fear": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“He is also handsome,” replied Elizabeth, “which a young man ought likewise to be if he possibly can. His character is thereby complete.”",
+   "mood": "calm",
+   "intensity": 0.74,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8315,
+    "joy": 0.0893,
+    "disgust": 0.051,
+    "surprise": 0.0109,
+    "anger": 0.0088,
+    "sadness": 0.0056,
+    "fear": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I was very much flattered by his asking me to dance a second time. I did not expect such a compliment.”",
+   "mood": "mysterious",
+   "intensity": 0.68,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7791,
+    "anger": 0.1039,
+    "neutral": 0.0375,
+    "disgust": 0.0337,
+    "fear": 0.027,
+    "joy": 0.0128,
+    "sadness": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 82,
+   "text": "“Did not you?  I  did for you. But that is one great difference between us. Compliments always take  you  by surprise, and  me  never. What could be more natural than his asking you again? He could not help seeing that you were about five times as pretty as every other woman in the room. No thanks to his gallantry for that. Well, he certainly is very agreeable, and I give you leave to like him. You have liked many a stupider person.”",
+   "mood": "mysterious",
+   "intensity": 0.22,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "surprise": 0.5115,
+    "neutral": 0.2872,
+    "joy": 0.1583,
+    "disgust": 0.014,
+    "anger": 0.0139,
+    "sadness": 0.011,
+    "fear": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 9.1,
+    "exclaimQuestionRate": 0.22,
+    "dialogueRate": 0.22
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“Dear Lizzy!”",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4532,
+    "joy": 0.201,
+    "surprise": 0.1407,
+    "anger": 0.1241,
+    "sadness": 0.039,
+    "fear": 0.0277,
+    "disgust": 0.0144
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 45,
+   "text": "“Oh, you are a great deal too apt, you know, to like people in general. You never see a fault in anybody. All the world are good and agreeable in your eyes. I never heard you speak ill of a human being in my life.”",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6765,
+    "disgust": 0.2406,
+    "joy": 0.0321,
+    "anger": 0.0318,
+    "surprise": 0.0074,
+    "sadness": 0.0061,
+    "fear": 0.0056
+   },
+   "stats": {
+    "avgSentenceLength": 11.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“I would wish not to be hasty in censuring anyone; but I always speak what I think.”",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6623,
+    "fear": 0.2243,
+    "disgust": 0.0389,
+    "sadness": 0.0345,
+    "joy": 0.0201,
+    "anger": 0.0173,
+    "surprise": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 84,
+   "text": "“I know you do: and it is  that  which makes the wonder. With  your good sense, to be so honestly blind to the follies and nonsense of others! Affectation of candour is common enough; one meets with it everywhere. But to be candid without ostentation or design,to take the good of everybody’s character and make it still better, and say nothing of the bad,belongs to you alone. And so, you like this man’s sisters, too, do you? Their manners are not equal to his.”",
+   "mood": "calm",
+   "intensity": 0.28,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5471,
+    "joy": 0.265,
+    "disgust": 0.0628,
+    "surprise": 0.0456,
+    "anger": 0.0419,
+    "sadness": 0.0298,
+    "fear": 0.0078
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "“Certainly not, at first; but they are very pleasing women when you converse with them. Miss Bingley is to live with her brother, and keep his house; and I am much mistaken if we shall not find a very charming neighbour in her.”",
+   "mood": "calm",
+   "intensity": 0.1,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "neutral": 0.4265,
+    "disgust": 0.3234,
+    "joy": 0.1038,
+    "fear": 0.0732,
+    "sadness": 0.0374,
+    "anger": 0.0225,
+    "surprise": 0.0132
+   },
+   "stats": {
+    "avgSentenceLength": 21.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 172,
+   "text": "Elizabeth listened in silence, but was not convinced: their behaviour at the assembly had not been calculated to please in general; and with more quickness of observation and less pliancy of temper than her sister, and with a judgment, too, unassailed by any attention to herself, she was very little disposed to approve them. They were, in fact, very fine ladies; not deficient in good-humour when they were pleased, nor in the power of being agreeable where they chose it; but proud and conceited. They were rather handsome; had been educated in one of the first private seminaries in town; had a fortune of twenty thousand pounds; were in the habit of spending more than they ought, and of associating with people of rank; and were, therefore, in every respect entitled to think well of themselves and meanly of others. They were of a respectable family in the north of England; a circumstance more deeply impressed on their memories than that their brother’s fortune and their own had been acquired by trade.",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3919,
+    "neutral": 0.3082,
+    "joy": 0.2038,
+    "anger": 0.0385,
+    "sadness": 0.0265,
+    "surprise": 0.0234,
+    "fear": 0.0076
+   },
+   "stats": {
+    "avgSentenceLength": 43.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 92,
+   "text": "Mr. Bingley inherited property to the amount of nearly a hundred thousand pounds from his father, who had intended to purchase an estate, but did not live to do it. Mr. Bingley intended it likewise, and sometimes made choice of his county; but, as he was now provided with a good house and the liberty of a manor, it was doubtful to many of those who best knew the easiness of his temper, whether he might not spend the remainder of his days at Netherfield, and leave the next generation to purchase.",
+   "mood": "calm",
+   "intensity": 0.38,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "neutral": 0.5964,
+    "disgust": 0.2145,
+    "anger": 0.0825,
+    "sadness": 0.0557,
+    "surprise": 0.0212,
+    "fear": 0.0186,
+    "joy": 0.011
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 118,
+   "text": "His sisters were very anxious for his having an estate of his own; but though he was now established only as a tenant, Miss Bingley was by no means unwilling to preside at his table; nor was Mrs. Hurst, who had married a man of more fashion than fortune, less disposed to consider his house as her home when it suited her. Mr. Bingley had not been of age two years when he was tempted, by an accidental recommendation, to look at Netherfield House. He did look at it, and into it, for half an hour; was pleased with the situation and the principal rooms, satisfied with what the owner said in its praise, and took it immediately.",
+   "mood": "eerie",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [
+    "house",
+    "room"
+   ],
+   "emotions": {
+    "fear": 0.466,
+    "joy": 0.2998,
+    "neutral": 0.1425,
+    "sadness": 0.0364,
+    "anger": 0.0265,
+    "disgust": 0.0232,
+    "surprise": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 23.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 128,
+   "text": "Between him and Darcy there was a very steady friendship, in spite of a great opposition of character. Bingley was endeared to Darcy by the easiness, openness, and ductility of his temper, though no disposition could offer a greater contrast to his own, and though with his own he never appeared dissatisfied. On the strength of Darcy’s regard, Bingley had the firmest reliance, and of his judgment the highest opinion. In understanding, Darcy was the superior. Bingley was by no means deficient; but Darcy was clever. He was at the same time haughty, reserved, and fastidious; and his manners, though well bred, were not inviting. In that respect his friend had greatly the advantage. Bingley was sure of being liked wherever he appeared; Darcy was continually giving offence.",
+   "mood": "tense",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7727,
+    "anger": 0.1023,
+    "neutral": 0.095,
+    "sadness": 0.0163,
+    "joy": 0.0102,
+    "fear": 0.002,
+    "surprise": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 113,
+   "text": "The manner in which they spoke of the Meryton assembly was sufficiently characteristic. Bingley had never met with pleasanter people or prettier girls in his life; everybody had been most kind and attentive to him; there had been no formality, no stiffness; he had soon felt acquainted with all the room; and as to Miss Bennet, he could not conceive an angel more beautiful. Darcy, on the contrary, had seen a collection of people in whom there was little beauty and no fashion, for none of whom he had felt the smallest interest, and from none received either attention or pleasure. Miss Bennet he acknowledged to be pretty; but she smiled too much.",
+   "mood": "calm",
+   "intensity": 0.45,
+   "pacing": "slow",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "disgust": 0.6195,
+    "neutral": 0.1723,
+    "joy": 0.1314,
+    "sadness": 0.0425,
+    "surprise": 0.0161,
+    "anger": 0.0142,
+    "fear": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 28.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "Mrs. Hurst and her sister allowed it to be so; but still they admired her and liked her, and pronounced her to be a sweet girl, and one whom they should not object to know more of. Miss Bennet was therefore established as a sweet girl; and their brother felt authorized by such commendation to think of her as he chose.",
+   "mood": "joyful",
+   "intensity": 0.08,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.415,
+    "disgust": 0.3336,
+    "neutral": 0.1504,
+    "anger": 0.0791,
+    "sadness": 0.0144,
+    "surprise": 0.0057,
+    "fear": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 20.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

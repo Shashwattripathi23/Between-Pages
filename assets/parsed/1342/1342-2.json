@@ -1,0 +1,699 @@
+{
+ "bookId": 1342,
+ "title": "Pride and Prejudice",
+ "chapter": 2,
+ "source": "1342-2.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:12:19+00:00"
+ },
+ "totalWords": 800,
+ "moodCounts": {
+  "calm": 14,
+  "tense": 4,
+  "mysterious": 3,
+  "melancholic": 3,
+  "joyful": 2,
+  "eerie": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 70,
+   "text": "Mr. Bennet was among the earliest of those who waited on Mr. Bingley. He had always intended to visit him, though to the last always assuring his wife that he should not go; and till the evening after the visit was paid she had no knowledge of it. It was then disclosed in the following manner. Observing his second daughter employed in trimming a hat, he suddenly addressed her with,",
+   "mood": "mysterious",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.701,
+    "neutral": 0.1657,
+    "fear": 0.0532,
+    "anger": 0.0391,
+    "disgust": 0.0205,
+    "sadness": 0.0155,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 11.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“I hope Mr. Bingley will like it, Lizzy.”",
+   "mood": "calm",
+   "intensity": 0.81,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8846,
+    "joy": 0.0702,
+    "sadness": 0.0132,
+    "surprise": 0.0118,
+    "disgust": 0.0096,
+    "anger": 0.0077,
+    "fear": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“We are not in a way to know  what  Mr. Bingley likes,” said her mother, resentfully, “since we are not to visit.”",
+   "mood": "tense",
+   "intensity": 0.93,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9521,
+    "sadness": 0.02,
+    "neutral": 0.0136,
+    "disgust": 0.0085,
+    "fear": 0.0029,
+    "surprise": 0.0019,
+    "joy": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“But you forget, mamma,” said Elizabeth, “that we shall meet him at the assemblies, and that Mrs. Long has promised to introduce him.”",
+   "mood": "calm",
+   "intensity": 0.82,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8693,
+    "joy": 0.0469,
+    "disgust": 0.0338,
+    "anger": 0.0166,
+    "sadness": 0.0146,
+    "surprise": 0.0119,
+    "fear": 0.0069
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“I do not believe Mrs. Long will do any such thing. She has two nieces of her own. She is a selfish, hypocritical woman, and I have no opinion of her.”",
+   "mood": "tense",
+   "intensity": 0.09,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5111,
+    "disgust": 0.424,
+    "neutral": 0.0487,
+    "sadness": 0.0073,
+    "fear": 0.0046,
+    "surprise": 0.003,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 7.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“No more have I,” said Mr. Bennet; “and I am glad to find that you do not depend on her serving you.”",
+   "mood": "joyful",
+   "intensity": 0.98,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9834,
+    "neutral": 0.0073,
+    "sadness": 0.0032,
+    "disgust": 0.0024,
+    "surprise": 0.002,
+    "anger": 0.0013,
+    "fear": 0.0004
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "Mrs. Bennet deigned not to make any reply; but, unable to contain herself, began scolding one of her daughters.",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5373,
+    "anger": 0.426,
+    "sadness": 0.0208,
+    "neutral": 0.0098,
+    "fear": 0.0037,
+    "surprise": 0.0013,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“Don’t keep coughing so, Kitty, for heaven’s sake! Have a little compassion on my nerves. You tear them to pieces.”",
+   "mood": "tense",
+   "intensity": 0.49,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6406,
+    "fear": 0.1515,
+    "disgust": 0.115,
+    "neutral": 0.0702,
+    "sadness": 0.0163,
+    "surprise": 0.0042,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 6.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Kitty has no discretion in her coughs,” said her father; “she times them ill.”",
+   "mood": "calm",
+   "intensity": 0.43,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6127,
+    "disgust": 0.1839,
+    "sadness": 0.1009,
+    "fear": 0.0696,
+    "anger": 0.0243,
+    "surprise": 0.0059,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“I do not cough for my own amusement,” replied Kitty, fretfully. “When is your next ball to be, Lizzy?”",
+   "mood": "tense",
+   "intensity": 0.72,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8222,
+    "neutral": 0.106,
+    "anger": 0.0304,
+    "sadness": 0.0202,
+    "joy": 0.0086,
+    "disgust": 0.0068,
+    "surprise": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“To-morrow fortnight.”",
+   "mood": "calm",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8974,
+    "sadness": 0.0477,
+    "disgust": 0.0196,
+    "joy": 0.0116,
+    "fear": 0.0111,
+    "surprise": 0.0083,
+    "anger": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "“Ay, so it is,” cried her mother, “and Mrs. Long does not come back till the day before; so, it will be impossible for her to introduce him, for she will not know him herself.”",
+   "mood": "calm",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4851,
+    "sadness": 0.2804,
+    "disgust": 0.0998,
+    "fear": 0.0833,
+    "anger": 0.0263,
+    "surprise": 0.0198,
+    "joy": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 17.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“Then, my dear, you may have the advantage of your friend, and introduce Mr. Bingley to  her .”",
+   "mood": "calm",
+   "intensity": 0.89,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9128,
+    "joy": 0.0218,
+    "fear": 0.0207,
+    "anger": 0.0157,
+    "disgust": 0.0151,
+    "sadness": 0.0071,
+    "surprise": 0.0068
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“Impossible, Mr. Bennet, impossible, when I am not acquainted with him myself; how can you be so teasing?”",
+   "mood": "mysterious",
+   "intensity": 0.5,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.6303,
+    "anger": 0.1284,
+    "disgust": 0.0889,
+    "fear": 0.0684,
+    "neutral": 0.0596,
+    "sadness": 0.0211,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 68,
+   "text": "“I honour your circumspection. A fortnight’s acquaintance is certainly very little. One cannot know what a man really is by the end of a fortnight. But if  we  do not venture, somebody else will; and after all, Mrs. Long and her nieces must stand their chance; and, therefore, as she will think it an act of kindness, if you decline the office, I will take it on myself.”",
+   "mood": "calm",
+   "intensity": 0.62,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7208,
+    "joy": 0.0977,
+    "disgust": 0.0911,
+    "anger": 0.0524,
+    "sadness": 0.0191,
+    "fear": 0.017,
+    "surprise": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 13.6,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "The girls stared at their father. Mrs. Bennet said only, “Nonsense, nonsense!”",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4966,
+    "disgust": 0.4621,
+    "neutral": 0.0159,
+    "fear": 0.0151,
+    "sadness": 0.0059,
+    "surprise": 0.0028,
+    "joy": 0.0014
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 58,
+   "text": "“What can be the meaning of that emphatic exclamation?” cried he. “Do you consider the forms of introduction, and the stress that is laid on them, as nonsense? I cannot quite agree with you  there . What say you, Mary? For you are a young lady of deep reflection, I know, and read great books, and make extracts.”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4101,
+    "anger": 0.2524,
+    "neutral": 0.2042,
+    "surprise": 0.0965,
+    "fear": 0.0246,
+    "sadness": 0.0103,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 11.6,
+    "exclaimQuestionRate": 0.6,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "Mary wished to say something very sensible, but knew not how.",
+   "mood": "melancholic",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9625,
+    "neutral": 0.0142,
+    "disgust": 0.0089,
+    "fear": 0.0052,
+    "anger": 0.0041,
+    "surprise": 0.0041,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“While Mary is adjusting her ideas,” he continued, “let us return to Mr. Bingley.”",
+   "mood": "calm",
+   "intensity": 0.76,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8302,
+    "disgust": 0.0741,
+    "sadness": 0.0342,
+    "anger": 0.0289,
+    "fear": 0.0241,
+    "joy": 0.0061,
+    "surprise": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“I am sick of Mr. Bingley,” cried his wife.",
+   "mood": "melancholic",
+   "intensity": 0.54,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.696,
+    "disgust": 0.1588,
+    "fear": 0.0666,
+    "neutral": 0.0571,
+    "anger": 0.0099,
+    "surprise": 0.009,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 4.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 50,
+   "text": "“I am sorry to hear  that ; but why did you not tell me so before? If I had known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape the acquaintance now.”",
+   "mood": "melancholic",
+   "intensity": 0.77,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.8566,
+    "surprise": 0.0899,
+    "neutral": 0.0329,
+    "fear": 0.0116,
+    "disgust": 0.0034,
+    "anger": 0.0028,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 16.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "The astonishment of the ladies was just what he wishedthat of Mrs. Bennet perhaps surpassing the rest; though when the first tumult of joy was over, she began to declare that it was what she had expected all the while.",
+   "mood": "mysterious",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9733,
+    "fear": 0.0104,
+    "joy": 0.0056,
+    "neutral": 0.0047,
+    "anger": 0.0023,
+    "disgust": 0.0019,
+    "sadness": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 62,
+   "text": "“How good it was in you, my dear Mr. Bennet! But I knew I should persuade you at last. I was sure you loved your girls too well to neglect such an acquaintance. Well, how pleased I am! And it is such a good joke, too, that you should have gone this morning, and never said a word about it till now.”",
+   "mood": "joyful",
+   "intensity": 0.85,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9079,
+    "surprise": 0.057,
+    "neutral": 0.016,
+    "sadness": 0.0082,
+    "anger": 0.0066,
+    "disgust": 0.0033,
+    "fear": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 10.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“Now, Kitty, you may cough as much as you choose,” said Mr. Bennet; and, as he spoke, he left the room, fatigued with the raptures of his wife.",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "neutral": 0.4543,
+    "disgust": 0.4201,
+    "fear": 0.0454,
+    "sadness": 0.0395,
+    "anger": 0.0274,
+    "surprise": 0.0066,
+    "joy": 0.0066
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 84,
+   "text": "“What an excellent father you have, girls,” said she, when the door was shut. “I do not know how you will ever make him amends for his kindness; or me either, for that matter. At our time of life, it is not so pleasant, I can tell you, to be making new acquaintances every day; but for your sakes we would do anything. Lydia, my love, though you  are the youngest, I dare say Mr. Bingley will dance with you at the next ball.”",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4438,
+    "disgust": 0.3536,
+    "joy": 0.0552,
+    "anger": 0.0548,
+    "sadness": 0.0547,
+    "surprise": 0.0245,
+    "fear": 0.0133
+   },
+   "stats": {
+    "avgSentenceLength": 16.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“Oh,” said Lydia, stoutly, “I am not afraid; for though I  am  the youngest, I’m the tallest.”",
+   "mood": "eerie",
+   "intensity": 0.98,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9818,
+    "neutral": 0.0064,
+    "sadness": 0.004,
+    "joy": 0.0038,
+    "anger": 0.002,
+    "disgust": 0.0013,
+    "surprise": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "The rest of the evening was spent in conjecturing how soon he would return Mr. Bennet’s visit, and determining when they should ask him to dinner.",
+   "mood": "calm",
+   "intensity": 0.77,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8212,
+    "fear": 0.0511,
+    "sadness": 0.0386,
+    "joy": 0.0366,
+    "disgust": 0.0332,
+    "anger": 0.0146,
+    "surprise": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

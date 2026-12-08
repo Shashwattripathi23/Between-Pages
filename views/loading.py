@@ -1,5 +1,3 @@
-import time
-
 import streamlit as st
 
 import ui
@@ -18,9 +16,13 @@ def _tuning(active: int) -> str:
 
 
 def _programme(analysis, manifest):
-    rows = ""
+    rows, chapter = "", None
+    multi = len({b["chapter"] for b in analysis["blocks"]}) > 1
     for i, (block, track) in enumerate(zip(analysis["blocks"], manifest["tracks"]), start=1):
         start, end = block["estStart"], block["estStart"] + block["estDuration"]
+        if multi and block["chapter"] != chapter:
+            chapter = block["chapter"]
+            rows += f'<div class="bp-mv-chapter">Chapter {ui.roman(chapter)}</div>'
         rows += f"""
             <div class="bp-mv"><span class="n">{ui.roman(i)}</span>
               <div class="body">
@@ -51,12 +53,8 @@ def render():
         slot = st.empty()
         slot.markdown(_tuning(0), unsafe_allow_html=True)
         st.session_state.analysis = text_analyzer.analyze(doc, st.session_state.selected_section, st.session_state.reading_test["wpm"])
-        time.sleep(0.7)  # dummy delay
-        slot.markdown(_tuning(1), unsafe_allow_html=True)
-        time.sleep(0.7)
         slot.markdown(_tuning(2), unsafe_allow_html=True)
         st.session_state.manifest = music_generator.generate(st.session_state.analysis)
-        time.sleep(0.7)
         slot.empty()
 
     _programme(st.session_state.analysis, st.session_state.manifest)

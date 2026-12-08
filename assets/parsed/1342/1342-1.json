@@ -1,0 +1,873 @@
+{
+ "bookId": 1342,
+ "title": "Pride and Prejudice",
+ "chapter": 1,
+ "source": "1342-1.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:12:17+00:00"
+ },
+ "totalWords": 848,
+ "moodCounts": {
+  "calm": 26,
+  "tense": 3,
+  "joyful": 3,
+  "mysterious": 1,
+  "eerie": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+   "mood": "calm",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6658,
+    "sadness": 0.1659,
+    "disgust": 0.1104,
+    "anger": 0.041,
+    "fear": 0.0067,
+    "joy": 0.0065,
+    "surprise": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 48,
+   "text": "However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
+   "mood": "calm",
+   "intensity": 0.64,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7677,
+    "disgust": 0.1254,
+    "anger": 0.0508,
+    "joy": 0.0304,
+    "sadness": 0.0108,
+    "surprise": 0.0095,
+    "fear": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 48.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”",
+   "mood": "calm",
+   "intensity": 0.61,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7494,
+    "surprise": 0.1362,
+    "sadness": 0.0474,
+    "fear": 0.0195,
+    "joy": 0.0188,
+    "anger": 0.0168,
+    "disgust": 0.0119
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "Mr. Bennet replied that he had not.",
+   "mood": "calm",
+   "intensity": 0.8,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8539,
+    "sadness": 0.0508,
+    "disgust": 0.0352,
+    "surprise": 0.0265,
+    "anger": 0.0182,
+    "fear": 0.0121,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 3.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”",
+   "mood": "calm",
+   "intensity": 0.82,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8729,
+    "surprise": 0.0505,
+    "disgust": 0.0291,
+    "anger": 0.0228,
+    "sadness": 0.0113,
+    "fear": 0.0076,
+    "joy": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "Mr. Bennet made no answer.",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4572,
+    "anger": 0.2751,
+    "neutral": 0.1328,
+    "sadness": 0.1187,
+    "fear": 0.012,
+    "surprise": 0.0027,
+    "joy": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 2.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“Do not you want to know who has taken it?” cried his wife, impatiently.",
+   "mood": "tense",
+   "intensity": 0.87,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9174,
+    "fear": 0.0446,
+    "neutral": 0.0202,
+    "surprise": 0.009,
+    "disgust": 0.0058,
+    "sadness": 0.0021,
+    "joy": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“ You  want to tell me, and I have no objection to hearing it.”",
+   "mood": "tense",
+   "intensity": 0.35,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5863,
+    "neutral": 0.233,
+    "sadness": 0.0582,
+    "fear": 0.0563,
+    "disgust": 0.0407,
+    "joy": 0.0207,
+    "surprise": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "This was invitation enough.",
+   "mood": "calm",
+   "intensity": 0.89,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9277,
+    "surprise": 0.0371,
+    "joy": 0.0203,
+    "anger": 0.0052,
+    "disgust": 0.005,
+    "sadness": 0.0039,
+    "fear": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 79,
+   "text": "“Why, my dear, you must know, Mrs. Long says that Netherfield is taken by a young man of large fortune from the north of England; that he came down on Monday in a chaise and four to see the place, and was so much delighted with it that he agreed with Mr. Morris immediately; that he is to take possession before Michaelmas, and some of his servants are to be in the house by the end of next week.”",
+   "mood": "joyful",
+   "intensity": 0.62,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "joy": 0.7898,
+    "surprise": 0.1648,
+    "neutral": 0.0252,
+    "anger": 0.0108,
+    "sadness": 0.0043,
+    "disgust": 0.0029,
+    "fear": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 26.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“What is his name?”",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6722,
+    "surprise": 0.2361,
+    "anger": 0.0324,
+    "fear": 0.0295,
+    "disgust": 0.0206,
+    "sadness": 0.0073,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 1,
+   "text": "“Bingley.”",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9403,
+    "disgust": 0.0167,
+    "surprise": 0.0139,
+    "fear": 0.011,
+    "sadness": 0.0082,
+    "joy": 0.0053,
+    "anger": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 1.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Is he married or single?”",
+   "mood": "calm",
+   "intensity": 0.66,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.736,
+    "disgust": 0.0795,
+    "surprise": 0.0641,
+    "fear": 0.0596,
+    "sadness": 0.0348,
+    "anger": 0.0248,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!”",
+   "mood": "joyful",
+   "intensity": 0.45,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.6319,
+    "surprise": 0.1836,
+    "neutral": 0.0932,
+    "anger": 0.0351,
+    "disgust": 0.0259,
+    "sadness": 0.0231,
+    "fear": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 8.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“How so? how can it affect them?”",
+   "mood": "mysterious",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5708,
+    "neutral": 0.3232,
+    "anger": 0.044,
+    "disgust": 0.0299,
+    "fear": 0.0232,
+    "sadness": 0.0072,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 3.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“My dear Mr. Bennet,” replied his wife, “how can you be so tiresome? You must know that I am thinking of his marrying one of them.”",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4106,
+    "disgust": 0.2228,
+    "sadness": 0.1318,
+    "surprise": 0.0947,
+    "fear": 0.0693,
+    "anger": 0.0567,
+    "joy": 0.0141
+   },
+   "stats": {
+    "avgSentenceLength": 8.7,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Is that his design in settling here?”",
+   "mood": "calm",
+   "intensity": 0.69,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8177,
+    "surprise": 0.1308,
+    "anger": 0.0176,
+    "disgust": 0.0172,
+    "fear": 0.0105,
+    "sadness": 0.0041,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "“Design? Nonsense, how can you talk so! But it is very likely that he may  fall in love with one of them, and therefore you must visit him as soon as he comes.”",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4441,
+    "fear": 0.3491,
+    "anger": 0.0779,
+    "joy": 0.0437,
+    "sadness": 0.0347,
+    "disgust": 0.0342,
+    "surprise": 0.0162
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "“I see no occasion for that. You and the girls may goor you may send them by themselves, which perhaps will be still better; for as you are as handsome as any of them, Mr. Bingley might like you the best of the party.”",
+   "mood": "calm",
+   "intensity": 0.7,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7974,
+    "joy": 0.1023,
+    "disgust": 0.0465,
+    "anger": 0.0277,
+    "sadness": 0.0117,
+    "surprise": 0.009,
+    "fear": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 14.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“My dear, you flatter me. I certainly  have  had my share of beauty, but I do not pretend to be anything extraordinary now. When a woman has five grown-up daughters, she ought to give over thinking of her own beauty.”",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4446,
+    "disgust": 0.1907,
+    "anger": 0.1501,
+    "sadness": 0.0927,
+    "fear": 0.0637,
+    "joy": 0.0411,
+    "surprise": 0.0171
+   },
+   "stats": {
+    "avgSentenceLength": 13.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“In such cases, a woman has not often much beauty to think of.”",
+   "mood": "calm",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7181,
+    "disgust": 0.2173,
+    "anger": 0.0199,
+    "sadness": 0.0197,
+    "fear": 0.0119,
+    "surprise": 0.0104,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.”",
+   "mood": "calm",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5486,
+    "disgust": 0.1618,
+    "sadness": 0.1335,
+    "fear": 0.1021,
+    "anger": 0.0331,
+    "joy": 0.011,
+    "surprise": 0.0099
+   },
+   "stats": {
+    "avgSentenceLength": 8.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“It is more than I engage for, I assure you.”",
+   "mood": "calm",
+   "intensity": 0.81,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8699,
+    "disgust": 0.0595,
+    "fear": 0.0255,
+    "anger": 0.0248,
+    "sadness": 0.0101,
+    "joy": 0.0066,
+    "surprise": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "“But consider your daughters. Only think what an establishment it would be for one of them. Sir William and Lady Lucas are determined to go, merely on that account; for in general, you know, they visit no new comers. Indeed you must go, for it will be impossible for  us  to visit him, if you do not.”",
+   "mood": "calm",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8231,
+    "fear": 0.0706,
+    "anger": 0.0325,
+    "sadness": 0.029,
+    "disgust": 0.0263,
+    "surprise": 0.0117,
+    "joy": 0.0069
+   },
+   "stats": {
+    "avgSentenceLength": 14.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 53,
+   "text": "“You are over scrupulous, surely. I dare say Mr. Bingley will be very glad to see you; and I will send a few lines by you to assure him of my hearty consent to his marrying whichever he chooses of the girlsthough I must throw in a good word for my little Lizzy.”",
+   "mood": "joyful",
+   "intensity": 0.92,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9513,
+    "neutral": 0.0296,
+    "disgust": 0.0075,
+    "anger": 0.0061,
+    "sadness": 0.0027,
+    "surprise": 0.0015,
+    "fear": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 17.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 43,
+   "text": "“I desire you will do no such thing. Lizzy is not a bit better than the others: and I am sure she is not half so handsome as Jane, nor half so good-humoured as Lydia. But you are always giving  her  the preference.”",
+   "mood": "calm",
+   "intensity": 0.58,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.682,
+    "sadness": 0.0972,
+    "disgust": 0.0883,
+    "anger": 0.0615,
+    "joy": 0.0434,
+    "fear": 0.0206,
+    "surprise": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 14.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“They have none of them much to recommend them,” replied he: “they are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters.”",
+   "mood": "calm",
+   "intensity": 0.65,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7706,
+    "disgust": 0.1207,
+    "sadness": 0.0381,
+    "anger": 0.0268,
+    "surprise": 0.0247,
+    "joy": 0.0125,
+    "fear": 0.0066
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "“Mr. Bennet, how can you abuse your own children in such a way? You take delight in vexing me. You have no compassion on my poor nerves.”",
+   "mood": "tense",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6552,
+    "neutral": 0.1511,
+    "disgust": 0.1053,
+    "joy": 0.0676,
+    "sadness": 0.0103,
+    "fear": 0.0076,
+    "surprise": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 6.8,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“You mistake me, my dear. I have a high respect for your nerves. They are my old friends. I have heard you mention them with consideration these twenty years at least.”",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8505,
+    "disgust": 0.0581,
+    "anger": 0.043,
+    "fear": 0.024,
+    "sadness": 0.0151,
+    "surprise": 0.0056,
+    "joy": 0.0038
+   },
+   "stats": {
+    "avgSentenceLength": 7.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Ah, you do not know what I suffer.”",
+   "mood": "calm",
+   "intensity": 0.27,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4708,
+    "neutral": 0.2011,
+    "sadness": 0.1449,
+    "fear": 0.1206,
+    "anger": 0.0459,
+    "surprise": 0.0141,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“But I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.”",
+   "mood": "calm",
+   "intensity": 0.82,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8956,
+    "joy": 0.071,
+    "anger": 0.0097,
+    "disgust": 0.0087,
+    "surprise": 0.0079,
+    "sadness": 0.0048,
+    "fear": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“It will be no use to us, if twenty such should come, since you will not visit them.”",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3384,
+    "neutral": 0.3172,
+    "disgust": 0.168,
+    "sadness": 0.1185,
+    "fear": 0.051,
+    "joy": 0.0042,
+    "surprise": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Depend upon it, my dear, that when there are twenty, I will visit them all.”",
+   "mood": "calm",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9275,
+    "disgust": 0.023,
+    "sadness": 0.0135,
+    "anger": 0.0127,
+    "fear": 0.0093,
+    "joy": 0.0085,
+    "surprise": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 75,
+   "text": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character.  Her  mind was less difficult to develope. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous. The business of her life was to get her daughters married: its solace was visiting and news.",
+   "mood": "eerie",
+   "intensity": 0.34,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.4844,
+    "anger": 0.1452,
+    "neutral": 0.1375,
+    "disgust": 0.0842,
+    "joy": 0.0813,
+    "sadness": 0.0643,
+    "surprise": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 12.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

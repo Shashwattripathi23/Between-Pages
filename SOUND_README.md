@@ -1,31 +1,25 @@
-# Sound design files
+# Sound design
 
-## Install (one time)
-Put `install_sound.py` in the project root (next to `app.py`), then in the VS Code terminal:
+The sound is already wired into the app: the loading page builds the music manifest and the
+reader plays it through a hidden player driven by the Pause / Skip / Volume controls.
 
-    source venv/bin/activate
-    pip install numpy
-    python3 install_sound.py
+| File | What it does |
+|---|---|
+| `backend/music_params.py` | Mood → BPM, key, instruments, prompt. **Edit the tables here to change the sound.** |
+| `backend/music_generator.py` | Builds the manifest (one track per music block, crossfade lengths, gain). Has a `backend=` hook for a real music model. |
+| `backend/fallback_audio.py` | Creates the six fallback loops in `static/audio/fallback/` if any are missing. |
+| `views/audio_player.py` | The browser-side player (looping, crossfades, volume). |
+| `sound_demo.py` | A standalone test page for the sound. |
 
-This creates: `sound/`, `static/audio/fallback/` (6 loops), `.streamlit/config.toml`, `sound_demo.py`.
-
-## Run the sound test page
+## Test the sound on its own
     streamlit run sound_demo.py
-(Stop any older Streamlit first with Ctrl+C, and hard-refresh the browser with Cmd+Shift+R.)
 
-1. Click **Test beep**: you must hear a short beep. If not, it is your browser tab / Mac output, not the code.
-2. Click **Start music**, wait ~3 s for the fade-in. The status shows "playing 5s - vol 43%".
-3. Switch the block buttons to hear the crossfades.
+1. Click **Test beep**: you must hear a short beep. If not, check the browser tab / system output.
+2. Click **Start music** and wait about 3 s for the fade-in.
+3. Switch blocks to hear the crossfades.
 
-## Connect to the real app
-views/loading.py (after the Text Analyzer fills st.session_state.analysis):
-    from sound import generate_manifest
-    st.session_state.manifest = generate_manifest(st.session_state.analysis)
-
-views/reader.py:
-    from sound import render_player
-    render_player(st.session_state.manifest, current_block=None)   # or the reader's current blockId
-
-## Tune the sound
-Edit the tables at the top of `sound/music_params.py`. Replace the placeholder loops in
-`static/audio/fallback/` with your own recordings (same filenames, seamless loops).
+## Replace the placeholder loops
+Put your own recordings in `static/audio/fallback/` with the same file names
+(`calm.wav`, `eerie.wav`, `joyful.wav`, `melancholic.wav`, `mysterious.wav`, `tense.wav`).
+They should loop seamlessly. Existing files are never overwritten; to rebuild the synthesized
+ones, delete them and run `python -m backend.fallback_audio`.

@@ -11,15 +11,22 @@ def get_library_book(book_id: int):
     book_dirpath = DOWNLOAD_DIR / f"{book_id}"
     book = []
     if isdir(book_dirpath):
-        for file in listdir(book_dirpath):
-            if "rest" in file:
-                continue
-            with open(book_dirpath / file, "r") as f:
+        for file in chapter_files(book_id):
+            with open(file, "r", encoding="utf-8") as f:
                 text = f.read()
             book.append(preprocess_text(text))
         return book
     print(f"Please download the book with book_id={book_id} first.")
     return book
+
+def chapter_files(book_id: int) -> list[Path]:
+    """The book's chapter files in reading order (<id>-1.txt, <id>-2.txt, ... <id>-10.txt).
+    Sorted by number, not by name: a plain sort would put chapter 10 straight after chapter 1."""
+    pattern = re.compile(rf"^{book_id}-(\d+)\.txt$")
+    numbered = [(int(m.group(1)), name) for name in listdir(DOWNLOAD_DIR / str(book_id))
+                if (m := pattern.match(name))]
+    return [DOWNLOAD_DIR / str(book_id) / name for _, name in sorted(numbered)]
+
 
 def preprocess_text(text: str):
     text = text.replace("*", "").replace("_", " ")
@@ -50,7 +57,7 @@ def download_gutenberg(gutenberg_id: int):
     if response.status_code == 200:
         makedirs(DOWNLOAD_DIR, exist_ok=True)
         parsed_book = clean_gutenberg(response.content.decode("utf-8"))
-        with open(filepath, "w") as file:
+        with open(filepath, "w", encoding="utf-8") as file:
             file.write(parsed_book)
         return parsed_book
     print(f"Failed to download {url}")

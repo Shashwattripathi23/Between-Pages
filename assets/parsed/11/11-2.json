@@ -1,0 +1,664 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 2,
+ "source": "11-2.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:14:07+00:00"
+ },
+ "totalWords": 2084,
+ "moodCounts": {
+  "mysterious": 7,
+  "calm": 5,
+  "tense": 5,
+  "melancholic": 4,
+  "eerie": 3,
+  "joyful": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 136,
+   "text": "“Curiouser and curiouser!” cried Alice (she was so much surprised, that for the moment she quite forgot how to speak good English); “now I’m opening out like the largest telescope that ever was! Good-bye, feet!” (for when she looked down at her feet, they seemed to be almost out of sight, they were getting so far off). “Oh, my poor little feet, I wonder who will put on your shoes and stockings for you now, dears? I’m sure  I  shan’t be able! I shall be a great deal too far off to trouble myself about you: you must manage the best way you can;—but I must be kind to them,” thought Alice, “or perhaps they won’t walk the way I want to go! Let me see: I’ll give them a new pair of boots every Christmas.”",
+   "mood": "mysterious",
+   "intensity": 0.95,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9586,
+    "anger": 0.0099,
+    "sadness": 0.0084,
+    "neutral": 0.0084,
+    "disgust": 0.006,
+    "joy": 0.0054,
+    "fear": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 22.7,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "And she went on planning to herself how she would manage it. “They must go by the carrier,” she thought; “and how funny it’ll seem, sending presents to one’s own feet! And how odd the directions will look!",
+   "mood": "mysterious",
+   "intensity": 0.62,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.7145,
+    "disgust": 0.0909,
+    "joy": 0.0883,
+    "neutral": 0.0495,
+    "anger": 0.035,
+    "sadness": 0.0128,
+    "fear": 0.0089
+   },
+   "stats": {
+    "avgSentenceLength": 12.7,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "Oh dear, what nonsense I’m talking!”",
+   "mood": "calm",
+   "intensity": 0.16,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4408,
+    "anger": 0.2815,
+    "surprise": 0.1988,
+    "fear": 0.0335,
+    "sadness": 0.0254,
+    "neutral": 0.0154,
+    "joy": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 38,
+   "text": "Just then her head struck against the roof of the hall: in fact she was now more than nine feet high, and she at once took up the little golden key and hurried off to the garden door.",
+   "mood": "mysterious",
+   "intensity": 0.27,
+   "pacing": "slow",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "surprise": 0.5858,
+    "fear": 0.3184,
+    "neutral": 0.0363,
+    "anger": 0.0287,
+    "disgust": 0.0179,
+    "sadness": 0.0086,
+    "joy": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 38.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "Poor Alice! It was as much as she could do, lying down on one side, to look through into the garden with one eye; but to get through was more hopeless than ever: she sat down and began to cry again.",
+   "mood": "melancholic",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "sadness": 0.9599,
+    "neutral": 0.012,
+    "surprise": 0.0088,
+    "fear": 0.0078,
+    "disgust": 0.0072,
+    "anger": 0.0024,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 20.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 62,
+   "text": "“You ought to be ashamed of yourself,” said Alice, “a great girl like you,” (she might well say this), “to go on crying in this way! Stop this moment, I tell you!” But she went on all the same, shedding gallons of tears, until there was a large pool all round her, about four inches deep and reaching half down the hall.",
+   "mood": "tense",
+   "intensity": 0.72,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.8064,
+    "anger": 0.0828,
+    "fear": 0.0382,
+    "neutral": 0.0326,
+    "sadness": 0.0199,
+    "surprise": 0.0183,
+    "joy": 0.0018
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 3.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 134,
+   "text": "After a time she heard a little pattering of feet in the distance, and she hastily dried her eyes to see what was coming. It was the White Rabbit returning, splendidly dressed, with a pair of white kid gloves in one hand and a large fan in the other: he came trotting along in a great hurry, muttering to himself as he came, “Oh! the Duchess, the Duchess! Oh! won’t she be savage if I’ve kept her waiting!” Alice felt so desperate that she was ready to ask help of any one; so, when the Rabbit came near her, she began, in a low, timid voice, “If you please, sir—” The Rabbit started violently, dropped the white kid gloves and the fan, and skurried away into the darkness as hard as he could go.",
+   "mood": "eerie",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9518,
+    "anger": 0.0244,
+    "disgust": 0.0094,
+    "surprise": 0.0057,
+    "sadness": 0.004,
+    "neutral": 0.0035,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 26.8,
+    "exclaimQuestionRate": 0.8,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 123,
+   "text": "Alice took up the fan and gloves, and, as the hall was very hot, she kept fanning herself all the time she went on talking: “Dear, dear! How queer everything is to-day! And yesterday things went on just as usual. I wonder if I’ve been changed in the night? Let me think: was I the same when I got up this morning? I almost think I can remember feeling a little different. But if I’m not the same, the next question is, Who in the world am I? Ah,  that’s  the great puzzle!” And she began thinking over all the children she knew that were of the same age as herself, to see if she could have been changed for any of them.",
+   "mood": "mysterious",
+   "intensity": 0.88,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "surprise": 0.9168,
+    "neutral": 0.0324,
+    "anger": 0.016,
+    "disgust": 0.0123,
+    "fear": 0.0093,
+    "joy": 0.0069,
+    "sadness": 0.0063
+   },
+   "stats": {
+    "avgSentenceLength": 15.4,
+    "exclaimQuestionRate": 0.75,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 185,
+   "text": "“I’m sure I’m not Ada,” she said, “for her hair goes in such long ringlets, and mine doesn’t go in ringlets at all; and I’m sure I can’t be Mabel, for I know all sorts of things, and she, oh! she knows such a very little! Besides,  she’s  she, and  I’m  I, and—oh dear, how puzzling it all is! I’ll try if I know all the things I used to know. Let me see: four times five is twelve, and four times six is thirteen, and four times seven is—oh dear! I shall never get to twenty at that rate! However, the Multiplication Table doesn’t signify: let’s try Geography. London is the capital of Paris, and Paris is the capital of Rome, and Rome—no,  that’s  all wrong, I’m certain! I must have been changed for Mabel! I’ll try and say ‘ How doth the little —’” and she crossed her hands on her lap as if she were saying lessons, and began to repeat it, but her voice sounded hoarse and strange, and the words did not come the same as they used to do:—",
+   "mood": "mysterious",
+   "intensity": 0.75,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8159,
+    "neutral": 0.063,
+    "fear": 0.0626,
+    "disgust": 0.021,
+    "anger": 0.018,
+    "sadness": 0.0138,
+    "joy": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 18.5,
+    "exclaimQuestionRate": 0.7,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“How doth the little crocodile Improve his shining tail, And pour the waters of the Nile On every golden scale!",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3032,
+    "anger": 0.297,
+    "fear": 0.1229,
+    "disgust": 0.1174,
+    "surprise": 0.0668,
+    "joy": 0.0551,
+    "sadness": 0.0377
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“How cheerfully he seems to grin, How neatly spread his claws, And welcome little fishes in With gently smiling jaws!”",
+   "mood": "joyful",
+   "intensity": 0.98,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9856,
+    "neutral": 0.007,
+    "surprise": 0.0019,
+    "disgust": 0.0018,
+    "anger": 0.0018,
+    "sadness": 0.0015,
+    "fear": 0.0002
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 153,
+   "text": "“I’m sure those are not the right words,” said poor Alice, and her eyes filled with tears again as she went on, “I must be Mabel after all, and I shall have to go and live in that poky little house, and have next to no toys to play with, and oh! ever so many lessons to learn! No, I’ve made up my mind about it; if I’m Mabel, I’ll stay down here! It’ll be no use their putting their heads down and saying ‘Come up again, dear!’ I shall only look up and say ‘Who am I then? Tell me that first, and then, if I like being that person, I’ll come up: if not, I’ll stay down here till I’m somebody else’—but, oh dear!” cried Alice, with a sudden burst of tears, “I do wish they  would  put their heads down! I am so very  tired of being all alone here!”",
+   "mood": "melancholic",
+   "intensity": 0.09,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "sadness": 0.3448,
+    "anger": 0.2506,
+    "fear": 0.1534,
+    "surprise": 0.0825,
+    "neutral": 0.0717,
+    "disgust": 0.0695,
+    "joy": 0.0276
+   },
+   "stats": {
+    "avgSentenceLength": 25.5,
+    "exclaimQuestionRate": 1.33,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 109,
+   "text": "As she said this she looked down at her hands, and was surprised to see that she had put on one of the Rabbit’s little white kid gloves while she was talking. “How  can  I have done that?” she thought. “I must be growing small again.” She got up and went to the table to measure herself by it, and found that, as nearly as she could guess, she was now about two feet high, and was going on shrinking rapidly: she soon found out that the cause of this was the fan she was holding, and she dropped it hastily, just in time to avoid shrinking away altogether.",
+   "mood": "mysterious",
+   "intensity": 0.95,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9676,
+    "neutral": 0.0155,
+    "anger": 0.0065,
+    "disgust": 0.0038,
+    "fear": 0.0035,
+    "joy": 0.0017,
+    "sadness": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 36.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 90,
+   "text": "“That  was  a narrow escape!” said Alice, a good deal frightened at the sudden change, but very glad to find herself still in existence; “and now for the garden!” and she ran with all speed back to the little door: but, alas! the little door was shut again, and the little golden key was lying on the glass table as before, “and things are worse than ever,” thought the poor child, “for I never was so small as this before, never! And I declare it’s too bad, that it is!”",
+   "mood": "eerie",
+   "intensity": 0.7,
+   "pacing": "medium",
+   "setting": [
+    "garden"
+   ],
+   "emotions": {
+    "fear": 0.7832,
+    "anger": 0.079,
+    "disgust": 0.0684,
+    "sadness": 0.0374,
+    "surprise": 0.015,
+    "joy": 0.0117,
+    "neutral": 0.0052
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 1.67,
+    "dialogueRate": 2.67
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 128,
+   "text": "As she said these words her foot slipped, and in another moment, splash! she was up to her chin in salt water. Her first idea was that she had somehow fallen into the sea, “and in that case I can go back by railway,” she said to herself. (Alice had been to the seaside once in her life, and had come to the general conclusion, that wherever you go to on the English coast you find a number of bathing machines in the sea, some children digging in the sand with wooden spades, then a row of lodging houses, and behind them a railway station.) However, she soon made out that she was in the pool of tears which she had wept when she was nine feet high.",
+   "mood": "calm",
+   "intensity": 0.27,
+   "pacing": "slow",
+   "setting": [
+    "sea",
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.5191,
+    "fear": 0.2535,
+    "neutral": 0.0721,
+    "surprise": 0.0663,
+    "sadness": 0.0591,
+    "anger": 0.025,
+    "joy": 0.0049
+   },
+   "stats": {
+    "avgSentenceLength": 32.0,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 49,
+   "text": "“I wish I hadn’t cried so much!” said Alice, as she swam about, trying to find her way out. “I shall be punished for it now, I suppose, by being drowned in my own tears! That  will  be a queer thing, to be sure! However, everything is queer to-day.”",
+   "mood": "melancholic",
+   "intensity": 0.56,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.6759,
+    "fear": 0.1196,
+    "anger": 0.0861,
+    "disgust": 0.0765,
+    "neutral": 0.0222,
+    "surprise": 0.0144,
+    "joy": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 12.2,
+    "exclaimQuestionRate": 0.75,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "Just then she heard something splashing about in the pool a little way off, and she swam nearer to make out what it was: at first she thought it must be a walrus or hippopotamus, but then she remembered how small she was now, and she soon made out that it was only a mouse that had slipped in like herself.",
+   "mood": "mysterious",
+   "intensity": 0.27,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5125,
+    "fear": 0.2378,
+    "disgust": 0.1715,
+    "neutral": 0.0539,
+    "anger": 0.0149,
+    "joy": 0.0053,
+    "sadness": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 61.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 123,
+   "text": "“Would it be of any use, now,” thought Alice, “to speak to this mouse? Everything is so out-of-the-way down here, that I should think very likely it can talk: at any rate, there’s no harm in trying.” So she began: “O Mouse, do you know the way out of this pool? I am very tired of swimming about here, O Mouse!” (Alice thought this must be the right way of speaking to a mouse: she had never done such a thing before, but she remembered having seen in her brother’s Latin Grammar, “A mouse—of a mouse—to a mouse—a mouse—O mouse!”) The Mouse looked at her rather inquisitively, and seemed to her to wink with one of its little eyes, but it said nothing.",
+   "mood": "calm",
+   "intensity": 0.12,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3267,
+    "fear": 0.2019,
+    "neutral": 0.1993,
+    "anger": 0.1767,
+    "surprise": 0.0648,
+    "sadness": 0.0234,
+    "joy": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 41.0,
+    "exclaimQuestionRate": 1.33,
+    "dialogueRate": 2.67
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 97,
+   "text": "“Perhaps it doesn’t understand English,” thought Alice; “I daresay it’s a French mouse, come over with William the Conqueror.” (For, with all her knowledge of history, Alice had no very clear notion how long ago anything had happened.) So she began again: “Où est ma chatte?” which was the first sentence in her French lesson-book. The Mouse gave a sudden leap out of the water, and seemed to quiver all over with fright. “Oh, I beg your pardon!” cried Alice hastily, afraid that she had hurt the poor animal’s feelings. “I quite forgot you didn’t like cats.”",
+   "mood": "tense",
+   "intensity": 0.97,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9761,
+    "neutral": 0.007,
+    "anger": 0.0062,
+    "surprise": 0.0048,
+    "sadness": 0.0024,
+    "disgust": 0.0023,
+    "joy": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 24.2,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.5
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Not like cats!” cried the Mouse, in a shrill, passionate voice. “Would you  like cats if you were me?”",
+   "mood": "tense",
+   "intensity": 0.41,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6039,
+    "fear": 0.1897,
+    "disgust": 0.1159,
+    "neutral": 0.0486,
+    "sadness": 0.0219,
+    "surprise": 0.014,
+    "joy": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 129,
+   "text": "“Well, perhaps not,” said Alice in a soothing tone: “don’t be angry about it. And yet I wish I could show you our cat Dinah: I think you’d take a fancy to cats if you could only see her. She is such a dear quiet thing,” Alice went on, half to herself, as she swam lazily about in the pool, “and she sits purring so nicely by the fire, licking her paws and washing her face—and she is such a nice soft thing to nurse—and she’s such a capital one for catching mice—oh, I beg your pardon!” cried Alice again, for this time the Mouse was bristling all over, and she felt certain it must be really offended. “We won’t talk about her any more if you’d rather not.”",
+   "mood": "tense",
+   "intensity": 0.69,
+   "pacing": "slow",
+   "setting": [
+    "fire"
+   ],
+   "emotions": {
+    "anger": 0.7865,
+    "disgust": 0.0918,
+    "neutral": 0.0892,
+    "sadness": 0.0153,
+    "fear": 0.008,
+    "joy": 0.0056,
+    "surprise": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 32.2,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“We indeed!” cried the Mouse, who was trembling down to the end of his tail. “As if  I  would talk on such a subject! Our family always hated  cats: nasty, low, vulgar things! Don’t let me hear the name again!”",
+   "mood": "tense",
+   "intensity": 0.7,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7969,
+    "fear": 0.0963,
+    "anger": 0.0926,
+    "sadness": 0.0075,
+    "neutral": 0.003,
+    "joy": 0.0019,
+    "surprise": 0.0017
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 150,
+   "text": "“I won’t indeed!” said Alice, in a great hurry to change the subject of conversation. “Are you—are you fond—of—of dogs?” The Mouse did not answer, so Alice went on eagerly: “There is such a nice little dog near our house I should like to show you! A little bright-eyed terrier, you know, with oh, such long curly brown hair! And it’ll fetch things when you throw them, and it’ll sit up and beg for its dinner, and all sorts of things—I can’t remember half of them—and it belongs to a farmer, you know, and he says it’s so useful, it’s worth a hundred pounds! He says it kills all the rats and—oh dear!” cried Alice in a sorrowful tone, “I’m afraid I’ve offended it again!” For the Mouse was swimming away from her as hard as it could go, and making quite a commotion in the pool as it went.",
+   "mood": "melancholic",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "sadness": 0.8408,
+    "anger": 0.0543,
+    "disgust": 0.0537,
+    "neutral": 0.023,
+    "fear": 0.0142,
+    "surprise": 0.0086,
+    "joy": 0.0054
+   },
+   "stats": {
+    "avgSentenceLength": 30.0,
+    "exclaimQuestionRate": 1.4,
+    "dialogueRate": 1.6
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 81,
+   "text": "So she called softly after it, “Mouse dear! Do come back again, and we won’t talk about cats or dogs either, if you don’t like them!” When the Mouse heard this, it turned round and swam slowly back to her: its face was quite pale (with passion, Alice thought), and it said in a low trembling voice, “Let us get to the shore, and then I’ll tell you my history, and you’ll understand why it is I hate cats and dogs.”",
+   "mood": "eerie",
+   "intensity": 0.82,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8746,
+    "disgust": 0.0576,
+    "anger": 0.0292,
+    "neutral": 0.0232,
+    "sadness": 0.0118,
+    "joy": 0.002,
+    "surprise": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 40.5,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 52,
+   "text": "It was high time to go, for the pool was getting quite crowded with the birds and animals that had fallen into it: there were a Duck and a Dodo, a Lory and an Eaglet, and several other curious creatures. Alice led the way, and the whole party swam to the shore.",
+   "mood": "calm",
+   "intensity": 0.45,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6613,
+    "surprise": 0.2065,
+    "disgust": 0.0538,
+    "fear": 0.0382,
+    "joy": 0.0268,
+    "anger": 0.0084,
+    "sadness": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

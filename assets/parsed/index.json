@@ -1,0 +1,774 @@
+{
+ "analyzerVersion": 2,
+ "books": [
+  {
+   "bookId": 76,
+   "title": "Adventures of Huckleberry Finn",
+   "chapters": [
+    {
+     "chapter": 1,
+     "file": "76/76-1.json",
+     "totalWords": 1412,
+     "moodCounts": {
+      "calm": 5,
+      "tense": 2,
+      "joyful": 1,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 2,
+     "file": "76/76-2.json",
+     "totalWords": 2372,
+     "moodCounts": {
+      "calm": 30,
+      "tense": 8,
+      "mysterious": 2,
+      "eerie": 2
+     }
+    },
+    {
+     "chapter": 3,
+     "file": "76/76-3.json",
+     "totalWords": 1682,
+     "moodCounts": {
+      "calm": 11,
+      "mysterious": 3,
+      "tense": 2,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 4,
+     "file": "76/76-4.json",
+     "totalWords": 1374,
+     "moodCounts": {
+      "calm": 15,
+      "mysterious": 6,
+      "eerie": 2,
+      "tense": 1
+     }
+    },
+    {
+     "chapter": 5,
+     "file": "76/76-5.json",
+     "totalWords": 1621,
+     "moodCounts": {
+      "calm": 24,
+      "tense": 6,
+      "eerie": 2,
+      "mysterious": 1,
+      "joyful": 1,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 6,
+     "file": "76/76-6.json",
+     "totalWords": 2949,
+     "moodCounts": {
+      "calm": 7,
+      "tense": 5,
+      "eerie": 4,
+      "joyful": 1,
+      "mysterious": 1
+     }
+    },
+    {
+     "chapter": 7,
+     "file": "76/76-7.json",
+     "totalWords": 2681,
+     "moodCounts": {
+      "calm": 15,
+      "tense": 7,
+      "eerie": 7,
+      "mysterious": 1
+     }
+    },
+    {
+     "chapter": 8,
+     "file": "76/76-8.json",
+     "totalWords": 4501,
+     "moodCounts": {
+      "calm": 49,
+      "mysterious": 11,
+      "eerie": 10,
+      "tense": 8,
+      "melancholic": 4,
+      "joyful": 4
+     }
+    },
+    {
+     "chapter": 9,
+     "file": "76/76-9.json",
+     "totalWords": 1602,
+     "moodCounts": {
+      "calm": 15,
+      "tense": 4,
+      "joyful": 1,
+      "eerie": 1
+     }
+    },
+    {
+     "chapter": 10,
+     "file": "76/76-10.json",
+     "totalWords": 1438,
+     "moodCounts": {
+      "tense": 6,
+      "calm": 5,
+      "eerie": 1,
+      "mysterious": 1
+     }
+    }
+   ]
+  },
+  {
+   "bookId": 64317,
+   "title": "The Great Gatsby",
+   "chapters": [
+    {
+     "chapter": 1,
+     "file": "64317/64317-1.json",
+     "totalWords": 5889,
+     "moodCounts": {
+      "calm": 73,
+      "tense": 26,
+      "mysterious": 20,
+      "eerie": 17,
+      "joyful": 10,
+      "melancholic": 6
+     }
+    },
+    {
+     "chapter": 2,
+     "file": "64317/64317-2.json",
+     "totalWords": 4279,
+     "moodCounts": {
+      "calm": 81,
+      "tense": 27,
+      "mysterious": 9,
+      "eerie": 8,
+      "melancholic": 6,
+      "joyful": 6
+     }
+    },
+    {
+     "chapter": 3,
+     "file": "64317/64317-3.json",
+     "totalWords": 5732,
+     "moodCounts": {
+      "calm": 90,
+      "mysterious": 26,
+      "tense": 21,
+      "joyful": 14,
+      "eerie": 10,
+      "melancholic": 10
+     }
+    },
+    {
+     "chapter": 4,
+     "file": "64317/64317-4.json",
+     "totalWords": 5451,
+     "moodCounts": {
+      "calm": 87,
+      "mysterious": 32,
+      "tense": 22,
+      "eerie": 16,
+      "joyful": 8,
+      "melancholic": 5
+     }
+    },
+    {
+     "chapter": 5,
+     "file": "64317/64317-5.json",
+     "totalWords": 4231,
+     "moodCounts": {
+      "calm": 81,
+      "eerie": 20,
+      "tense": 15,
+      "mysterious": 15,
+      "joyful": 13,
+      "melancholic": 9
+     }
+    },
+    {
+     "chapter": 6,
+     "file": "64317/64317-6.json",
+     "totalWords": 4034,
+     "moodCounts": {
+      "calm": 71,
+      "mysterious": 20,
+      "tense": 18,
+      "joyful": 15,
+      "eerie": 8,
+      "melancholic": 3
+     }
+    },
+    {
+     "chapter": 7,
+     "file": "64317/64317-7.json",
+     "totalWords": 8761,
+     "moodCounts": {
+      "calm": 221,
+      "tense": 77,
+      "eerie": 43,
+      "mysterious": 41,
+      "melancholic": 18,
+      "joyful": 15
+     }
+    },
+    {
+     "chapter": 8,
+     "file": "64317/64317-8.json",
+     "totalWords": 4522,
+     "moodCounts": {
+      "calm": 62,
+      "eerie": 15,
+      "mysterious": 15,
+      "tense": 12,
+      "melancholic": 5,
+      "joyful": 4
+     }
+    },
+    {
+     "chapter": 9,
+     "file": "64317/64317-9.json",
+     "totalWords": 5213,
+     "moodCounts": {
+      "calm": 86,
+      "eerie": 23,
+      "tense": 22,
+      "mysterious": 20,
+      "melancholic": 8,
+      "joyful": 5
+     }
+    }
+   ]
+  },
+  {
+   "bookId": 1342,
+   "title": "Pride and Prejudice",
+   "chapters": [
+    {
+     "chapter": 1,
+     "file": "1342/1342-1.json",
+     "totalWords": 848,
+     "moodCounts": {
+      "calm": 26,
+      "tense": 3,
+      "joyful": 3,
+      "mysterious": 1,
+      "eerie": 1
+     }
+    },
+    {
+     "chapter": 2,
+     "file": "1342/1342-2.json",
+     "totalWords": 800,
+     "moodCounts": {
+      "calm": 14,
+      "tense": 4,
+      "mysterious": 3,
+      "melancholic": 3,
+      "joyful": 2,
+      "eerie": 1
+     }
+    },
+    {
+     "chapter": 3,
+     "file": "1342/1342-3.json",
+     "totalWords": 1703,
+     "moodCounts": {
+      "tense": 7,
+      "joyful": 6,
+      "calm": 6,
+      "eerie": 1,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 4,
+     "file": "1342/1342-4.json",
+     "totalWords": 1060,
+     "moodCounts": {
+      "calm": 9,
+      "joyful": 3,
+      "mysterious": 2,
+      "eerie": 1,
+      "tense": 1
+     }
+    },
+    {
+     "chapter": 5,
+     "file": "1342/1342-5.json",
+     "totalWords": 960,
+     "moodCounts": {
+      "calm": 10,
+      "tense": 6,
+      "joyful": 2,
+      "mysterious": 2,
+      "melancholic": 2,
+      "eerie": 1
+     }
+    },
+    {
+     "chapter": 6,
+     "file": "1342/1342-6.json",
+     "totalWords": 2340,
+     "moodCounts": {
+      "calm": 28,
+      "joyful": 10,
+      "tense": 7,
+      "mysterious": 5,
+      "eerie": 4
+     }
+    },
+    {
+     "chapter": 7,
+     "file": "1342/1342-7.json",
+     "totalWords": 1991,
+     "moodCounts": {
+      "calm": 21,
+      "joyful": 9,
+      "tense": 8,
+      "eerie": 4,
+      "melancholic": 3,
+      "mysterious": 3
+     }
+    },
+    {
+     "chapter": 8,
+     "file": "1342/1342-8.json",
+     "totalWords": 1928,
+     "moodCounts": {
+      "calm": 32,
+      "tense": 7,
+      "joyful": 7,
+      "mysterious": 6,
+      "melancholic": 4,
+      "eerie": 3
+     }
+    },
+    {
+     "chapter": 9,
+     "file": "1342/1342-9.json",
+     "totalWords": 1730,
+     "moodCounts": {
+      "calm": 22,
+      "joyful": 5,
+      "melancholic": 4,
+      "tense": 4,
+      "mysterious": 2,
+      "eerie": 2
+     }
+    },
+    {
+     "chapter": 10,
+     "file": "1342/1342-10.json",
+     "totalWords": 2206,
+     "moodCounts": {
+      "calm": 45,
+      "joyful": 8,
+      "tense": 7,
+      "mysterious": 3,
+      "eerie": 3
+     }
+    }
+   ]
+  },
+  {
+   "bookId": 84,
+   "title": "Frankenstein; or, The Modern Prometheus",
+   "chapters": [
+    {
+     "chapter": 1,
+     "file": "84/84-1.json",
+     "totalWords": 1764,
+     "moodCounts": {
+      "melancholic": 4,
+      "calm": 3,
+      "joyful": 2,
+      "tense": 2
+     }
+    },
+    {
+     "chapter": 2,
+     "file": "84/84-2.json",
+     "totalWords": 2204,
+     "moodCounts": {
+      "joyful": 4,
+      "tense": 4,
+      "melancholic": 3,
+      "eerie": 3,
+      "calm": 2
+     }
+    },
+    {
+     "chapter": 3,
+     "file": "84/84-3.json",
+     "totalWords": 2673,
+     "moodCounts": {
+      "calm": 7,
+      "melancholic": 5,
+      "eerie": 4,
+      "tense": 3,
+      "joyful": 2
+     }
+    },
+    {
+     "chapter": 4,
+     "file": "84/84-4.json",
+     "totalWords": 2533,
+     "moodCounts": {
+      "eerie": 4,
+      "calm": 4,
+      "mysterious": 3,
+      "melancholic": 2,
+      "joyful": 1
+     }
+    },
+    {
+     "chapter": 5,
+     "file": "84/84-5.json",
+     "totalWords": 2356,
+     "moodCounts": {
+      "joyful": 7,
+      "calm": 5,
+      "eerie": 4,
+      "tense": 4,
+      "melancholic": 4,
+      "mysterious": 2
+     }
+    },
+    {
+     "chapter": 6,
+     "file": "84/84-6.json",
+     "totalWords": 2716,
+     "moodCounts": {
+      "joyful": 12,
+      "calm": 4,
+      "melancholic": 3,
+      "tense": 2,
+      "eerie": 1,
+      "mysterious": 1
+     }
+    },
+    {
+     "chapter": 7,
+     "file": "84/84-7.json",
+     "totalWords": 3558,
+     "moodCounts": {
+      "melancholic": 21,
+      "eerie": 13,
+      "calm": 8,
+      "joyful": 4,
+      "tense": 4,
+      "mysterious": 1
+     }
+    },
+    {
+     "chapter": 8,
+     "file": "84/84-8.json",
+     "totalWords": 3091,
+     "moodCounts": {
+      "eerie": 11,
+      "melancholic": 10,
+      "calm": 5,
+      "tense": 5,
+      "joyful": 2
+     }
+    },
+    {
+     "chapter": 9,
+     "file": "84/84-9.json",
+     "totalWords": 2211,
+     "moodCounts": {
+      "melancholic": 9,
+      "eerie": 6,
+      "tense": 1
+     }
+    },
+    {
+     "chapter": 10,
+     "file": "84/84-10.json",
+     "totalWords": 2357,
+     "moodCounts": {
+      "tense": 7,
+      "melancholic": 6,
+      "calm": 3,
+      "eerie": 1
+     }
+    }
+   ]
+  },
+  {
+   "bookId": 11,
+   "title": "Alice's Adventures in Wonderland",
+   "chapters": [
+    {
+     "chapter": 1,
+     "file": "11/11-1.json",
+     "totalWords": 2144,
+     "moodCounts": {
+      "mysterious": 10,
+      "calm": 7,
+      "melancholic": 2,
+      "eerie": 2,
+      "joyful": 2,
+      "tense": 1
+     }
+    },
+    {
+     "chapter": 2,
+     "file": "11/11-2.json",
+     "totalWords": 2084,
+     "moodCounts": {
+      "mysterious": 7,
+      "calm": 5,
+      "tense": 5,
+      "melancholic": 4,
+      "eerie": 3,
+      "joyful": 1
+     }
+    },
+    {
+     "chapter": 3,
+     "file": "11/11-3.json",
+     "totalWords": 1700,
+     "moodCounts": {
+      "calm": 16,
+      "tense": 15,
+      "melancholic": 7,
+      "eerie": 5,
+      "mysterious": 4,
+      "joyful": 1
+     }
+    },
+    {
+     "chapter": 4,
+     "file": "11/11-4.json",
+     "totalWords": 2614,
+     "moodCounts": {
+      "calm": 16,
+      "tense": 9,
+      "mysterious": 8,
+      "eerie": 6,
+      "melancholic": 2,
+      "joyful": 1
+     }
+    },
+    {
+     "chapter": 5,
+     "file": "11/11-5.json",
+     "totalWords": 2169,
+     "moodCounts": {
+      "calm": 32,
+      "tense": 17,
+      "mysterious": 11,
+      "eerie": 8,
+      "melancholic": 6,
+      "joyful": 1
+     }
+    },
+    {
+     "chapter": 6,
+     "file": "11/11-6.json",
+     "totalWords": 2594,
+     "moodCounts": {
+      "calm": 40,
+      "tense": 17,
+      "eerie": 9,
+      "joyful": 7,
+      "mysterious": 6
+     }
+    },
+    {
+     "chapter": 7,
+     "file": "11/11-7.json",
+     "totalWords": 2291,
+     "moodCounts": {
+      "calm": 60,
+      "tense": 20,
+      "mysterious": 11,
+      "eerie": 6,
+      "joyful": 4,
+      "melancholic": 4
+     }
+    },
+    {
+     "chapter": 8,
+     "file": "11/11-8.json",
+     "totalWords": 2486,
+     "moodCounts": {
+      "calm": 29,
+      "tense": 23,
+      "mysterious": 8,
+      "eerie": 7,
+      "joyful": 3,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 9,
+     "file": "11/11-9.json",
+     "totalWords": 2272,
+     "moodCounts": {
+      "calm": 54,
+      "tense": 14,
+      "joyful": 7,
+      "mysterious": 7,
+      "eerie": 5,
+      "melancholic": 5
+     }
+    },
+    {
+     "chapter": 10,
+     "file": "11/11-10.json",
+     "totalWords": 2037,
+     "moodCounts": {
+      "calm": 44,
+      "tense": 13,
+      "mysterious": 7,
+      "eerie": 7,
+      "melancholic": 5,
+      "joyful": 5
+     }
+    }
+   ]
+  },
+  {
+   "bookId": 345,
+   "title": "Dracula",
+   "chapters": [
+    {
+     "chapter": 1,
+     "file": "345/345-1.json",
+     "totalWords": 5698,
+     "moodCounts": {
+      "eerie": 17,
+      "calm": 14,
+      "joyful": 4,
+      "tense": 1,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 2,
+     "file": "345/345-2.json",
+     "totalWords": 5477,
+     "moodCounts": {
+      "calm": 22,
+      "eerie": 12,
+      "joyful": 8,
+      "tense": 7,
+      "melancholic": 5,
+      "mysterious": 4
+     }
+    },
+    {
+     "chapter": 3,
+     "file": "345/345-3.json",
+     "totalWords": 5705,
+     "moodCounts": {
+      "eerie": 15,
+      "calm": 13,
+      "tense": 9,
+      "joyful": 2,
+      "mysterious": 1
+     }
+    },
+    {
+     "chapter": 4,
+     "file": "345/345-4.json",
+     "totalWords": 5837,
+     "moodCounts": {
+      "calm": 25,
+      "eerie": 24,
+      "tense": 13,
+      "joyful": 4,
+      "mysterious": 4,
+      "melancholic": 1
+     }
+    },
+    {
+     "chapter": 5,
+     "file": "345/345-5.json",
+     "totalWords": 3558,
+     "moodCounts": {
+      "calm": 20,
+      "melancholic": 10,
+      "joyful": 5,
+      "eerie": 3,
+      "mysterious": 2,
+      "tense": 2
+     }
+    },
+    {
+     "chapter": 6,
+     "file": "345/345-6.json",
+     "totalWords": 5665,
+     "moodCounts": {
+      "calm": 25,
+      "melancholic": 7,
+      "eerie": 5,
+      "tense": 5,
+      "mysterious": 4,
+      "joyful": 4
+     }
+    },
+    {
+     "chapter": 7,
+     "file": "345/345-7.json",
+     "totalWords": 5580,
+     "moodCounts": {
+      "eerie": 23,
+      "calm": 12,
+      "melancholic": 3,
+      "mysterious": 2,
+      "tense": 1,
+      "joyful": 1
+     }
+    },
+    {
+     "chapter": 8,
+     "file": "345/345-8.json",
+     "totalWords": 6284,
+     "moodCounts": {
+      "calm": 25,
+      "eerie": 14,
+      "melancholic": 9,
+      "joyful": 8,
+      "mysterious": 2,
+      "tense": 2
+     }
+    },
+    {
+     "chapter": 9,
+     "file": "345/345-9.json",
+     "totalWords": 5927,
+     "moodCounts": {
+      "calm": 31,
+      "eerie": 14,
+      "melancholic": 11,
+      "joyful": 8,
+      "tense": 2,
+      "mysterious": 1
+     }
+    },
+    {
+     "chapter": 10,
+     "file": "345/345-10.json",
+     "totalWords": 5932,
+     "moodCounts": {
+      "calm": 44,
+      "eerie": 23,
+      "joyful": 12,
+      "tense": 11,
+      "mysterious": 7,
+      "melancholic": 2
+     }
+    }
+   ]
+  }
+ ]
+}

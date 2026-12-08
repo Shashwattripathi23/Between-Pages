@@ -23,11 +23,15 @@ QUESTIONS = [
 ]
 
 
+MIN_WPM, MAX_WPM = 80, 800
+
+
 def compute_result(start_ts: float, end_ts: float, answers: list) -> dict:
     # Calculte WPM
-    num_words = len(PASSAGE)
-    minutes = (end_ts - start_ts) / 60.0
-    wpm = round(num_words / minutes)
+    num_words = len(PASSAGE.split())
+    minutes = max(end_ts - start_ts, 1) / 60.0
+    # clamp to a believable range: clicking "finished" without reading must not give 200,000 WPM
+    wpm = min(MAX_WPM, max(MIN_WPM, round(num_words / minutes)))
     # Comprehension scoring
     scoring = 0
     for i, answer in enumerate(answers):

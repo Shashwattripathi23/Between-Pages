@@ -1,0 +1,2328 @@
+{
+ "bookId": 11,
+ "title": "Alice's Adventures in Wonderland",
+ "chapter": 9,
+ "source": "11-9.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:14:57+00:00"
+ },
+ "totalWords": 2272,
+ "moodCounts": {
+  "calm": 54,
+  "tense": 14,
+  "joyful": 7,
+  "mysterious": 7,
+  "eerie": 5,
+  "melancholic": 5
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 31,
+   "text": "“You can’t think how glad I am to see you again, you dear old thing!” said the Duchess, as she tucked her arm affectionately into Alice’s, and they walked off together.",
+   "mood": "joyful",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9441,
+    "surprise": 0.0206,
+    "neutral": 0.02,
+    "anger": 0.0065,
+    "sadness": 0.0057,
+    "disgust": 0.0023,
+    "fear": 0.0007
+   },
+   "stats": {
+    "avgSentenceLength": 31.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 35,
+   "text": "Alice was very glad to find her in such a pleasant temper, and thought to herself that perhaps it was only the pepper that had made her so savage when they met in the kitchen.",
+   "mood": "joyful",
+   "intensity": 0.92,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9423,
+    "disgust": 0.0241,
+    "anger": 0.0138,
+    "neutral": 0.013,
+    "sadness": 0.0039,
+    "surprise": 0.0021,
+    "fear": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 35.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 89,
+   "text": "“When  I’m  a Duchess,” she said to herself, (not in a very hopeful tone though), “I won’t have any pepper in my kitchen  at all . Soup does very well without—Maybe it’s always pepper that makes people hot-tempered,” she went on, very much pleased at having found out a new kind of rule, “and vinegar that makes them sour—and camomile that makes them bitter—and—and barley-sugar and such things that make children sweet-tempered. I only wish people knew  that : then they wouldn’t be so stingy about it, you know—”",
+   "mood": "tense",
+   "intensity": 0.45,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6071,
+    "joy": 0.1606,
+    "neutral": 0.1479,
+    "disgust": 0.0618,
+    "sadness": 0.0123,
+    "surprise": 0.0074,
+    "fear": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 29.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 56,
+   "text": "She had quite forgotten the Duchess by this time, and was a little startled when she heard her voice close to her ear. “You’re thinking about something, my dear, and that makes you forget to talk. I can’t tell you just now what the moral of that is, but I shall remember it in a bit.”",
+   "mood": "eerie",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8539,
+    "surprise": 0.0757,
+    "neutral": 0.0456,
+    "disgust": 0.0108,
+    "anger": 0.0084,
+    "sadness": 0.0035,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 18.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Perhaps it hasn’t one,” Alice ventured to remark.",
+   "mood": "calm",
+   "intensity": 0.92,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9415,
+    "disgust": 0.0227,
+    "surprise": 0.0169,
+    "fear": 0.0062,
+    "sadness": 0.006,
+    "anger": 0.0039,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“Tut, tut, child!” said the Duchess. “Everything’s got a moral, if only you can find it.” And she squeezed herself up closer to Alice’s side as she spoke.",
+   "mood": "calm",
+   "intensity": 0.01,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3508,
+    "anger": 0.3416,
+    "neutral": 0.2271,
+    "fear": 0.0508,
+    "sadness": 0.0127,
+    "surprise": 0.0095,
+    "joy": 0.0076
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "Alice did not much like keeping so close to her: first, because the Duchess was  very  ugly; and secondly, because she was exactly the right height to rest her chin upon Alice’s shoulder, and it was an uncomfortably sharp chin. However, she did not like to be rude, so she bore it as well as she could.",
+   "mood": "tense",
+   "intensity": 0.57,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.7101,
+    "anger": 0.1405,
+    "sadness": 0.0647,
+    "neutral": 0.0482,
+    "joy": 0.0198,
+    "fear": 0.0097,
+    "surprise": 0.007
+   },
+   "stats": {
+    "avgSentenceLength": 28.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“The game’s going on rather better now,” she said, by way of keeping up the conversation a little.",
+   "mood": "calm",
+   "intensity": 0.94,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9604,
+    "disgust": 0.0164,
+    "joy": 0.0094,
+    "sadness": 0.0053,
+    "surprise": 0.004,
+    "anger": 0.0033,
+    "fear": 0.0012
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“’Tis so,” said the Duchess: “and the moral of that is—‘Oh, ’tis love, ’tis love, that makes the world go round!’”",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.2475,
+    "joy": 0.2163,
+    "disgust": 0.2126,
+    "anger": 0.1906,
+    "fear": 0.0541,
+    "surprise": 0.0525,
+    "sadness": 0.0263
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Somebody said,” Alice whispered, “that it’s done by everybody minding their own business!”",
+   "mood": "tense",
+   "intensity": 0.26,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.567,
+    "disgust": 0.3079,
+    "neutral": 0.0737,
+    "surprise": 0.0233,
+    "fear": 0.0113,
+    "joy": 0.0094,
+    "sadness": 0.0073
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“Ah, well! It means much the same thing,” said the Duchess, digging her sharp little chin into Alice’s shoulder as she added, “and the moral of that  is—‘Take care of the sense, and the sounds will take care of themselves.’”",
+   "mood": "calm",
+   "intensity": 0.48,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6397,
+    "disgust": 0.1579,
+    "anger": 0.1332,
+    "fear": 0.0362,
+    "sadness": 0.0155,
+    "joy": 0.0128,
+    "surprise": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“How fond she is of finding morals in things!” Alice thought to herself.",
+   "mood": "tense",
+   "intensity": 0.83,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.8723,
+    "surprise": 0.0448,
+    "anger": 0.0402,
+    "neutral": 0.0257,
+    "sadness": 0.0086,
+    "fear": 0.0072,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 37,
+   "text": "“I dare say you’re wondering why I don’t put my arm round your waist,” the Duchess said after a pause: “the reason is, that I’m doubtful about the temper of your flamingo. Shall I try the experiment?”",
+   "mood": "calm",
+   "intensity": 0.13,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3665,
+    "fear": 0.2373,
+    "neutral": 0.2088,
+    "anger": 0.0995,
+    "disgust": 0.0765,
+    "joy": 0.0066,
+    "sadness": 0.0049
+   },
+   "stats": {
+    "avgSentenceLength": 18.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“He might bite,” Alice cautiously replied, not feeling at all anxious to have the experiment tried.",
+   "mood": "eerie",
+   "intensity": 0.97,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9787,
+    "neutral": 0.0103,
+    "anger": 0.0031,
+    "sadness": 0.0029,
+    "disgust": 0.002,
+    "surprise": 0.0017,
+    "joy": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“Very true,” said the Duchess: “flamingoes and mustard both bite. And the moral of that is—‘Birds of a feather flock together.’”",
+   "mood": "calm",
+   "intensity": 0.23,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5211,
+    "neutral": 0.2947,
+    "anger": 0.1439,
+    "fear": 0.0164,
+    "sadness": 0.0128,
+    "joy": 0.0082,
+    "surprise": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“Only mustard isn’t a bird,” Alice remarked.",
+   "mood": "calm",
+   "intensity": 0.64,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7969,
+    "disgust": 0.1601,
+    "anger": 0.0174,
+    "surprise": 0.0116,
+    "sadness": 0.0057,
+    "fear": 0.0054,
+    "joy": 0.0029
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Right, as usual,” said the Duchess: “what a clear way you have of putting things!”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.3803,
+    "neutral": 0.298,
+    "joy": 0.1334,
+    "anger": 0.1129,
+    "disgust": 0.057,
+    "fear": 0.0095,
+    "sadness": 0.0089
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“It’s a mineral, I  think ,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.75,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8205,
+    "surprise": 0.0683,
+    "disgust": 0.0574,
+    "joy": 0.0227,
+    "fear": 0.0132,
+    "anger": 0.0104,
+    "sadness": 0.0075
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“Of course it is,” said the Duchess, who seemed ready to agree to everything that Alice said; “there’s a large mustard-mine near here. And the moral of that is—‘The more there is of mine, the less there is of yours.’”",
+   "mood": "calm",
+   "intensity": 0.59,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.729,
+    "disgust": 0.1386,
+    "anger": 0.0471,
+    "fear": 0.0401,
+    "joy": 0.0159,
+    "surprise": 0.0149,
+    "sadness": 0.0144
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“Oh, I know!” exclaimed Alice, who had not attended to this last remark, “it’s a vegetable. It doesn’t look like one, but it is.”",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4117,
+    "surprise": 0.342,
+    "anger": 0.1111,
+    "neutral": 0.0844,
+    "joy": 0.0234,
+    "fear": 0.0175,
+    "sadness": 0.0098
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 64,
+   "text": "“I quite agree with you,” said the Duchess; “and the moral of that is—‘Be what you would seem to be’—or if you’d like it put more simply—‘Never imagine yourself not to be otherwise than what it might appear to others that what you were or might have been was not otherwise than what you had been would have appeared to them to be otherwise.’”",
+   "mood": "calm",
+   "intensity": 0.56,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6965,
+    "disgust": 0.1336,
+    "anger": 0.0892,
+    "fear": 0.0505,
+    "sadness": 0.0137,
+    "joy": 0.0112,
+    "surprise": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 64.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "“I think I should understand that better,” Alice said very politely, “if I had it written down: but I can’t quite follow it as you say it.”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9482,
+    "disgust": 0.0183,
+    "sadness": 0.0099,
+    "anger": 0.0071,
+    "fear": 0.0069,
+    "surprise": 0.0068,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“That’s nothing to what I could say if I chose,” the Duchess replied, in a pleased tone.",
+   "mood": "joyful",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.9132,
+    "neutral": 0.0573,
+    "disgust": 0.016,
+    "anger": 0.0058,
+    "sadness": 0.0039,
+    "surprise": 0.0033,
+    "fear": 0.0005
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Pray don’t trouble yourself to say it any longer than that,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4925,
+    "fear": 0.2343,
+    "sadness": 0.1634,
+    "disgust": 0.053,
+    "anger": 0.0383,
+    "surprise": 0.0099,
+    "joy": 0.0086
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Oh, don’t talk about trouble!” said the Duchess. “I make you a present of everything I’ve said as yet.”",
+   "mood": "tense",
+   "intensity": 0.27,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5017,
+    "anger": 0.228,
+    "neutral": 0.1562,
+    "disgust": 0.0639,
+    "sadness": 0.0343,
+    "joy": 0.0102,
+    "surprise": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“A cheap sort of present!” thought Alice. “I’m glad they don’t give birthday presents like that!” But she did not venture to say it out loud.",
+   "mood": "joyful",
+   "intensity": 0.75,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8434,
+    "surprise": 0.0912,
+    "neutral": 0.0263,
+    "sadness": 0.0215,
+    "anger": 0.0094,
+    "disgust": 0.0067,
+    "fear": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Thinking again?” the Duchess asked, with another dig of her sharp little chin.",
+   "mood": "calm",
+   "intensity": 0.05,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.2884,
+    "disgust": 0.2357,
+    "neutral": 0.1862,
+    "surprise": 0.1188,
+    "fear": 0.106,
+    "sadness": 0.0556,
+    "joy": 0.0092
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“I’ve a right to think,” said Alice sharply, for she was beginning to feel a little worried.",
+   "mood": "eerie",
+   "intensity": 0.96,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9722,
+    "neutral": 0.0105,
+    "anger": 0.0062,
+    "sadness": 0.0042,
+    "surprise": 0.0042,
+    "joy": 0.0014,
+    "disgust": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Just about as much right,” said the Duchess, “as pigs have to fly; and the m—”",
+   "mood": "calm",
+   "intensity": 0.57,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7055,
+    "disgust": 0.1327,
+    "anger": 0.1317,
+    "fear": 0.0111,
+    "joy": 0.0086,
+    "sadness": 0.0074,
+    "surprise": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 51,
+   "text": "But here, to Alice’s great surprise, the Duchess’s voice died away, even in the middle of her favourite word ‘moral,’ and the arm that was linked into hers began to tremble. Alice looked up, and there stood the Queen in front of them, with her arms folded, frowning like a thunderstorm.",
+   "mood": "eerie",
+   "intensity": 0.72,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8084,
+    "surprise": 0.0876,
+    "anger": 0.0451,
+    "neutral": 0.0252,
+    "disgust": 0.0215,
+    "sadness": 0.0102,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 25.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“A fine day, your Majesty!” the Duchess began in a low, weak voice.",
+   "mood": "calm",
+   "intensity": 0.29,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5658,
+    "joy": 0.2795,
+    "anger": 0.0517,
+    "disgust": 0.0451,
+    "sadness": 0.0325,
+    "fear": 0.0217,
+    "surprise": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“Now, I give you fair warning,” shouted the Queen, stamping on the ground as she spoke; “either you or your head must be off, and that in about half no time! Take your choice!”",
+   "mood": "tense",
+   "intensity": 0.52,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.732,
+    "anger": 0.2134,
+    "neutral": 0.0256,
+    "disgust": 0.0115,
+    "sadness": 0.0086,
+    "surprise": 0.006,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "The Duchess took her choice, and was gone in a moment.",
+   "mood": "melancholic",
+   "intensity": 0.21,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.5141,
+    "disgust": 0.3011,
+    "neutral": 0.1088,
+    "anger": 0.0605,
+    "fear": 0.0064,
+    "surprise": 0.0058,
+    "joy": 0.0033
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "“Let’s go on with the game,” the Queen said to Alice; and Alice was too much frightened to say a word, but slowly followed her back to the croquet-ground.",
+   "mood": "eerie",
+   "intensity": 0.98,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.9885,
+    "neutral": 0.0048,
+    "sadness": 0.0017,
+    "anger": 0.0015,
+    "surprise": 0.0014,
+    "joy": 0.0011,
+    "disgust": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 29.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 41,
+   "text": "The other guests had taken advantage of the Queen’s absence, and were resting in the shade: however, the moment they saw her, they hurried back to the game, the Queen merely remarking that a moment’s delay would cost them their lives.",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4113,
+    "anger": 0.3476,
+    "neutral": 0.1821,
+    "sadness": 0.0353,
+    "fear": 0.0103,
+    "surprise": 0.0073,
+    "joy": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 41.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s36",
+   "index": 35,
+   "kind": "text",
+   "wordCount": 85,
+   "text": "All the time they were playing the Queen never left off quarrelling with the other players, and shouting “Off with his head!” or “Off with her head!” Those whom she sentenced were taken into custody by the soldiers, who of course had to leave off being arches to do this, so that by the end of half an hour or so there were no arches left, and all the players, except the King, the Queen, and Alice, were in custody and under sentence of execution.",
+   "mood": "tense",
+   "intensity": 0.27,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5215,
+    "disgust": 0.25,
+    "neutral": 0.0993,
+    "sadness": 0.068,
+    "fear": 0.0371,
+    "surprise": 0.0179,
+    "joy": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 85.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s37",
+   "index": 36,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "Then the Queen left off, quite out of breath, and said to Alice, “Have you seen the Mock Turtle yet?”",
+   "mood": "calm",
+   "intensity": 0.31,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5047,
+    "disgust": 0.199,
+    "surprise": 0.1524,
+    "fear": 0.095,
+    "anger": 0.0397,
+    "sadness": 0.007,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s38",
+   "index": 37,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“No,” said Alice. “I don’t even know what a Mock Turtle is.”",
+   "mood": "calm",
+   "intensity": 0.56,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7354,
+    "disgust": 0.1751,
+    "anger": 0.0387,
+    "surprise": 0.0256,
+    "fear": 0.0139,
+    "sadness": 0.0092,
+    "joy": 0.0021
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s39",
+   "index": 38,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“It’s the thing Mock Turtle Soup is made from,” said the Queen.",
+   "mood": "calm",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9626,
+    "disgust": 0.0165,
+    "surprise": 0.0074,
+    "anger": 0.0054,
+    "joy": 0.004,
+    "sadness": 0.0025,
+    "fear": 0.0015
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s40",
+   "index": 39,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“I never saw one, or heard of one,” said Alice.",
+   "mood": "calm",
+   "intensity": 0.55,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7487,
+    "surprise": 0.1997,
+    "fear": 0.0187,
+    "disgust": 0.0153,
+    "anger": 0.0081,
+    "sadness": 0.0053,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s41",
+   "index": 40,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Come on, then,” said the Queen, “and he shall tell you his history.”",
+   "mood": "calm",
+   "intensity": 0.72,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7963,
+    "anger": 0.0784,
+    "disgust": 0.0531,
+    "fear": 0.0511,
+    "sadness": 0.0114,
+    "joy": 0.0054,
+    "surprise": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s42",
+   "index": 41,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "As they walked off together, Alice heard the King say in a low voice, to the company generally, “You are all pardoned.” “Come,  that’s  a good thing!” she said to herself, for she had felt quite unhappy at the number of executions the Queen had ordered.",
+   "mood": "melancholic",
+   "intensity": 0.88,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9175,
+    "joy": 0.034,
+    "neutral": 0.0181,
+    "disgust": 0.013,
+    "anger": 0.0105,
+    "surprise": 0.005,
+    "fear": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 46.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s43",
+   "index": 42,
+   "kind": "text",
+   "wordCount": 104,
+   "text": "They very soon came upon a Gryphon, lying fast asleep in the sun. (If you don’t know what a Gryphon is, look at the picture.) “Up, lazy thing!” said the Queen, “and take this young lady to see the Mock Turtle, and to hear his history. I must go back and see after some executions I have ordered;” and she walked off, leaving Alice alone with the Gryphon. Alice did not quite like the look of the creature, but on the whole she thought it would be quite as safe to stay with it as to go after that savage Queen: so she waited.",
+   "mood": "calm",
+   "intensity": 0.31,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6106,
+    "anger": 0.301,
+    "neutral": 0.0436,
+    "fear": 0.023,
+    "surprise": 0.0095,
+    "sadness": 0.0075,
+    "joy": 0.0048
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s44",
+   "index": 43,
+   "kind": "text",
+   "wordCount": 33,
+   "text": "The Gryphon sat up and rubbed its eyes: then it watched the Queen till she was out of sight: then it chuckled. “What fun!” said the Gryphon, half to itself, half to Alice.",
+   "mood": "joyful",
+   "intensity": 0.73,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.8421,
+    "neutral": 0.1097,
+    "disgust": 0.0189,
+    "anger": 0.0148,
+    "surprise": 0.0078,
+    "sadness": 0.0057,
+    "fear": 0.0009
+   },
+   "stats": {
+    "avgSentenceLength": 16.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s45",
+   "index": 44,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“What  is  the fun?” said Alice.",
+   "mood": "joyful",
+   "intensity": 0.42,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.616,
+    "surprise": 0.1948,
+    "neutral": 0.1206,
+    "anger": 0.036,
+    "sadness": 0.0149,
+    "fear": 0.0133,
+    "disgust": 0.0044
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s46",
+   "index": 45,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Why,  she ,” said the Gryphon. “It’s all her fancy, that: they never executes nobody, you know. Come on!”",
+   "mood": "tense",
+   "intensity": 0.3,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5406,
+    "surprise": 0.2451,
+    "fear": 0.0931,
+    "neutral": 0.0486,
+    "disgust": 0.0482,
+    "sadness": 0.0143,
+    "joy": 0.0102
+   },
+   "stats": {
+    "avgSentenceLength": 6.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s47",
+   "index": 46,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "“Everybody says ‘come on!’ here,” thought Alice, as she went slowly after it: “I never was so ordered about in all my life, never!”",
+   "mood": "calm",
+   "intensity": 0.0,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.3918,
+    "fear": 0.3881,
+    "surprise": 0.0768,
+    "neutral": 0.0648,
+    "disgust": 0.0512,
+    "sadness": 0.0169,
+    "joy": 0.0104
+   },
+   "stats": {
+    "avgSentenceLength": 24.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s48",
+   "index": 47,
+   "kind": "text",
+   "wordCount": 78,
+   "text": "They had not gone far before they saw the Mock Turtle in the distance, sitting sad and lonely on a little ledge of rock, and, as they came nearer, Alice could hear him sighing as if his heart would break. She pitied him deeply. “What is his sorrow?” she asked the Gryphon, and the Gryphon answered, very nearly in the same words as before, “It’s all his fancy, that: he hasn’t got no sorrow, you know. Come on!”",
+   "mood": "melancholic",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9528,
+    "disgust": 0.0179,
+    "neutral": 0.0166,
+    "anger": 0.0042,
+    "surprise": 0.0033,
+    "fear": 0.0028,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s49",
+   "index": 48,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "So they went up to the Mock Turtle, who looked at them with large eyes full of tears, but said nothing.",
+   "mood": "calm",
+   "intensity": 0.32,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5622,
+    "neutral": 0.2412,
+    "anger": 0.1213,
+    "sadness": 0.06,
+    "surprise": 0.0088,
+    "fear": 0.0043,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s50",
+   "index": 49,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“This here young lady,” said the Gryphon, “she wants for to know your history, she do.”",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.543,
+    "disgust": 0.3559,
+    "anger": 0.0676,
+    "sadness": 0.0108,
+    "fear": 0.0106,
+    "surprise": 0.008,
+    "joy": 0.0041
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s51",
+   "index": 50,
+   "kind": "text",
+   "wordCount": 26,
+   "text": "“I’ll tell it her,” said the Mock Turtle in a deep, hollow tone: “sit down, both of you, and don’t speak a word till I’ve finished.”",
+   "mood": "calm",
+   "intensity": 0.1,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4214,
+    "disgust": 0.3178,
+    "sadness": 0.159,
+    "fear": 0.0494,
+    "anger": 0.0467,
+    "joy": 0.0028,
+    "surprise": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 26.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s52",
+   "index": 51,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "So they sat down, and nobody spoke for some minutes. Alice thought to herself, “I don’t see how he can  ever  finish, if he doesn’t begin.” But she waited patiently.",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7756,
+    "disgust": 0.1078,
+    "sadness": 0.0385,
+    "anger": 0.034,
+    "fear": 0.0281,
+    "surprise": 0.0088,
+    "joy": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s53",
+   "index": 52,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Once,” said the Mock Turtle at last, with a deep sigh, “I was a real Turtle.”",
+   "mood": "calm",
+   "intensity": 0.66,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7915,
+    "sadness": 0.1334,
+    "joy": 0.0297,
+    "disgust": 0.0235,
+    "surprise": 0.0101,
+    "anger": 0.0066,
+    "fear": 0.0053
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s54",
+   "index": 53,
+   "kind": "text",
+   "wordCount": 63,
+   "text": "These words were followed by a very long silence, broken only by an occasional exclamation of “Hjckrrh!” from the Gryphon, and the constant heavy sobbing of the Mock Turtle. Alice was very nearly getting up and saying, “Thank you, sir, for your interesting story,” but she could not help thinking there  must  be more to come, so she sat still and said nothing.",
+   "mood": "melancholic",
+   "intensity": 0.65,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.741,
+    "neutral": 0.0947,
+    "fear": 0.0642,
+    "surprise": 0.0469,
+    "disgust": 0.0266,
+    "anger": 0.0133,
+    "joy": 0.0133
+   },
+   "stats": {
+    "avgSentenceLength": 31.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s55",
+   "index": 54,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "“When we were little,” the Mock Turtle went on at last, more calmly, though still sobbing a little now and then, “we went to school in the sea. The master was an old Turtle—we used to call him Tortoise—”",
+   "mood": "calm",
+   "intensity": 0.69,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "neutral": 0.7667,
+    "sadness": 0.0792,
+    "disgust": 0.0607,
+    "joy": 0.0553,
+    "fear": 0.0251,
+    "anger": 0.008,
+    "surprise": 0.0049
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s56",
+   "index": 55,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“Why did you call him Tortoise, if he wasn’t one?” Alice asked.",
+   "mood": "mysterious",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4569,
+    "neutral": 0.2781,
+    "anger": 0.1336,
+    "disgust": 0.0902,
+    "fear": 0.0283,
+    "sadness": 0.0102,
+    "joy": 0.0027
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s57",
+   "index": 56,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“We called him Tortoise because he taught us,” said the Mock Turtle angrily: “really you are very dull!”",
+   "mood": "tense",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9316,
+    "disgust": 0.037,
+    "neutral": 0.0151,
+    "surprise": 0.0065,
+    "sadness": 0.0052,
+    "fear": 0.0034,
+    "joy": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s58",
+   "index": 57,
+   "kind": "text",
+   "wordCount": 61,
+   "text": "“You ought to be ashamed of yourself for asking such a simple question,” added the Gryphon; and then they both sat silent and looked at poor Alice, who felt ready to sink into the earth. At last the Gryphon said to the Mock Turtle, “Drive on, old fellow! Don’t be all day about it!” and he went on in these words:",
+   "mood": "calm",
+   "intensity": 0.38,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.5254,
+    "anger": 0.1477,
+    "neutral": 0.1374,
+    "fear": 0.1345,
+    "surprise": 0.0254,
+    "sadness": 0.0241,
+    "joy": 0.0055
+   },
+   "stats": {
+    "avgSentenceLength": 20.3,
+    "exclaimQuestionRate": 0.67,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s59",
+   "index": 58,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Yes, we went to school in the sea, though you mayn’t believe it—”",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "fear": 0.3019,
+    "surprise": 0.2759,
+    "disgust": 0.1802,
+    "anger": 0.1089,
+    "neutral": 0.1002,
+    "joy": 0.0189,
+    "sadness": 0.014
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s60",
+   "index": 59,
+   "kind": "text",
+   "wordCount": 7,
+   "text": "“I never said I didn’t!” interrupted Alice.",
+   "mood": "tense",
+   "intensity": 0.49,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6209,
+    "surprise": 0.1266,
+    "fear": 0.1178,
+    "neutral": 0.0587,
+    "disgust": 0.0517,
+    "sadness": 0.0127,
+    "joy": 0.0116
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s61",
+   "index": 60,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“You did,” said the Mock Turtle.",
+   "mood": "calm",
+   "intensity": 0.48,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6456,
+    "anger": 0.1705,
+    "disgust": 0.1385,
+    "surprise": 0.0196,
+    "joy": 0.0158,
+    "sadness": 0.0054,
+    "fear": 0.0046
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s62",
+   "index": 61,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“Hold your tongue!” added the Gryphon, before Alice could speak again. The Mock Turtle went on.",
+   "mood": "tense",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6922,
+    "fear": 0.1639,
+    "disgust": 0.0915,
+    "neutral": 0.0359,
+    "sadness": 0.0075,
+    "surprise": 0.0071,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s63",
+   "index": 62,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“We had the best of educations—in fact, we went to school every day—”",
+   "mood": "calm",
+   "intensity": 0.73,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8019,
+    "disgust": 0.0706,
+    "joy": 0.0512,
+    "anger": 0.0468,
+    "surprise": 0.0177,
+    "fear": 0.0085,
+    "sadness": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s64",
+   "index": 63,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“ I’ve  been to a day-school, too,” said Alice; “you needn’t be so proud as all that.”",
+   "mood": "calm",
+   "intensity": 0.72,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8109,
+    "surprise": 0.0878,
+    "sadness": 0.0349,
+    "joy": 0.0286,
+    "disgust": 0.0244,
+    "anger": 0.0085,
+    "fear": 0.0049
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s65",
+   "index": 64,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“With extras?” asked the Mock Turtle a little anxiously.",
+   "mood": "tense",
+   "intensity": 0.31,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.6101,
+    "neutral": 0.296,
+    "surprise": 0.0562,
+    "anger": 0.0159,
+    "sadness": 0.0092,
+    "joy": 0.0066,
+    "disgust": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s66",
+   "index": 65,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Yes,” said Alice, “we learned French and music.”",
+   "mood": "calm",
+   "intensity": 0.89,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.926,
+    "disgust": 0.0354,
+    "anger": 0.0132,
+    "joy": 0.0095,
+    "fear": 0.0085,
+    "sadness": 0.0049,
+    "surprise": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s67",
+   "index": 66,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“And washing?” said the Mock Turtle.",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5408,
+    "surprise": 0.3588,
+    "disgust": 0.0531,
+    "anger": 0.0297,
+    "fear": 0.0081,
+    "joy": 0.0057,
+    "sadness": 0.0039
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s68",
+   "index": 67,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“Certainly not!” said Alice indignantly.",
+   "mood": "tense",
+   "intensity": 0.8,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.8617,
+    "disgust": 0.0584,
+    "fear": 0.0466,
+    "neutral": 0.0152,
+    "sadness": 0.0098,
+    "surprise": 0.0064,
+    "joy": 0.002
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s69",
+   "index": 68,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "“Ah! then yours wasn’t a really good school,” said the Mock Turtle in a tone of great relief. “Now at  ours  they had at the end of the bill, ‘French, music,  and washing —extra.’”",
+   "mood": "joyful",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.5539,
+    "neutral": 0.3023,
+    "sadness": 0.0607,
+    "surprise": 0.0403,
+    "disgust": 0.0257,
+    "anger": 0.0139,
+    "fear": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 11.3,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s70",
+   "index": 69,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“You couldn’t have wanted it much,” said Alice; “living at the bottom of the sea.”",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [
+    "sea"
+   ],
+   "emotions": {
+    "neutral": 0.4285,
+    "disgust": 0.243,
+    "surprise": 0.2167,
+    "fear": 0.0497,
+    "anger": 0.0352,
+    "sadness": 0.0244,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s71",
+   "index": 70,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“I couldn’t afford to learn it.” said the Mock Turtle with a sigh. “I only took the regular course.”",
+   "mood": "melancholic",
+   "intensity": 0.53,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.7232,
+    "neutral": 0.1922,
+    "disgust": 0.0519,
+    "surprise": 0.0086,
+    "fear": 0.0083,
+    "joy": 0.0081,
+    "anger": 0.0077
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s72",
+   "index": 71,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“What was that?” inquired Alice.",
+   "mood": "mysterious",
+   "intensity": 0.83,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8715,
+    "anger": 0.044,
+    "neutral": 0.0411,
+    "disgust": 0.0177,
+    "fear": 0.0169,
+    "sadness": 0.0056,
+    "joy": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s73",
+   "index": 72,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“Reeling and Writhing, of course, to begin with,” the Mock Turtle replied; “and then the different branches of Arithmetic—Ambition, Distraction, Uglification, and Derision.”",
+   "mood": "calm",
+   "intensity": 0.2,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5074,
+    "disgust": 0.3107,
+    "fear": 0.1282,
+    "anger": 0.0178,
+    "surprise": 0.0162,
+    "sadness": 0.0136,
+    "joy": 0.0062
+   },
+   "stats": {
+    "avgSentenceLength": 23.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s74",
+   "index": 73,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“I never heard of ‘Uglification,’” Alice ventured to say. “What is it?”",
+   "mood": "mysterious",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.4576,
+    "neutral": 0.389,
+    "disgust": 0.0679,
+    "fear": 0.0542,
+    "anger": 0.0254,
+    "sadness": 0.0037,
+    "joy": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s75",
+   "index": 74,
+   "kind": "text",
+   "wordCount": 24,
+   "text": "The Gryphon lifted up both its paws in surprise. “What! Never heard of uglifying!” it exclaimed. “You know what to beautify is, I suppose?”",
+   "mood": "mysterious",
+   "intensity": 0.91,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9278,
+    "joy": 0.0201,
+    "disgust": 0.0154,
+    "anger": 0.0136,
+    "neutral": 0.0129,
+    "fear": 0.0071,
+    "sadness": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.75,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s76",
+   "index": 75,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“Yes,” said Alice doubtfully: “it means—to—make—anything—prettier.”",
+   "mood": "tense",
+   "intensity": 0.7,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8247,
+    "neutral": 0.1238,
+    "disgust": 0.0237,
+    "anger": 0.0107,
+    "sadness": 0.0073,
+    "surprise": 0.0056,
+    "joy": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s77",
+   "index": 76,
+   "kind": "text",
+   "wordCount": 18,
+   "text": "“Well, then,” the Gryphon went on, “if you don’t know what to uglify is, you  are  a simpleton.”",
+   "mood": "calm",
+   "intensity": 0.38,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6237,
+    "disgust": 0.244,
+    "anger": 0.0856,
+    "sadness": 0.0194,
+    "fear": 0.017,
+    "joy": 0.0071,
+    "surprise": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 18.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s78",
+   "index": 77,
+   "kind": "text",
+   "wordCount": 27,
+   "text": "Alice did not feel encouraged to ask any more questions about it, so she turned to the Mock Turtle, and said “What else had you to learn?”",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8076,
+    "joy": 0.142,
+    "disgust": 0.0241,
+    "anger": 0.0112,
+    "surprise": 0.0093,
+    "fear": 0.0031,
+    "sadness": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s79",
+   "index": 78,
+   "kind": "text",
+   "wordCount": 44,
+   "text": "“Well, there was Mystery,” the Mock Turtle replied, counting off the subjects on his flappers, “—Mystery, ancient and modern, with Seaography: then Drawling—the Drawling-master was an old conger-eel, that used to come once a week:  he  taught us Drawling, Stretching, and Fainting in Coils.”",
+   "mood": "calm",
+   "intensity": 0.49,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6342,
+    "surprise": 0.1466,
+    "fear": 0.0885,
+    "joy": 0.0362,
+    "sadness": 0.0359,
+    "disgust": 0.0296,
+    "anger": 0.029
+   },
+   "stats": {
+    "avgSentenceLength": 44.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s80",
+   "index": 79,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“What was  that  like?” said Alice.",
+   "mood": "mysterious",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5079,
+    "neutral": 0.4407,
+    "anger": 0.0148,
+    "fear": 0.0143,
+    "sadness": 0.0101,
+    "joy": 0.0065,
+    "disgust": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s81",
+   "index": 80,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“Well, I can’t show it you myself,” the Mock Turtle said: “I’m too stiff. And the Gryphon never learnt it.”",
+   "mood": "calm",
+   "intensity": 0.03,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3858,
+    "neutral": 0.3546,
+    "fear": 0.1336,
+    "anger": 0.0625,
+    "sadness": 0.0524,
+    "surprise": 0.0083,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s82",
+   "index": 81,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“Hadn’t time,” said the Gryphon: “I went to the Classics master, though. He was an old crab,  he  was.”",
+   "mood": "calm",
+   "intensity": 0.51,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6852,
+    "surprise": 0.1776,
+    "disgust": 0.0702,
+    "sadness": 0.0233,
+    "fear": 0.0199,
+    "anger": 0.015,
+    "joy": 0.0089
+   },
+   "stats": {
+    "avgSentenceLength": 9.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s83",
+   "index": 82,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I never went to him,” the Mock Turtle said with a sigh: “he taught Laughing and Grief, they used to say.”",
+   "mood": "calm",
+   "intensity": 0.55,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7014,
+    "sadness": 0.1534,
+    "disgust": 0.0653,
+    "joy": 0.0532,
+    "anger": 0.0142,
+    "surprise": 0.0101,
+    "fear": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 21.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s84",
+   "index": 83,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“So he did, so he did,” said the Gryphon, sighing in his turn; and both creatures hid their faces in their paws.",
+   "mood": "calm",
+   "intensity": 0.5,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6541,
+    "sadness": 0.1545,
+    "joy": 0.0857,
+    "disgust": 0.0793,
+    "surprise": 0.0122,
+    "anger": 0.0117,
+    "fear": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s85",
+   "index": 84,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“And how many hours a day did you do lessons?” said Alice, in a hurry to change the subject.",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.576,
+    "surprise": 0.3236,
+    "anger": 0.0469,
+    "disgust": 0.0216,
+    "fear": 0.0161,
+    "sadness": 0.0122,
+    "joy": 0.0035
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s86",
+   "index": 85,
+   "kind": "text",
+   "wordCount": 15,
+   "text": "“Ten hours the first day,” said the Mock Turtle: “nine the next, and so on.”",
+   "mood": "calm",
+   "intensity": 0.9,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9279,
+    "surprise": 0.0311,
+    "disgust": 0.0182,
+    "anger": 0.0087,
+    "fear": 0.0064,
+    "sadness": 0.0041,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s87",
+   "index": 86,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "“What a curious plan!” exclaimed Alice.",
+   "mood": "mysterious",
+   "intensity": 0.9,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.9388,
+    "neutral": 0.035,
+    "joy": 0.0139,
+    "anger": 0.0048,
+    "disgust": 0.0034,
+    "fear": 0.0031,
+    "sadness": 0.0011
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s88",
+   "index": 87,
+   "kind": "text",
+   "wordCount": 16,
+   "text": "“That’s the reason they’re called lessons,” the Gryphon remarked: “because they lessen from day to day.”",
+   "mood": "calm",
+   "intensity": 0.91,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9343,
+    "disgust": 0.0201,
+    "surprise": 0.0156,
+    "sadness": 0.0115,
+    "anger": 0.0065,
+    "fear": 0.006,
+    "joy": 0.0059
+   },
+   "stats": {
+    "avgSentenceLength": 16.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s89",
+   "index": 88,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "This was quite a new idea to Alice, and she thought it over a little before she made her next remark. “Then the eleventh day must have been a holiday?”",
+   "mood": "mysterious",
+   "intensity": 0.17,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5588,
+    "neutral": 0.3891,
+    "disgust": 0.0181,
+    "anger": 0.0121,
+    "joy": 0.0098,
+    "fear": 0.0078,
+    "sadness": 0.0043
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s90",
+   "index": 89,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Of course it was,” said the Mock Turtle.",
+   "mood": "calm",
+   "intensity": 0.73,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8301,
+    "disgust": 0.1032,
+    "anger": 0.0385,
+    "fear": 0.012,
+    "joy": 0.0073,
+    "sadness": 0.0055,
+    "surprise": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s91",
+   "index": 90,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "“And how did you manage on the twelfth?” Alice went on eagerly.",
+   "mood": "calm",
+   "intensity": 0.34,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6112,
+    "surprise": 0.2703,
+    "joy": 0.0763,
+    "anger": 0.027,
+    "fear": 0.0089,
+    "disgust": 0.0032,
+    "sadness": 0.003
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s92",
+   "index": 91,
+   "kind": "text",
+   "wordCount": 19,
+   "text": "“That’s enough about lessons,” the Gryphon interrupted in a very decided tone: “tell her something about the games now.”",
+   "mood": "calm",
+   "intensity": 0.93,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.9506,
+    "disgust": 0.0211,
+    "anger": 0.0125,
+    "surprise": 0.0055,
+    "fear": 0.004,
+    "sadness": 0.004,
+    "joy": 0.0023
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  }
+ ]
+}

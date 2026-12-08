@@ -1,0 +1,906 @@
+{
+ "bookId": 76,
+ "title": "Adventures of Huckleberry Finn",
+ "chapter": 5,
+ "source": "76-5.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:08:47+00:00"
+ },
+ "totalWords": 1621,
+ "moodCounts": {
+  "calm": 24,
+  "tense": 6,
+  "eerie": 2,
+  "mysterious": 1,
+  "joyful": 1,
+  "melancholic": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 78,
+   "text": "I had shut the door to. Then I turned around and there he was. I used to be scared of him all the time, he tanned me so much. I reckoned I was scared now, too; but in a minute I see I was mistaken—that is, after the first jolt, as you may say, when my breath sort of hitched, he being so unexpected; but right away after I see I warn’t scared of him worth bothring about.",
+   "mood": "eerie",
+   "intensity": 0.53,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.7249,
+    "surprise": 0.193,
+    "neutral": 0.0466,
+    "anger": 0.0157,
+    "disgust": 0.0083,
+    "sadness": 0.0065,
+    "joy": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 19.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 139,
+   "text": "He was most fifty, and he looked it. His hair was long and tangled and greasy, and hung down, and you could see his eyes shining through like he was behind vines. It was all black, no gray; so was his long, mixed-up whiskers. There warn’t no color in his face, where his face showed; it was white; not like another man’s white, but a white to make a body sick, a white to make a body’s flesh crawl—a tree-toad white, a fish-belly white. As for his clothes—just rags, that was all. He had one ankle resting on t’other knee; the boot on that foot was busted, and two of his toes stuck through, and he worked them now and then. His hat was laying on the floor—an old black slouch with the top caved in, like a lid.",
+   "mood": "tense",
+   "intensity": 0.73,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.8434,
+    "neutral": 0.1124,
+    "anger": 0.0135,
+    "surprise": 0.0121,
+    "sadness": 0.011,
+    "fear": 0.0065,
+    "joy": 0.001
+   },
+   "stats": {
+    "avgSentenceLength": 19.9,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 46,
+   "text": "I stood a-looking at him; he set there a-looking at me, with his chair tilted back a little. I set the candle down. I noticed the window was up; so he had clumb in by the shed. He kept a-looking me all over. By-and-by he says:",
+   "mood": "calm",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.3689,
+    "fear": 0.182,
+    "surprise": 0.1514,
+    "anger": 0.1103,
+    "neutral": 0.1089,
+    "sadness": 0.0594,
+    "joy": 0.019
+   },
+   "stats": {
+    "avgSentenceLength": 9.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“Starchy clothes—very. You think you’re a good deal of a big-bug, don’t  you?”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4132,
+    "neutral": 0.3312,
+    "anger": 0.1217,
+    "surprise": 0.0734,
+    "fear": 0.0277,
+    "joy": 0.0216,
+    "sadness": 0.0113
+   },
+   "stats": {
+    "avgSentenceLength": 6.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 8,
+   "text": "“Maybe I am, maybe I ain’t,” I says.",
+   "mood": "calm",
+   "intensity": 0.83,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8731,
+    "disgust": 0.0475,
+    "sadness": 0.023,
+    "anger": 0.021,
+    "fear": 0.0207,
+    "surprise": 0.0091,
+    "joy": 0.0057
+   },
+   "stats": {
+    "avgSentenceLength": 8.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 73,
+   "text": "“Don’t you give me none o’ your lip,” says he. “You’ve put on considerable many frills since I been away. I’ll take you down a peg before I get done with you. You’re educated, too, they say—can read and write. You think you’re better’n your father, now, don’t you, because he can’t?  I’ll  take it out of you. Who told you you might meddle with such hifalut’n foolishness, hey?—who told you you could?”",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3487,
+    "anger": 0.2577,
+    "fear": 0.1808,
+    "disgust": 0.108,
+    "sadness": 0.0511,
+    "surprise": 0.032,
+    "joy": 0.0217
+   },
+   "stats": {
+    "avgSentenceLength": 10.4,
+    "exclaimQuestionRate": 0.43,
+    "dialogueRate": 0.57
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“The widow. She told me.”",
+   "mood": "calm",
+   "intensity": 0.31,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.47,
+    "disgust": 0.1635,
+    "sadness": 0.148,
+    "anger": 0.0762,
+    "surprise": 0.0654,
+    "fear": 0.0628,
+    "joy": 0.0142
+   },
+   "stats": {
+    "avgSentenceLength": 2.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“The widow, hey?—and who told the widow she could put in her shovel about a thing that ain’t none of her business?”",
+   "mood": "calm",
+   "intensity": 0.14,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4015,
+    "surprise": 0.2603,
+    "disgust": 0.2038,
+    "neutral": 0.0621,
+    "joy": 0.0359,
+    "sadness": 0.0225,
+    "fear": 0.0139
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 2.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 4,
+   "text": "“Nobody never told her.”",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3757,
+    "disgust": 0.264,
+    "anger": 0.1945,
+    "surprise": 0.0857,
+    "fear": 0.0555,
+    "sadness": 0.0221,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 4.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 94,
+   "text": "“Well, I’ll learn her how to meddle. And looky here—you drop that school, you hear? I’ll learn people to bring up a boy to put on airs over his own father and let on to be better’n what  he  is. You lemme catch you fooling around that school again, you hear? Your mother couldn’t read, and she couldn’t write, nuther, before she died. None of the family couldn’t before  they  died.  I  can’t; and here you’re a-swelling yourself up like this. I ain’t the man to stand it—you hear? Say, lemme hear you read.”",
+   "mood": "calm",
+   "intensity": 0.06,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.2652,
+    "sadness": 0.2058,
+    "neutral": 0.1729,
+    "disgust": 0.1458,
+    "fear": 0.1311,
+    "surprise": 0.0665,
+    "joy": 0.0128
+   },
+   "stats": {
+    "avgSentenceLength": 10.4,
+    "exclaimQuestionRate": 0.33,
+    "dialogueRate": 0.22
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "I took up a book and begun something about General Washington and the wars. When I’d read about a half a minute, he fetched the book a whack with his hand and knocked it across the house. He says:",
+   "mood": "tense",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.8582,
+    "anger": 0.0726,
+    "neutral": 0.0356,
+    "fear": 0.0134,
+    "surprise": 0.0132,
+    "sadness": 0.0052,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 58,
+   "text": "“It’s so. You can do it. I had my doubts when you told me. Now looky here; you stop that putting on frills. I won’t have it. I’ll lay for you, my smarty; and if I catch you about that school I’ll tan you good. First you know you’ll get religion, too. I never see such a son.”",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8421,
+    "anger": 0.0553,
+    "disgust": 0.0534,
+    "joy": 0.0182,
+    "fear": 0.0163,
+    "sadness": 0.0096,
+    "surprise": 0.005
+   },
+   "stats": {
+    "avgSentenceLength": 7.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.25
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "He took up a little blue and yaller picture of some cows and a boy, and says:",
+   "mood": "calm",
+   "intensity": 0.86,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8926,
+    "joy": 0.0364,
+    "surprise": 0.0279,
+    "disgust": 0.0249,
+    "anger": 0.011,
+    "sadness": 0.0059,
+    "fear": 0.0013
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 2,
+   "text": "“What’s this?”",
+   "mood": "mysterious",
+   "intensity": 0.73,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.8132,
+    "anger": 0.0831,
+    "disgust": 0.0383,
+    "neutral": 0.0317,
+    "fear": 0.022,
+    "sadness": 0.008,
+    "joy": 0.0037
+   },
+   "stats": {
+    "avgSentenceLength": 2.0,
+    "exclaimQuestionRate": 1.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 10,
+   "text": "“It’s something they give me for learning my lessons good.”",
+   "mood": "joyful",
+   "intensity": 0.65,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.7954,
+    "neutral": 0.149,
+    "disgust": 0.0296,
+    "anger": 0.0151,
+    "surprise": 0.0039,
+    "sadness": 0.0038,
+    "fear": 0.0032
+   },
+   "stats": {
+    "avgSentenceLength": 10.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 6,
+   "text": "He tore it up, and says:",
+   "mood": "tense",
+   "intensity": 0.4,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.6246,
+    "disgust": 0.2213,
+    "neutral": 0.0969,
+    "surprise": 0.0283,
+    "sadness": 0.0153,
+    "fear": 0.0102,
+    "joy": 0.0034
+   },
+   "stats": {
+    "avgSentenceLength": 6.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“I’ll give you something better—I’ll give you a cowhide.”",
+   "mood": "calm",
+   "intensity": 0.08,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.42,
+    "disgust": 0.3419,
+    "anger": 0.1864,
+    "fear": 0.0286,
+    "sadness": 0.0138,
+    "joy": 0.0075,
+    "surprise": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 12,
+   "text": "He set there a-mumbling and a-growling a minute, and then he says:",
+   "mood": "calm",
+   "intensity": 0.62,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7336,
+    "disgust": 0.1171,
+    "anger": 0.0705,
+    "surprise": 0.0522,
+    "joy": 0.0101,
+    "sadness": 0.01,
+    "fear": 0.0065
+   },
+   "stats": {
+    "avgSentenceLength": 12.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 69,
+   "text": "“ Ain’t  you a sweet-scented dandy, though? A bed; and bedclothes; and a look’n’-glass; and a piece of carpet on the floor—and your own father got to sleep with the hogs in the tanyard. I never see such a son. I bet I’ll take some o’ these frills out o’ you before I’m done with you. Why, there ain’t no end to your airs—they say you’re rich. Hey?—how’s that?”",
+   "mood": "calm",
+   "intensity": 0.22,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4441,
+    "surprise": 0.229,
+    "neutral": 0.129,
+    "anger": 0.1138,
+    "sadness": 0.0469,
+    "joy": 0.0272,
+    "fear": 0.01
+   },
+   "stats": {
+    "avgSentenceLength": 11.5,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 0.33
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 3,
+   "text": "“They lie—that’s how.”",
+   "mood": "calm",
+   "intensity": 0.11,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4477,
+    "disgust": 0.3399,
+    "neutral": 0.17,
+    "sadness": 0.0215,
+    "fear": 0.0136,
+    "surprise": 0.0049,
+    "joy": 0.0025
+   },
+   "stats": {
+    "avgSentenceLength": 3.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 56,
+   "text": "“Looky here—mind how you talk to me; I’m a-standing about all I can stand now—so don’t gimme no sass. I’ve been in town two days, and I hain’t heard nothing but about you bein’ rich. I heard about it away down the river, too. That’s why I come. You git me that money to-morrow—I want it.”",
+   "mood": "tense",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [
+    "river"
+   ],
+   "emotions": {
+    "anger": 0.7567,
+    "disgust": 0.0854,
+    "neutral": 0.0671,
+    "fear": 0.0593,
+    "sadness": 0.0165,
+    "joy": 0.0077,
+    "surprise": 0.0073
+   },
+   "stats": {
+    "avgSentenceLength": 11.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 5,
+   "text": "“I hain’t got no money.”",
+   "mood": "melancholic",
+   "intensity": 0.04,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.3515,
+    "neutral": 0.3133,
+    "disgust": 0.1563,
+    "surprise": 0.0933,
+    "anger": 0.0452,
+    "fear": 0.0338,
+    "joy": 0.0067
+   },
+   "stats": {
+    "avgSentenceLength": 5.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“It’s a lie. Judge Thatcher’s got it. You git it. I want it.”",
+   "mood": "tense",
+   "intensity": 0.25,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5471,
+    "disgust": 0.2932,
+    "neutral": 0.121,
+    "sadness": 0.0202,
+    "fear": 0.012,
+    "surprise": 0.0038,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 3.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s24",
+   "index": 23,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“I hain’t got no money, I tell you. You ask Judge Thatcher; he’ll tell you the same.”",
+   "mood": "calm",
+   "intensity": 0.67,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7783,
+    "anger": 0.1051,
+    "disgust": 0.0575,
+    "fear": 0.0237,
+    "sadness": 0.0189,
+    "surprise": 0.0092,
+    "joy": 0.0074
+   },
+   "stats": {
+    "avgSentenceLength": 8.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s25",
+   "index": 24,
+   "kind": "text",
+   "wordCount": 28,
+   "text": "“All right. I’ll ask him; and I’ll make him pungle, too, or I’ll know the reason why. Say, how much you got in your pocket? I want it.”",
+   "mood": "calm",
+   "intensity": 0.61,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.7694,
+    "anger": 0.1604,
+    "disgust": 0.0274,
+    "fear": 0.0243,
+    "sadness": 0.0092,
+    "joy": 0.0052,
+    "surprise": 0.004
+   },
+   "stats": {
+    "avgSentenceLength": 7.0,
+    "exclaimQuestionRate": 0.25,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s26",
+   "index": 25,
+   "kind": "text",
+   "wordCount": 11,
+   "text": "“I hain’t got only a dollar, and I want that to—”",
+   "mood": "calm",
+   "intensity": 0.44,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6037,
+    "anger": 0.1635,
+    "disgust": 0.0876,
+    "fear": 0.0602,
+    "sadness": 0.0329,
+    "surprise": 0.0323,
+    "joy": 0.0199
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s27",
+   "index": 26,
+   "kind": "text",
+   "wordCount": 14,
+   "text": "“It don’t make no difference what you want it for—you just shell it out.”",
+   "mood": "calm",
+   "intensity": 0.41,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6489,
+    "anger": 0.2376,
+    "disgust": 0.0784,
+    "fear": 0.02,
+    "sadness": 0.008,
+    "surprise": 0.0045,
+    "joy": 0.0026
+   },
+   "stats": {
+    "avgSentenceLength": 14.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s28",
+   "index": 27,
+   "kind": "text",
+   "wordCount": 101,
+   "text": "He took it and bit it to see if it was good, and then he said he was going down town to get some whisky; said he hadn’t had a drink all day. When he had got out on the shed he put his head in again, and cussed me for putting on frills and trying to be better than him; and when I reckoned he was gone he come back and put his head in again, and told me to mind about that school, because he was going to lay for me and lick me if I didn’t drop that.",
+   "mood": "tense",
+   "intensity": 0.49,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6983,
+    "anger": 0.2102,
+    "neutral": 0.0495,
+    "fear": 0.0168,
+    "sadness": 0.0124,
+    "surprise": 0.0083,
+    "joy": 0.0045
+   },
+   "stats": {
+    "avgSentenceLength": 50.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s29",
+   "index": 28,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "Next day he was drunk, and he went to Judge Thatcher’s and bullyragged him, and tried to make him give up the money; but he couldn’t, and then he swore he’d make the law force him.",
+   "mood": "calm",
+   "intensity": 0.18,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4569,
+    "disgust": 0.2786,
+    "fear": 0.1439,
+    "neutral": 0.0642,
+    "sadness": 0.0438,
+    "joy": 0.0068,
+    "surprise": 0.006
+   },
+   "stats": {
+    "avgSentenceLength": 36.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s30",
+   "index": 29,
+   "kind": "text",
+   "wordCount": 80,
+   "text": "The judge and the widow went to law to get the court to take me away from him and let one of them be my guardian; but it was a new judge that had just come, and he didn’t know the old man; so he said courts mustn’t interfere and separate families if they could help it; said he’d druther not take a child away from its father. So Judge Thatcher and the widow had to quit on the business.",
+   "mood": "calm",
+   "intensity": 0.02,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.2903,
+    "sadness": 0.2744,
+    "anger": 0.2094,
+    "disgust": 0.1506,
+    "surprise": 0.036,
+    "fear": 0.0311,
+    "joy": 0.0082
+   },
+   "stats": {
+    "avgSentenceLength": 40.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s31",
+   "index": 30,
+   "kind": "text",
+   "wordCount": 108,
+   "text": "That pleased the old man till he couldn’t rest. He said he’d cowhide me till I was black and blue if I didn’t raise some money for him. I borrowed three dollars from Judge Thatcher, and pap took it and got drunk, and went a-blowing around and cussing and whooping and carrying on; and he kept it up all over town, with a tin pan, till most midnight; then they jailed him, and next day they had him before court, and jailed him again for a week. But he said  he  was satisfied; said he was boss of his son, and he’d make it warm for  him .",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3247,
+    "anger": 0.2592,
+    "disgust": 0.1722,
+    "joy": 0.1445,
+    "sadness": 0.0761,
+    "fear": 0.0124,
+    "surprise": 0.0109
+   },
+   "stats": {
+    "avgSentenceLength": 27.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s32",
+   "index": 31,
+   "kind": "text",
+   "wordCount": 196,
+   "text": "When he got out the new judge said he was a-going to make a man of him. So he took him to his own house, and dressed him up clean and nice, and had him to breakfast and dinner and supper with the family, and was just old pie to him, so to speak. And after supper he talked to him about temperance and such things till the old man cried, and said he’d been a fool, and fooled away his life; but now he was a-going to turn over a new leaf and be a man nobody wouldn’t be ashamed of, and he hoped the judge would help him and not look down on him. The judge said he could hug him for them words; so  he  cried, and his wife she cried again; pap said he’d been a man that had always been misunderstood before, and the judge said he believed it. The old man said that what a man wanted that was down was sympathy, and the judge said it was so; so they cried again. And when it was bedtime the old man rose up and held out his hand, and says:",
+   "mood": "calm",
+   "intensity": 0.15,
+   "pacing": "slow",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "neutral": 0.3443,
+    "sadness": 0.1944,
+    "disgust": 0.1704,
+    "joy": 0.1366,
+    "anger": 0.1016,
+    "fear": 0.0267,
+    "surprise": 0.026
+   },
+   "stats": {
+    "avgSentenceLength": 32.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s33",
+   "index": 32,
+   "kind": "text",
+   "wordCount": 65,
+   "text": "“Look at it, gentlemen and ladies all; take a-hold of it; shake it. There’s a hand that was the hand of a hog; but it ain’t so no more; it’s the hand of a man that’s started in on a new life, and’ll die before he’ll go back. You mark them words—don’t forget I said them. It’s a clean hand now; shake it—don’t be afeard.”",
+   "mood": "eerie",
+   "intensity": 0.81,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.8663,
+    "neutral": 0.0523,
+    "disgust": 0.0383,
+    "anger": 0.0287,
+    "surprise": 0.0062,
+    "sadness": 0.0058,
+    "joy": 0.0024
+   },
+   "stats": {
+    "avgSentenceLength": 16.2,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.5
+   }
+  },
+  {
+   "segmentId": "s34",
+   "index": 33,
+   "kind": "text",
+   "wordCount": 155,
+   "text": "So they shook it, one after the other, all around, and cried. The judge’s wife she kissed it. Then the old man he signed a pledge—made his mark. The judge said it was the holiest time on record, or something like that. Then they tucked the old man into a beautiful room, which was the spare room, and in the night some time he got powerful thirsty and clumb out on to the porch-roof and slid down a stanchion and traded his new coat for a jug of forty-rod, and clumb back again and had a good old time; and towards daylight he crawled out again, drunk as a fiddler, and rolled off the porch and broke his left arm in two places, and was most froze to death when somebody found him after sun-up. And when they come to look at that spare room they had to take soundings before they could navigate it.",
+   "mood": "calm",
+   "intensity": 0.32,
+   "pacing": "slow",
+   "setting": [
+    "room",
+    "night"
+   ],
+   "emotions": {
+    "neutral": 0.5601,
+    "disgust": 0.2413,
+    "anger": 0.0595,
+    "fear": 0.0476,
+    "joy": 0.0424,
+    "surprise": 0.0299,
+    "sadness": 0.0192
+   },
+   "stats": {
+    "avgSentenceLength": 25.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s35",
+   "index": 34,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "The judge he felt kind of sore. He said he reckoned a body could reform the old man with a shotgun, maybe, but he didn’t know no other way.",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4407,
+    "neutral": 0.3538,
+    "sadness": 0.1257,
+    "surprise": 0.0305,
+    "fear": 0.0218,
+    "anger": 0.0202,
+    "joy": 0.0072
+   },
+   "stats": {
+    "avgSentenceLength": 14.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}

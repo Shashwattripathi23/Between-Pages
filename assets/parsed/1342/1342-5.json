@@ -1,0 +1,603 @@
+{
+ "bookId": 1342,
+ "title": "Pride and Prejudice",
+ "chapter": 5,
+ "source": "1342-5.txt",
+ "analyzer": {
+  "version": 2,
+  "model": "j-hartmann/emotion-english-distilroberta-base",
+  "createdAt": "2026-12-08T18:12:29+00:00"
+ },
+ "totalWords": 960,
+ "moodCounts": {
+  "calm": 10,
+  "tense": 6,
+  "joyful": 2,
+  "mysterious": 2,
+  "melancholic": 2,
+  "eerie": 1
+ },
+ "segments": [
+  {
+   "segmentId": "s1",
+   "index": 0,
+   "kind": "text",
+   "wordCount": 159,
+   "text": "Within a short walk of Longbourn lived a family with whom the Bennets were particularly intimate. Sir William Lucas had been formerly in trade in Meryton, where he had made a tolerable fortune, and risen to the honour of knighthood by an address to the king during his mayoralty. The distinction had, perhaps, been felt too strongly. It had given him a disgust to his business and to his residence in a small market town; and, quitting them both, he had removed with his family to a house about a mile from Meryton, denominated from that period Lucas Lodge; where he could think with pleasure of his own importance, and, unshackled by business, occupy himself solely in being civil to all the world. For, though elated by his rank, it did not render him supercilious; on the contrary, he was all attention to everybody. By nature inoffensive, friendly, and obliging, his presentation at St. James’s had made him courteous.",
+   "mood": "tense",
+   "intensity": 0.98,
+   "pacing": "medium",
+   "setting": [
+    "house"
+   ],
+   "emotions": {
+    "disgust": 0.9842,
+    "anger": 0.0079,
+    "neutral": 0.0037,
+    "sadness": 0.0014,
+    "joy": 0.0012,
+    "fear": 0.001,
+    "surprise": 0.0005
+   },
+   "stats": {
+    "avgSentenceLength": 22.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s2",
+   "index": 1,
+   "kind": "text",
+   "wordCount": 39,
+   "text": "Lady Lucas was a very good kind of woman, not too clever to be a valuable neighbour to Mrs. Bennet. They had several children. The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend.",
+   "mood": "joyful",
+   "intensity": 0.19,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "joy": 0.4558,
+    "disgust": 0.2658,
+    "neutral": 0.2077,
+    "sadness": 0.0374,
+    "anger": 0.0144,
+    "surprise": 0.0126,
+    "fear": 0.0064
+   },
+   "stats": {
+    "avgSentenceLength": 9.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s3",
+   "index": 2,
+   "kind": "text",
+   "wordCount": 34,
+   "text": "That the Miss Lucases and the Miss Bennets should meet to talk over a ball was absolutely necessary; and the morning after the assembly brought the former to Longbourn to hear and to communicate.",
+   "mood": "calm",
+   "intensity": 0.09,
+   "pacing": "slow",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.3022,
+    "fear": 0.2086,
+    "joy": 0.1468,
+    "sadness": 0.1355,
+    "disgust": 0.1188,
+    "anger": 0.0705,
+    "surprise": 0.0174
+   },
+   "stats": {
+    "avgSentenceLength": 34.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  },
+  {
+   "segmentId": "s4",
+   "index": 3,
+   "kind": "text",
+   "wordCount": 23,
+   "text": "“ You  began the evening well, Charlotte,” said Mrs. Bennet, with civil self-command, to Miss Lucas. “ You  were Mr. Bingley’s first choice.”",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.535,
+    "joy": 0.2981,
+    "fear": 0.0983,
+    "anger": 0.0221,
+    "disgust": 0.0214,
+    "sadness": 0.0149,
+    "surprise": 0.0102
+   },
+   "stats": {
+    "avgSentenceLength": 5.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s5",
+   "index": 4,
+   "kind": "text",
+   "wordCount": 9,
+   "text": "“Yes; but he seemed to like his second better.”",
+   "mood": "calm",
+   "intensity": 0.25,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.4921,
+    "disgust": 0.2387,
+    "surprise": 0.0956,
+    "sadness": 0.0759,
+    "joy": 0.0685,
+    "fear": 0.0224,
+    "anger": 0.0068
+   },
+   "stats": {
+    "avgSentenceLength": 9.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s6",
+   "index": 5,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“Oh, you mean Jane, I suppose, because he danced with her twice. To be sure that  did  seem as if he admired herindeed, I rather believe he did I heard something about itbut I hardly know whatsomething about Mr. Robinson.”",
+   "mood": "mysterious",
+   "intensity": 0.28,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "surprise": 0.5857,
+    "neutral": 0.3025,
+    "joy": 0.0325,
+    "fear": 0.0295,
+    "anger": 0.0246,
+    "disgust": 0.0134,
+    "sadness": 0.0119
+   },
+   "stats": {
+    "avgSentenceLength": 13.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s7",
+   "index": 6,
+   "kind": "text",
+   "wordCount": 74,
+   "text": "“Perhaps you mean what I overheard between him and Mr. Robinson: did not I mention it to you? Mr. Robinson’s asking him how he liked our Meryton assemblies, and whether he did not think there were a great many pretty women in the room, and  which  he thought the prettiest? and his answering immediately to the last question, ‘Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point.’”",
+   "mood": "mysterious",
+   "intensity": 0.16,
+   "pacing": "medium",
+   "setting": [
+    "room"
+   ],
+   "emotions": {
+    "surprise": 0.5238,
+    "neutral": 0.3597,
+    "disgust": 0.0388,
+    "fear": 0.0308,
+    "anger": 0.0244,
+    "joy": 0.0124,
+    "sadness": 0.01
+   },
+   "stats": {
+    "avgSentenceLength": 14.8,
+    "exclaimQuestionRate": 0.4,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s8",
+   "index": 7,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Upon my word! Well, that was very decided, indeedthat does seem as ifbut, however, it may all come to nothing, you know.”",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.2969,
+    "surprise": 0.2291,
+    "anger": 0.1899,
+    "joy": 0.1043,
+    "fear": 0.0777,
+    "sadness": 0.0589,
+    "disgust": 0.0433
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s9",
+   "index": 8,
+   "kind": "text",
+   "wordCount": 36,
+   "text": "“ My  overhearings were more to the purpose than  yours , Eliza,” said Charlotte. “Mr. Darcy is not so well worth listening to as his friend, is he? Poor Eliza! to be only just  tolerable .”",
+   "mood": "melancholic",
+   "intensity": 0.91,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "sadness": 0.9336,
+    "neutral": 0.0198,
+    "disgust": 0.017,
+    "surprise": 0.0118,
+    "anger": 0.0103,
+    "joy": 0.0053,
+    "fear": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 7.2,
+    "exclaimQuestionRate": 0.4,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s10",
+   "index": 9,
+   "kind": "text",
+   "wordCount": 56,
+   "text": "“I beg you will not put it into Lizzy’s head to be vexed by his ill-treatment, for he is such a disagreeable man that it would be quite a misfortune to be liked by him. Mrs. Long told me last night that he sat close to her for half an hour without once opening his lips.”",
+   "mood": "tense",
+   "intensity": 0.78,
+   "pacing": "medium",
+   "setting": [
+    "night"
+   ],
+   "emotions": {
+    "anger": 0.8322,
+    "neutral": 0.0555,
+    "disgust": 0.0493,
+    "sadness": 0.0453,
+    "fear": 0.0137,
+    "surprise": 0.0022,
+    "joy": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 18.7,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.67
+   }
+  },
+  {
+   "segmentId": "s11",
+   "index": 10,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“Are you quite sure, ma’am? Is not there a little mistake?” said Jane. “I certainly saw Mr. Darcy speaking to her.”",
+   "mood": "calm",
+   "intensity": 0.55,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.6838,
+    "surprise": 0.1372,
+    "disgust": 0.0851,
+    "fear": 0.0346,
+    "anger": 0.0327,
+    "joy": 0.0143,
+    "sadness": 0.0123
+   },
+   "stats": {
+    "avgSentenceLength": 5.2,
+    "exclaimQuestionRate": 0.5,
+    "dialogueRate": 1.0
+   }
+  },
+  {
+   "segmentId": "s12",
+   "index": 11,
+   "kind": "text",
+   "wordCount": 29,
+   "text": "“Ay, because she asked him at last how he liked Netherfield, and he could not help answering her; but she said he seemed very angry at being spoke to.”",
+   "mood": "tense",
+   "intensity": 0.95,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.9629,
+    "disgust": 0.0118,
+    "neutral": 0.011,
+    "sadness": 0.0049,
+    "fear": 0.0045,
+    "surprise": 0.0042,
+    "joy": 0.0008
+   },
+   "stats": {
+    "avgSentenceLength": 29.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s13",
+   "index": 12,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "“Miss Bingley told me,” said Jane, “that he never speaks much unless among his intimate acquaintance. With  them  he is remarkably agreeable.”",
+   "mood": "joyful",
+   "intensity": 0.62,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "joy": 0.7831,
+    "neutral": 0.1622,
+    "disgust": 0.0251,
+    "sadness": 0.0144,
+    "anger": 0.0061,
+    "surprise": 0.005,
+    "fear": 0.0042
+   },
+   "stats": {
+    "avgSentenceLength": 11.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s14",
+   "index": 13,
+   "kind": "text",
+   "wordCount": 67,
+   "text": "“I do not believe a word of it, my dear. If he had been so very agreeable, he would have talked to Mrs. Long. But I can guess how it was; everybody says that he is eat up with pride, and I dare say he had heard somehow that Mrs. Long does not keep a carriage, and had to come to the ball in a hack chaise.”",
+   "mood": "calm",
+   "intensity": 0.07,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.349,
+    "neutral": 0.274,
+    "surprise": 0.2558,
+    "anger": 0.0939,
+    "sadness": 0.0108,
+    "fear": 0.0105,
+    "joy": 0.0061
+   },
+   "stats": {
+    "avgSentenceLength": 13.4,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.4
+   }
+  },
+  {
+   "segmentId": "s15",
+   "index": 14,
+   "kind": "text",
+   "wordCount": 21,
+   "text": "“I do not mind his not talking to Mrs. Long,” said Miss Lucas, “but I wish he had danced with Eliza.”",
+   "mood": "melancholic",
+   "intensity": 0.12,
+   "pacing": "fast",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.442,
+    "sadness": 0.3184,
+    "disgust": 0.156,
+    "surprise": 0.0408,
+    "fear": 0.0174,
+    "joy": 0.0159,
+    "anger": 0.0097
+   },
+   "stats": {
+    "avgSentenceLength": 10.5,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s16",
+   "index": 15,
+   "kind": "text",
+   "wordCount": 17,
+   "text": "“Another time, Lizzy,” said her mother, “I would not dance with  him , if I were you.”",
+   "mood": "eerie",
+   "intensity": 0.39,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "fear": 0.5581,
+    "neutral": 0.167,
+    "anger": 0.1167,
+    "sadness": 0.0809,
+    "disgust": 0.0659,
+    "joy": 0.0078,
+    "surprise": 0.0036
+   },
+   "stats": {
+    "avgSentenceLength": 17.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s17",
+   "index": 16,
+   "kind": "text",
+   "wordCount": 13,
+   "text": "“I believe, ma’am, I may safely promise you  never  to dance with him.”",
+   "mood": "calm",
+   "intensity": 0.26,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.5153,
+    "joy": 0.2587,
+    "fear": 0.1395,
+    "anger": 0.0495,
+    "sadness": 0.0208,
+    "disgust": 0.0116,
+    "surprise": 0.0047
+   },
+   "stats": {
+    "avgSentenceLength": 13.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s18",
+   "index": 17,
+   "kind": "text",
+   "wordCount": 57,
+   "text": "“His pride,” said Miss Lucas, “does not offend  me  so much as pride often does, because there is an excuse for it. One cannot wonder that so very fine a young man, with family, fortune, everything in his favour, should think highly of himself. If I may so express it, he has a  right to be proud.”",
+   "mood": "tense",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.5383,
+    "neutral": 0.2975,
+    "disgust": 0.12,
+    "surprise": 0.0155,
+    "sadness": 0.0127,
+    "joy": 0.0101,
+    "fear": 0.0058
+   },
+   "stats": {
+    "avgSentenceLength": 19.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s19",
+   "index": 18,
+   "kind": "text",
+   "wordCount": 20,
+   "text": "“That is very true,” replied Elizabeth, “and I could easily forgive his  pride, if he had not mortified  mine .”",
+   "mood": "calm",
+   "intensity": 0.1,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.4218,
+    "anger": 0.3169,
+    "sadness": 0.13,
+    "neutral": 0.0875,
+    "fear": 0.0269,
+    "joy": 0.0151,
+    "surprise": 0.0019
+   },
+   "stats": {
+    "avgSentenceLength": 20.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 4.0
+   }
+  },
+  {
+   "segmentId": "s20",
+   "index": 19,
+   "kind": "text",
+   "wordCount": 109,
+   "text": "“Pride,” observed Mary, who piqued herself upon the solidity of her reflections, “is a very common failing, I believe. By all that I have ever read, I am convinced that it is very common indeed; that human nature is particularly prone to it, and that there are very few of us who do not cherish a feeling of self-complacency on the score of some quality or other, real or imaginary. Vanity and pride are different things, though the words are often used synonymously. A person may be proud without being vain. Pride relates more to our opinion of ourselves; vanity to what we would have others think of us.”",
+   "mood": "calm",
+   "intensity": 0.79,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "neutral": 0.8616,
+    "disgust": 0.0749,
+    "joy": 0.031,
+    "sadness": 0.0094,
+    "surprise": 0.0081,
+    "anger": 0.0075,
+    "fear": 0.0074
+   },
+   "stats": {
+    "avgSentenceLength": 21.8,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.8
+   }
+  },
+  {
+   "segmentId": "s21",
+   "index": 20,
+   "kind": "text",
+   "wordCount": 40,
+   "text": "“If I were as rich as Mr. Darcy,” cried a young Lucas, who came with his sisters, “I should not care how proud I was. I would keep a pack of foxhounds, and drink a bottle of wine every day.”",
+   "mood": "tense",
+   "intensity": 0.49,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "disgust": 0.6728,
+    "anger": 0.1798,
+    "neutral": 0.1214,
+    "sadness": 0.0095,
+    "fear": 0.0087,
+    "joy": 0.0055,
+    "surprise": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 13.3,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 1.33
+   }
+  },
+  {
+   "segmentId": "s22",
+   "index": 21,
+   "kind": "text",
+   "wordCount": 30,
+   "text": "“Then you would drink a great deal more than you ought,” said Mrs. Bennet; “and if I were to see you at it, I should take away your bottle directly.”",
+   "mood": "calm",
+   "intensity": 0.24,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.4734,
+    "neutral": 0.2292,
+    "fear": 0.1284,
+    "disgust": 0.1253,
+    "sadness": 0.036,
+    "surprise": 0.0048,
+    "joy": 0.0028
+   },
+   "stats": {
+    "avgSentenceLength": 15.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 2.0
+   }
+  },
+  {
+   "segmentId": "s23",
+   "index": 22,
+   "kind": "text",
+   "wordCount": 22,
+   "text": "The boy protested that she should not; she continued to declare that she would; and the argument ended only with the visit.",
+   "mood": "tense",
+   "intensity": 0.76,
+   "pacing": "medium",
+   "setting": [],
+   "emotions": {
+    "anger": 0.84,
+    "neutral": 0.0768,
+    "disgust": 0.0614,
+    "sadness": 0.0129,
+    "joy": 0.0035,
+    "fear": 0.0031,
+    "surprise": 0.0022
+   },
+   "stats": {
+    "avgSentenceLength": 22.0,
+    "exclaimQuestionRate": 0.0,
+    "dialogueRate": 0.0
+   }
+  }
+ ]
+}
