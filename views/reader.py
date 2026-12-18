@@ -40,7 +40,7 @@ def _player(blocks):
 
 def _page(doc, blocks):
     # segmentIds restart in every chapter, so passages are looked up per chapter
-    by_chapter = [{s["segmentId"]: s for s in chapter} for chapter in doc["segments"]]
+    by_chapter = [{s["segmentId"]: s["text"] for s in chapter} for chapter in doc["segments"]]
     body, first, chapter = "", True, None
     for i, block in enumerate(blocks):
         if block["chapter"] != chapter:
@@ -50,7 +50,7 @@ def _page(doc, blocks):
             body += f'<div class="bp-mvt"><b>{ui.roman(i + 1)}</b>{block["mood"]}</div>'
         paras = ""
         for sid in block["segmentIds"]:
-            paras += f'<p class="{"first" if first else ""}">{escape(" ".join(by_chapter[chapter - 1][sid]["text"]))}</p>'
+            paras += f'<p class="{"first" if first else ""}">{escape(" ".join(by_chapter[chapter-1][sid]))}</p>'
             first = False
         current = "current" if i == st.session_state.now_playing else ""
         body += f'<section class="bp-movement {current}">{paras}</section>'
