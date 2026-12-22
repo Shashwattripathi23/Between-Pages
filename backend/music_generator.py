@@ -44,34 +44,40 @@ def _ensure_fallback_audio() -> None:
               "(pip install numpy).")
 
 
-def _make_track(index: int, block: dict, params: dict, doc_id, backend) -> dict:
+def _make_track(index, block, params, doc_id, backend, live=False) -> dict:
     prompt = build_prompt(block, params)
     duration = float(block.get("estDuration", 60))
     url = f"{URL_PREFIX}/fallback/{params['mood']}.wav"
 
-    if backend is not None:
-        # index in the file name: blockIds can repeat across chapters, indexes cannot
-        out = STATIC_DIR / str(doc_id) / f"block_{index}.mp3"
+    ai_clip = STATIC_DIR / "ai" / f"{params['mood']}.mp3"
+    if ai_clip.exists():
+        url = f"{URL_PREFIX}/ai/{ai_clip.name}"
+
+    is_live = False
+    if live and backend is not None:
+        out = STATIC_DIR / "live" / f"{doc_id}_block_{index}.mp3"
         out.parent.mkdir(parents=True, exist_ok=True)
+        print(f"music_generator: LIVE generation for block {index} ({params['mood']}) ...")
         try:
             if backend(prompt, duration, params, out) and out.exists():
-                url = f"{URL_PREFIX}/{doc_id}/{out.name}"
-        except Exception as exc:                      # keep the fallback loop
-            print(f"music_generator: backend failed for block {index}: {exc}")
+                url = f"{URL_PREFIX}/live/{out.name}"
+                is_live = True
+        except Exception as exc:
+            print(f"music_generator: live generation failed, using saved clip: {exc}")
 
     return {"blockId": block.get("blockId", f"b{index + 1}"), "index": index, "status": "ready",
             "audioUrl": url, "duration": duration, "estStart": block.get("estStart", 0),
-            "params": params, "prompt": prompt, "gain": _gain(params)}
+            "params": params, "prompt": prompt, "gain": _gain(params), "live": is_live}
 
 
-def generate(analysis: dict, backend=None) -> dict:
-    """analysis = {"docId", "wpm", "blocks": [...]}  ->  {"docId", "tracks": [...]} (one track per block, same order)."""
+def generate(analysis: dict, backend=None, live_index: int = 0) -> dict:
     _ensure_fallback_audio()
     blocks = analysis["blocks"]
     params_list = [build_params(b) for b in blocks]
     tracks = []
     for i, (block, params) in enumerate(zip(blocks, params_list)):
-        track = _make_track(i, block, params, analysis.get("docId", "doc"), backend)
+        track = _make_track(i, block, params, analysis.get("docId", "doc"), backend,
+                            live=(backend is not None and i == live_index))
         nxt = params_list[i + 1] if i + 1 < len(params_list) else None
         track["transitionOut"] = {"type": "crossfade", "ms": _transition_ms(params, nxt)}
         tracks.append(track)

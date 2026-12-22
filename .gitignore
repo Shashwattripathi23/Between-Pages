@@ -29,7 +29,9 @@ audio/
 Thumbs.db
 
 # Sound design: keep the fallback loops (generated per-book music stays ignored)
-!static/audio/
-static/audio/*
+.env
+static/audio/live/
+!static/audio/ai/
+!static/audio/ai/*.mp3
 !static/audio/fallback/
 !static/audio/fallback/*.wav

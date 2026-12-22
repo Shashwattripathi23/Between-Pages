@@ -194,7 +194,38 @@ showControls();
 if (HEADLESS && !E.started && !CFG.paused && E.tracks.length) {
   E.started = true; E.t0 = E.scope.performance.now();
 }
-if (E.started && CFG.currentIndex != null) playIndex(CFG.currentIndex);
+function movementSections() {
+  return TOP ? Array.from(TOP.document.querySelectorAll(".bp-movement")) : [];
+}
+function indexFromScroll() {
+  const secs = movementSections();
+  if (!secs.length) return null;
+  const line = TOP.innerHeight * 0.4;
+  let pick = 0;
+  secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= line) pick = i; });
+  return pick;
+}
+if (HEADLESS) {
+  if (TOP.__bpScroll) TOP.removeEventListener("scroll", TOP.__bpScroll, true);
+  let timer = null;
+  TOP.__bpScroll = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const i = indexFromScroll();
+      if (i != null && E.started && !E.userPaused && i < E.tracks.length) playIndex(i);
+    }, 250);
+  };
+  TOP.addEventListener("scroll", TOP.__bpScroll, true);
+}
+const lastIdx = TOP ? TOP.__bpLastIdx : undefined;
+if (E.started && CFG.currentIndex != null && CFG.currentIndex !== lastIdx) {
+  playIndex(CFG.currentIndex);
+  if (HEADLESS && lastIdx !== undefined) {
+    const sec = movementSections()[CFG.currentIndex];
+    if (sec) sec.scrollIntoView({behavior: "smooth", block: "start"});
+  }
+}
+if (TOP) TOP.__bpLastIdx = CFG.currentIndex;
 applyVolume();
 applyPause();
 </script>
