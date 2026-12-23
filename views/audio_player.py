@@ -256,3 +256,30 @@ def render_player(manifest, index=None, paused=False, volume=0.5, auto=True,
     else:                                          # Streamlit 1.40-1.5x
         import streamlit.components.v1 as components
         components.html(markup, height=height)
+
+_STOP = """
+<script>
+const TOP = (() => { try { void window.parent.document; return window.parent; } catch (e) { return null; } })();
+const E = TOP && TOP.__bpEngine;
+if (E) {
+  if (E.fade) { E.scope.clearInterval(E.fade); E.fade = null; }
+  if (E.tick) { E.scope.clearInterval(E.tick); E.tick = null; }
+  [E.A, E.B].forEach(a => { a.pause(); a.volume = 0; });
+  E.started = false; E.cur = null; E.userPaused = false;
+}
+if (TOP) {
+  if (TOP.__bpScroll) { TOP.removeEventListener("scroll", TOP.__bpScroll, true); TOP.__bpScroll = null; }
+  TOP.__bpLastIdx = undefined;
+  const o = TOP.document.getElementById("bp-enable-music");
+  if (o) o.remove();
+}
+</script>
+"""
+
+def stop():
+    """Silence the background music (call when the reader page is left)."""
+    if hasattr(st, "iframe"):
+        st.iframe(_STOP, height=1)
+    else:
+        import streamlit.components.v1 as components
+        components.html(_STOP, height=1)

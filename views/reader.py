@@ -89,6 +89,7 @@ def _pager(flat, pos):
 def render():
     st.session_state.setdefault("paused", False)
     st.session_state.setdefault("now_pos", 0)
+    st.session_state.music_on = True
     blocks = st.session_state.analysis["blocks"]
 
     if st.session_state.selected_section == 0:
