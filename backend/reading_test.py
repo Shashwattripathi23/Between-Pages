@@ -1,4 +1,3 @@
-"""Module 1 - Reading Test (stub)."""
 from datetime import datetime, timezone
 import uuid
 

@@ -1,4 +1,3 @@
-"""Module 2 - Book Selection (stub). Books come only from the built-in library."""
 from .get_book_text import get_library_book, download_gutenberg
 
 LIBRARY = [

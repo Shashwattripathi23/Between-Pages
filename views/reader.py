@@ -1,4 +1,3 @@
-"""Module 5 - Sandbox: the reading view, one small page at a time."""
 from html import escape
 
 import streamlit as st
@@ -16,7 +15,6 @@ def _text(seg):
 
 
 def _flat(doc, blocks):
-    """[(block_index, segment), ...] in reading order (single chapter only)."""
     chapter = doc["segments"][st.session_state.selected_section - 1]
     segs = {s["segmentId"]: s for s in chapter}
     return [(bi, segs[sid]) for bi, b in enumerate(blocks)

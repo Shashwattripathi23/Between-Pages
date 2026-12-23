@@ -1,8 +1,3 @@
-"""Reading test: Start -> read -> Stop -> answer -> result.
-
-Only the time between Start and Stop is measured; the questions come after the clock
-has stopped (and the passage is hidden then, so the answers test what was read).
-"""
 import time
 
 import streamlit as st
@@ -45,14 +40,12 @@ def render():
     stopped = st.session_state.get("test_end") is not None
     words = len(rt.PASSAGE.split())
 
-    # 1. not started
     if not started:
         with st.container(key="cta"):
             st.button("Start reading", key="rt_begin", type="primary", on_click=_start)
         ui.nav(next_disabled=True)
         return
 
-    # 2. reading: the clock is running
     if not stopped:
         ui.html(f"""
             <article class="bp-paper bp-passage">
@@ -64,7 +57,6 @@ def render():
         ui.nav(next_disabled=True)
         return
 
-    # 3. clock stopped: passage hidden, questions shown
     elapsed = st.session_state.test_end - st.session_state.test_start
     ui.html(f"""
         <div class="bp-timing"><span>Passage read</span>
@@ -81,7 +73,6 @@ def render():
             st.button("See my pace", key="rt_done", type="secondary",
                       disabled=None in answers, on_click=_submit)
     else:
-        # 4. result
         ui.html(f"""
             <div class="bp-result">
               <div class="num">{result['wpm']}</div>

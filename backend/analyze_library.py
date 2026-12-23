@@ -1,23 +1,4 @@
-"""Offline pass of Module 3 (Text Analyzer): parse every chapter of every library book,
-score each passage's emotion, and save the results to assets/parsed/.
 
-Run from the project root:
-    python -m backend.analyze_library             # analyse whatever is not saved yet
-    python -m backend.analyze_library --force     # redo everything
-    python -m backend.analyze_library --book 345  # one book only
-    python -m backend.analyze_library --remap     # re-derive moods from the saved emotion
-                                                  # scores (no model; use after editing the
-                                                  # mapping below and bumping ANALYZER_VERSION)
-
-Output: one JSON per chapter file, mirroring assets/books/:
-    assets/books/345/345-3.txt  ->  assets/parsed/345/345-3.json
-plus assets/parsed/index.json (a summary of every book and chapter).
-
-Passages are split exactly like backend/book_selection.py (blank-line separated) and keep
-the same segmentIds (s1, s2, ...), so the app can look a passage up by chapter + segmentId.
-Only mood/intensity/pacing/setting are stored here; timings depend on the reader's WPM and
-are computed in the app.
-"""
 import argparse
 import json
 import re

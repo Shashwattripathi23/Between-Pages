@@ -1,13 +1,3 @@
-"""Creates the fallback ambient loops (one per mood) into static/audio/fallback/.
-
-They are created automatically the first time the music generator runs (see ensure()).
-To rebuild them by hand, run from the project root:   python -m backend.fallback_audio
-
-These are simple synthesized pads so the app has music even with no AI model. They loop
-seamlessly (every frequency completes a whole number of cycles in the loop length).
-Replace any file with your own recording/mix - keep the same filename (e.g. calm.wav)
-and make it loop seamlessly.
-"""
 import wave
 from pathlib import Path
 

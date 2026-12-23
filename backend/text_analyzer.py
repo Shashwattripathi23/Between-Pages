@@ -1,15 +1,3 @@
-"""Module 3 - Text Analyzer (runtime part).
-
-The slow part (scoring every passage's emotion) runs offline in backend/analyze_library.py
-and is saved to assets/parsed/<bookId>/<bookId>-<chapter>.json. At runtime this module only:
-  1. loads those per-passage scores for the chosen chapter(s),
-  2. merges neighbouring passages into music blocks (a new block only when the mood really
-     changes and the current block has lasted long enough),
-  3. times each block from the reader's WPM.
-
-If a chapter has no saved analysis yet, it is analysed on the spot and saved (slow; needs
-requirements-analysis.txt).
-"""
 import json
 from collections import Counter, defaultdict
 
