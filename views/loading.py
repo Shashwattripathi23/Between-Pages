@@ -1,7 +1,8 @@
 import streamlit as st
-
+import os
 import ui
 from backend import text_analyzer, music_generator
+from backend.musicapi_backend import musicapi_backend
 
 STAGES = ["Reading the passages", "Charting mood and pace", "Scoring each movement"]
 TUNING_NOTES = [(40, 45), (120, 30), (200, 52), (280, 37), (360, 22), (440, 45), (520, 60), (590, 30)]
@@ -54,7 +55,9 @@ def render():
         slot.markdown(_tuning(0), unsafe_allow_html=True)
         st.session_state.analysis = text_analyzer.analyze(doc, st.session_state.selected_section, st.session_state.reading_test["wpm"])
         slot.markdown(_tuning(2), unsafe_allow_html=True)
-        st.session_state.manifest = music_generator.generate(st.session_state.analysis)
+        live = os.environ.get("LIVE_MUSIC") == "1"
+        st.session_state.manifest = music_generator.generate(
+        st.session_state.analysis, backend=musicapi_backend if live else None, live_index=0)
         slot.empty()
 
     _programme(st.session_state.analysis, st.session_state.manifest)
