@@ -9,6 +9,7 @@ def _select(book_id):
     st.session_state.analysis = None   # new text -> old soundtrack is stale
     st.session_state.manifest = None
     st.session_state.selected_section = 0
+    st.session_state.now_pos = 0
 
 
 def render():

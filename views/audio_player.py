@@ -113,6 +113,8 @@ function showControls() {
 function playIndex(i) {
   const tr = E.tracks[i];
   if (!E.started || !tr || tr.status !== "ready" || i === E.cur) return;
+  const curTr = E.tracks[E.cur];
+  if (curTr && curTr.audioUrl === tr.audioUrl) { E.cur = i; E.gain = tr.gain || 1; applyVolume(); return; }
   if (E.fade) { E.scope.clearInterval(E.fade); E.fade = null; E.idle.pause(); E.idle.volume = 0; }
   const prev = E.tracks[E.cur];
   const ms = (prev && prev.transitionOut && prev.transitionOut.ms) || 3000;
@@ -205,7 +207,7 @@ function indexFromScroll() {
   secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= line) pick = i; });
   return pick;
 }
-if (HEADLESS) {
+if (HEADLESS && CFG.followScroll) {
   if (TOP.__bpScroll) TOP.removeEventListener("scroll", TOP.__bpScroll, true);
   let timer = null;
   TOP.__bpScroll = () => {
@@ -217,10 +219,11 @@ if (HEADLESS) {
   };
   TOP.addEventListener("scroll", TOP.__bpScroll, true);
 }
+else if (TOP && TOP.__bpScroll) { TOP.removeEventListener("scroll", TOP.__bpScroll, true); TOP.__bpScroll = null; }
 const lastIdx = TOP ? TOP.__bpLastIdx : undefined;
 if (E.started && CFG.currentIndex != null && CFG.currentIndex !== lastIdx) {
   playIndex(CFG.currentIndex);
-  if (HEADLESS && lastIdx !== undefined) {
+  if (HEADLESS && CFG.followScroll && lastIdx !== undefined) {
     const sec = movementSections()[CFG.currentIndex];
     if (sec) sec.scrollIntoView({behavior: "smooth", block: "start"});
   }
@@ -232,8 +235,8 @@ applyPause();
 """
 
 
-def render_player(manifest: dict | None, index: int | None = None, paused: bool = False,
-                  volume: float = 0.5, auto: bool = True, headless: bool = False):
+def render_player(manifest, index=None, paused=False, volume=0.5, auto=True,
+                  headless=False, follow_scroll=True):
     """Embed the music player.
 
     manifest : Music Generator output (st.session_state.manifest)
@@ -245,7 +248,7 @@ def render_player(manifest: dict | None, index: int | None = None, paused: bool 
     """
     cfg = {"tracks": manifest["tracks"] if manifest else [], "currentIndex": index,
            "paused": bool(paused), "volume": float(volume), "auto": auto,
-           "headless": headless, "controlVolume": headless}
+           "headless": headless, "controlVolume": headless, "followScroll": follow_scroll}
     markup = _TEMPLATE.replace("__CFG__", json.dumps(cfg))
     height = 1 if headless else 52
     if hasattr(st, "iframe"):                      # newer Streamlit
