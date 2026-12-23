@@ -1,0 +1,4 @@
+a,b,agreement_%,cohens_kappa
+rater1,rater2,30.0,0.14
+system,rater1,40.0,0.28
+system,rater2,13.3,-0.04

@@ -1,0 +1,13 @@
+source,mood,seconds,target_bpm,estimated_bpm,bpm_error,lufs,clap_top_mood,own_mood_rank,own_mood_score
+ai,calm,120,56,122.3,5.1,-19.2,mysterious,3,0.187
+ai,mysterious,185,67,67.0,0.0,-20.0,calm,2,0.255
+ai,tense,60,97,97.0,0.0,-18.9,tense,1,0.584
+ai,melancholic,120,61,127.8,2.9,-18.8,calm,2,0.245
+ai,joyful,182,105,104.2,0.8,-17.5,joyful,1,0.294
+ai,eerie,189,54,112.5,2.2,-19.0,mysterious,5,0.082
+fallback,calm,16,,0.0,,-17.8,eerie,6,0.051
+fallback,mysterious,16,,0.0,,-18.1,eerie,2,0.099
+fallback,tense,16,,0.0,,-18.3,eerie,3,0.053
+fallback,melancholic,16,,0.0,,-18.0,eerie,3,0.099
+fallback,joyful,16,,0.0,,-17.9,eerie,5,0.034
+fallback,eerie,16,,0.0,,-18.4,eerie,1,0.602
