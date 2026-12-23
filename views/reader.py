@@ -44,7 +44,7 @@ def _player(blocks, flat):
     i = st.session_state.now_playing
     block = blocks[i]
     with st.container(key="player"):
-        now, play, skip, regen, vol = st.columns([3.4, 0.9, 0.8, 1.3, 1.5], vertical_alignment="center")
+        now, play, skip, vol = st.columns([3.4, 0.9, 0.8, 1.5], vertical_alignment="center")
         ui.html(f"""
             <div class="bp-now {'paused' if st.session_state.paused else ''}">
               <div class="bp-eq"><i></i><i></i><i></i><i></i><i></i></div>
@@ -52,10 +52,10 @@ def _player(blocks, flat):
               <div class="what">{block['mood']}, {block['pacing']}</div></div>
             </div>""", now)
         play.button("Play" if st.session_state.paused else "Pause", key="pl_pause",
-                    type="tertiary", on_click=_toggle_pause)
+            type="tertiary", on_click=_toggle_pause)
         skip.button("Skip", key="pl_skip", type="tertiary", on_click=_skip, args=(flat,))
-        regen.button("Regenerate", key="pl_regen", type="tertiary")  # TODO: send regenerate event
         vol.slider("Volume", 0, 100, 70, key="volume", label_visibility="collapsed")
+        
 
 
 def _page(doc, flat, pos, blocks):
